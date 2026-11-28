@@ -211,7 +211,9 @@ test("second CTR pass snippets name the brand buyer and move lastmod", () => {
     assert.equal(post.metaTitle, lead);
     assert.equal(
       post.dateModified,
-      slug === "university-activations"
+      slug === "on-campus-product-sampling"
+        ? "2026-11-28"
+        : slug === "university-activations"
         ? "2026-11-26"
         : slug === "campus-field-marketing-agency"
         ? "2026-11-25"
@@ -312,7 +314,9 @@ test("second CTR pass snippets name the brand buyer and move lastmod", () => {
   for (const slug of Object.keys(expected)) {
     assert.equal(
       byLoc.get(`https://collegiateagency.com/insights/${slug}`).lastModified.toISOString(),
-      slug === "university-activations"
+      slug === "on-campus-product-sampling"
+        ? "2026-11-28T00:00:00.000Z"
+        : slug === "university-activations"
         ? "2026-11-26T00:00:00.000Z"
         : slug === "campus-field-marketing-agency"
         ? "2026-11-25T00:00:00.000Z"
@@ -338,7 +342,7 @@ test("second CTR pass snippets name the brand buyer and move lastmod", () => {
   }
   const { STATIC_ROUTE_UPDATED } = loadTs("lib/route-updated.ts");
   const routeStamp = (route) => `${STATIC_ROUTE_UPDATED[route]}T00:00:00.000Z`;
-  assert.equal(byLoc.get("https://collegiateagency.com/insights").lastModified.toISOString(), "2026-11-27T00:00:00.000Z");
+  assert.equal(byLoc.get("https://collegiateagency.com/insights").lastModified.toISOString(), "2026-11-28T00:00:00.000Z");
   assert.equal(byLoc.get("https://collegiateagency.com/services/events").lastModified.toISOString(), routeStamp("/services/events"));
   assert.equal(byLoc.get("https://collegiateagency.com/work").lastModified.toISOString(), routeStamp("/work"));
   assert.equal(byLoc.get("https://collegiateagency.com").lastModified.toISOString(), routeStamp("/"));
@@ -517,7 +521,7 @@ test("page-one CTR snippets name the brand buyer and move lastmod", () => {
     "2026-11-18T00:00:00.000Z",
   );
   const { STATIC_ROUTE_UPDATED: routeUpdated } = loadTs("lib/route-updated.ts");
-  assert.equal(byLoc.get("https://collegiateagency.com/insights").lastModified.toISOString(), "2026-11-27T00:00:00.000Z");
+  assert.equal(byLoc.get("https://collegiateagency.com/insights").lastModified.toISOString(), "2026-11-28T00:00:00.000Z");
   assert.equal(byLoc.get("https://collegiateagency.com").lastModified.toISOString(), `${routeUpdated["/"]}T00:00:00.000Z`);
   assert.equal(byLoc.get("https://collegiateagency.com/services").lastModified.toISOString(), `${routeUpdated["/services"]}T00:00:00.000Z`);
   assert.equal(byLoc.get("https://collegiateagency.com/services/events").lastModified.toISOString(), `${routeUpdated["/services/events"]}T00:00:00.000Z`);
