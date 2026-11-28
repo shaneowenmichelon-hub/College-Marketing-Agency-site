@@ -178,6 +178,7 @@ test("commercial articles render one FAQPage whose text matches the visible FAQ"
       "student-brand-reps",
       "college-brand-ambassador-program",
     ]);
+    const run54 = new Set(["college-marketing-for-gaming-brands"]);
     const run53 = new Set(["college-marketing-for-fitness-brands"]);
     const run52 = new Set(["college-marketing-for-fashion-brands"]);
     const run51 = new Set(["college-street-team-marketing"]);
@@ -232,6 +233,8 @@ test("commercial articles render one FAQPage whose text matches the visible FAQ"
       "gen-z-marketing",
     ]);
     const revisedOn = streetTeamInlinks.has(slug)
+      ? "2026-11-28"
+      : run54.has(slug)
       ? "2026-11-28"
       : run53.has(slug)
       ? "2026-11-27"
