@@ -1,6 +1,6 @@
 # SEO Keyword Map
 
-Last updated: 2026-11-28
+Last updated: 2026-11-30
 
 Method: refreshed for brand-buyer inbound after reviewing the live `/insights/` sitemap, local MDX articles, the autopublisher state, and public search results for campus marketing, experiential, activation, sampling, and college agency queries on 2026-10-08. Search volume and numeric difficulty tools were not available in this environment, so volume is omitted and difficulty is qualitative marked ESTIMATE. Competing URLs are observed public search results where parseable. Competing URLs are not endorsed sources.
 
@@ -91,6 +91,41 @@ Method: refreshed for brand-buyer inbound after reviewing the live `/insights/` 
 - 2026-11-25 - `college marketing for fashion brands` - `/insights/college-marketing-for-fashion-brands`
 - 2026-11-27 - `college marketing for fitness brands` - `/insights/college-marketing-for-fitness-brands`
 - 2026-11-28 - `college marketing for gaming brands` - `/insights/college-marketing-for-gaming-brands`
+- 2026-11-30 - `college marketing for telecom brands` - `/insights/college-marketing-for-telecom-brands`
+
+## Run 55 research note (2026-11-30)
+
+Primary chosen: `college marketing for telecom brands`.
+
+The term is outside the 60-day lockout, not on the reserved pillar list, and not already an article. It was not in `keyword-map.md`, `publish-log.md`, `keyword-queue.json`, or `content/blog` before this run. The slug matches the keyword and does not contain `agency`. The title is `College Marketing for Telecom Brands: Plans, Ports, and Hours`. The closest existing title, `College Marketing for Fintech Brands: Claims, Codes, and Counsel`, scores 0.800 on a sequence match, under the 0.88 duplicate-title threshold. It is outside the ambassador cluster being consolidated in `content/seo/backlog.md`. Collegiate Agency had no telecom, wireless, or home-internet article. The page is a vertical hiring guide: a written yes for the table, the offer that is live that day, and a code the brand already tracks. The staffed hour, a chapter placement, and a month of posts stay separate lines. It links the back-to-school, pop-up, and college-app guides instead of restating them. Competitor performance figures are left out. This page is not a price quote beyond the published rates, and it is not legal advice.
+
+The money-page link uses the anchor `college marketing agency`. `student marketing agency` was used on run 54. `college advertising agency` was used on run 53. The phrase `campus marketing agency` links to `/services`. The ambassador-hiring link uses `college brand ambassador agency` and points at `/services/brand-ambassadors`.
+
+`next_run_at` was 2026-11-30T03:41:55-06:00. The publish log time is at or after that clock, and the next run advances from the live check so the cadence does not publish early or burst a second article.
+
+Dated pages cited in the article, re-opened 2026-11-30:
+
+- cellphoneplans.co, "Best Phone Plans for College Students (2026 Guide)," updated September 22, 2026 (https://cellphoneplans.co/blog/best-phone-plans-college-students.html). The page says college is often the first time students think about their own phone bill. It names staying on a parent's family plan or switching to a budget prepaid or MVNO plan. It says dorms and lecture halls can be dead zones on one network and fine on another, and it tells a reader to test with a prepaid SIM or an eSIM trial before porting. Plan rankings and price comparisons on the page were not copied. It is not a Collegiate Agency page.
+- Federal Communications Commission, "Porting: Keeping Your Phone Number When You Change Providers," Date Last Updated/Reviewed December 10, 2025 (https://www.fcc.gov/consumers/guides/porting-keeping-your-phone-number-when-you-change-providers). If you switch providers and stay in the same geographic area, you can keep your number. Porting can be done between wireline, IP, and wireless providers. Do not terminate existing service before the new company starts the port. The old company cannot refuse to port the number even if you owe a balance or an early termination fee. A simple port, which generally does not involve more than one line or more complex switching changes, must be processed in one business day. Moving to a new geographic area may mean you cannot keep the number. Wireless-to-wireless timing, wireline-to-wireless timing, and the 911 callback warning on the page were not copied into the article.
+- Comcast Corporation, "Xfinity Launches New Student Offers for Internet Built for Studying, Streaming, and Gaming," July 24, 2025 (https://corporate.comcast.com/press/releases/xfinity-launches-new-student-offers-internet-built-studying-streaming-gaming). Starting July 14, the release describes a student internet offer with four tiers. The Gig example is $50 a month for one year, with 1 Gig speeds, the Xfinity Gateway, and unlimited data, plus two years of Peacock Premium and $200 in gift cards to Uber Eats and Amazon. All Xfinity Internet packages in that offer include an unlimited line of Xfinity Mobile for one year. Sign-up paths named are xfinity.com/student, a local Xfinity store, or 1-800-XFINITY (1-800-934-6489). Reliability superlatives and the Gen Z switching line on the page were not copied. It is not a Collegiate Agency offer, and the article says those prices are not a promise for a later date.
+- Federal Trade Commission, "Guides Concerning the Use of Endorsements and Testimonials in Advertising," Federal Register, July 26, 2023, effective that day (https://www.govinfo.gov/content/pkg/FR-2023-07-26/html/2023-14795.htm). A payment, a free or discounted product, or the chance of a prize must be disclosed when a significant minority of the audience would not expect it. Clear and conspicuous means difficult to miss and easily understandable. On social media the disclosure should be unavoidable. A profile-only disclosure is not clear and conspicuous. A disclosure behind a "more" control is one people can miss when the post itself is visible. Example 9 is a college student who earns points for posts and can exchange them for prizes such as concert tickets or electronics.
+
+Read the same day and not cited. Performance lines on these pages were not copied. Pages without a publication date were not used as article sources:
+
+- College Marketing Co., "Telecom & Wireless Campus Marketing: Winning Students at the Own-Plan Moment (2026)" (https://collegemarketing.co/blog/telecom-wireless-campus-marketing-2026). No publication date on the fetched page. The page frames college as the move off a family phone plan and describes switch support, device demos, ambassadors, and coverage proof. Its questions were not reused. Unsourced lifetime-value lines were not copied.
+- +57, "Experiential Campus Tour for Xfinity Mobile" (https://www.plusfiveseven.com/cases/experiential-campus-tour-for-xfinity-mobile/). No publication date on the fetched page. The page describes a 12-location roadshow with mobile product demos, charging lounges, and student discounts. Engagement, trial, and recognition totals on the page were not copied. It is not a Collegiate Agency result.
+- AnyRoad, Bryan Grobstein, "College Campus Brand Activations for Freshman Orientation," May 3, 2026, last updated August 11, 2026 (https://www.anyroad.com/blog/freshman-orientation-brand-activations-colleges). The page is a vendor orientation piece. Spending totals, loyalty percentages, and lead-time ranges were not copied. Its questions were not reused.
+- GMR Marketing LinkedIn post (https://www.linkedin.com/posts/gmr-marketing_brandexperience-gmrclient-experientialmarketing-activity-7503879723362562049-vhA_). The fetched text describes Xfinity campus visits, coffee trucks, two-person sampling teams, and same-day signups through September 24. The fetched page did not display a publication date, so it was not cited. Campus and truck counts on the post were not copied.
+- Muse Awards, "Brand Strategy Campaign - Xfinity University Campaign" (https://www.museaward.com/winner-info.php?id=225070). The page displays 2023 and describes 2022 in-person campus work for Comcast Xfinity by GMR Marketing. It is an award entry, not a dated article, so it was not cited. Impression and attendance totals were not copied.
+
+Runner-ups, not locked. Named in the assignment and not re-opened this run, so they are not cited:
+
+- `college marketing for streaming brands`. The assignment noted Tubi hiring a College Brand Manager via Archrival, and a Peacock x HFC Big Ten case. Slight overlap with the gaming guide's watch parties and streams. Not chosen.
+- `college marketing for travel brands`. The assignment noted a collegemarketing.co travel industry page and EF Ultimate Break and Contiki campus programs. Not chosen.
+- `college marketing for music brands`. The assignment noted UMG 1824 and The Orchard college reps. Overlaps festival sponsorship. Not chosen.
+- `college marketing for automotive brands`. The assignment noted Hyundai and Ford campus activation cases, with weaker US intent. Not chosen.
+
+Photo supply: 3 owned photos were free under the 4-article window (`nutrl-outdoor-campus-event.jpg`, `beatbox-poured-behind-bar.jpg`, `beatbox-trio-venue-activation.jpg`). That is a low-photo-supply warning. The run still publishes. Hero is one attendee holding a NUTRL can at an outdoor campus event (product). Inline frames are BEATBOX poured from two cartons (setup) and three attendees holding BEATBOX cartons outside a venue (crowd). The previous article's hero, `nutrl-attendees-sponsored-show.jpg`, was not reused. The premiere step-and-repeat stayed in the recent window and was not used.
 
 ## Run 54 research note (2026-11-28)
 
