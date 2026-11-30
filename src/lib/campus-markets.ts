@@ -37,7 +37,10 @@ export const HUB_DESCRIPTION =
   "Campus marketing by city. Each page lists only the brand activations Collegiate Agency ran in that market.";
 
 /** Sitemap lastmod for the hub and each published city page. */
-export const CAMPUS_MARKETING_UPDATED = "2026-11-19";
+export const CAMPUS_MARKETING_UPDATED = "2026-11-30";
+
+/** Meta descriptions stay inside the snippet width. The activation sentence is not trimmed to get there. */
+const CITY_META_LIMIT = 160;
 
 export const MONEY_PAGE_PATH = "/insights/college-marketing-agency";
 export const MONEY_PAGE_ANCHORS = [
@@ -254,6 +257,41 @@ export type MarketDocument = {
   cta: { title: string; href: string };
 };
 
+/**
+ * Snippet for a city page. Leads with the query, keeps the activation
+ * sentence, and ends with a form CTA. A city that cannot fit the full lead
+ * keeps the query and the sentence, and shortens the lead or the CTA.
+ */
+export function cityMetaDescription(market: CampusMarket): string {
+  const phrase = `College marketing agency in ${market.city}`;
+  const facts = market.description;
+  const cta = "Send a brief.";
+  const candidates = [
+    `${phrase} for brands reaching college students. ${facts} ${cta}`,
+    `${phrase} for brands. ${facts} ${cta}`,
+    `${phrase}. ${facts} ${cta}`,
+    `${phrase}. ${facts}`,
+  ];
+  const fit = candidates.find((text) => text.length <= CITY_META_LIMIT && text.includes(facts));
+  if (!fit || !fit.startsWith(phrase)) {
+    throw new Error(
+      `City meta description cannot keep the query and activation facts within ${CITY_META_LIMIT} characters for ${market.city}`,
+    );
+  }
+  return fit;
+}
+
+/** First paragraph. The query appears once, then the existing activation sentence. */
+export function cityIntro(market: CampusMarket): string {
+  const phrase = `college marketing agency in ${market.city}`;
+  const intro = `Collegiate Agency is a ${phrase} for brands. ${market.intro}`;
+  const firstWords = intro.split(/\s+/).slice(0, 40).join(" ");
+  if (intro.split(phrase).length - 1 !== 1 || !firstWords.includes(phrase)) {
+    throw new Error(`${market.slug} intro must use "${phrase}" once in the first 40 words`);
+  }
+  return intro;
+}
+
 export function marketDocument(market: CampusMarket): MarketDocument {
   const titleLead = `College Marketing Agency in ${market.city}`;
   const resolved = resolveDocumentTitle(titleLead).text;
@@ -261,14 +299,15 @@ export function marketDocument(market: CampusMarket): MarketDocument {
     throw new Error(`City title is ${resolved.length} characters: ${resolved}`);
   }
   if (market.description.length > 155) {
-    throw new Error(`City meta description is ${market.description.length} characters: ${market.description}`);
+    throw new Error(`City activation sentence is ${market.description.length} characters: ${market.description}`);
   }
+  const description = cityMetaDescription(market);
   return {
-    h1: `College marketing in ${market.city}`,
+    h1: titleLead,
     titleLead,
-    description: market.description,
+    description,
     path: cityPath(market.slug),
-    intro: market.intro,
+    intro: cityIntro(market),
     ranHeading: `What Collegiate Agency ran in ${market.city}`,
     activations: market.activations.map((item) => ({
       brand: item.brand,
