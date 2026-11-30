@@ -166,6 +166,7 @@ test("campus markets publish only cities with at least one activation", async ()
     assert.ok(urls.includes(`https://collegiateagency.com/campus-marketing/${slug}`), slug);
   }
   assert.equal(urls.includes("https://collegiateagency.com/campus-marketing/tampa"), false);
+  assert.equal(markets.CAMPUS_MARKETING_UPDATED, "2026-11-30");
   const byLoc = new Map(sitemap().map((entry) => [entry.url, entry]));
   for (const url of [
     "https://collegiateagency.com/campus-marketing",
@@ -184,14 +185,33 @@ test("campus markets publish only cities with at least one activation", async ()
 
   for (const market of markets.publishedMarkets()) {
     const doc = markets.marketDocument(market);
-    assert.ok(doc.description.length <= 155, `${doc.description.length}: ${doc.description}`);
+    const query = `College marketing agency in ${market.city}`;
+    const facts = market.description;
+    const cta = "Send a brief.";
+    const metaCandidates = [
+      `${query} for brands reaching college students. ${facts} ${cta}`,
+      `${query} for brands. ${facts} ${cta}`,
+      `${query}. ${facts} ${cta}`,
+      `${query}. ${facts}`,
+    ];
+    const expectedMeta = metaCandidates.find((text) => text.length <= 160);
+    assert.equal(doc.description, expectedMeta, market.slug);
+    assert.equal(doc.description.includes(facts), true, doc.description);
     const resolved = resolveDocumentTitle(doc.titleLead).text;
     assert.ok(resolved.length <= TITLE_LIMIT, `${resolved} (${resolved.length})`);
     assert.equal(titles.has(resolved), false, resolved);
     assert.notEqual(resolved, moneyTitle);
     titles.add(resolved);
-    assert.equal(doc.h1, `College marketing in ${market.city}`);
+    assert.equal(doc.h1, `College Marketing Agency in ${market.city}`);
+    assert.equal(doc.h1, doc.titleLead);
     assert.equal(doc.titleLead, `College Marketing Agency in ${market.city}`);
+    const openingPhrase = `college marketing agency in ${market.city}`;
+    assert.equal(
+      doc.intro,
+      `Collegiate Agency is a ${openingPhrase} for brands. ${market.intro}`,
+    );
+    assert.equal(doc.intro.split(openingPhrase).length - 1, 1, doc.intro);
+    assert.equal(doc.intro.split(/\s+/).slice(0, 40).join(" ").includes(openingPhrase), true, doc.intro);
 
     const meta = pageMetadata({ title: doc.titleLead, description: doc.description, path: doc.path });
     assert.equal(meta.alternates.canonical, doc.path);
