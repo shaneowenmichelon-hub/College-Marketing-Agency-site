@@ -66,7 +66,10 @@ function assertTopicFaqs(slug: string, items: ServiceFaq[]) {
       if (match[1].trim().length < 4) {
         throw new Error(`${slug} hub FAQ anchor is too short: ${match[1]}`);
       }
-      if (!ALLOWED_HREF.test(match[2])) {
+      const ownerArticle =
+        slug === "student-influencers" &&
+        (match[2] === "/insights/campus-influencers" || match[2] === "/insights/student-influencer-marketing");
+      if (!ALLOWED_HREF.test(match[2]) && !ownerArticle) {
         throw new Error(`${slug} hub FAQ link is not an allowed URL: ${match[2]}`);
       }
     }
@@ -97,7 +100,7 @@ function replyAnswer(): string {
 
 const FAQ_TITLES: Record<string, string> = {
   "campus-events-and-activations": "Questions brands ask about campus activations.",
-  "student-influencers": "Questions brands ask about campus influencers.",
+  "student-influencers": "Questions brands ask about student creator programs.",
 };
 
 function faqsFor(slug: string): ServiceFaq[] {
@@ -134,24 +137,24 @@ function faqsFor(slug: string): ServiceFaq[] {
   if (slug === "student-influencers") {
     return [
       {
-        question: "What are campus influencers?",
-        answer: `Campus influencers are student creators tied to a target school, not a national lifestyle audience. ${siteConfig.companyName} treats campus fit, the brief, and a recap as one program brands hire to reach college students.`,
+        question: "Which guide should a brand read first?",
+        answer: `For a brand campaign built on campus creators, start with [campus influencers](/insights/campus-influencers). For vetting, briefs, disclosure, and content rights, read [student influencer marketing](/insights/student-influencer-marketing). ${siteConfig.companyName} is the college marketing agency brands hire to run that work.`,
       },
       {
-        question: "What is student influencer marketing?",
-        answer: `Student influencer marketing, in these guides, is how a brand finds campus creators, briefs them, and ties their content to a campus moment. ${siteConfig.companyName} is the college marketing agency brands hire to run that work for college students, and a creator job the published rates do not cover is quoted per campaign.`,
-      },
-      {
-        question: "How should a brand hire campus creators?",
+        question: "How does a brand hire student creators through Collegiate Agency?",
         answer: `Brands hire ${siteConfig.companyName} to vet campus creators for school fit and to tie their content to a live campus moment, including [campus events](/services/events) or a [brand ambassador program](/services/brand-ambassadors). ${replyAnswer()}`,
       },
       {
-        question: "How much does student influencer marketing cost?",
+        question: "How much does a student creator program cost?",
         answer: `${siteConfig.companyName} does not publish a separate rate for student influencer marketing. A creator job the published rates do not cover is quoted per campaign, and the ambassador program is ${ambassadorRate} when that is the job.`,
       },
       {
-        question: "Where does Collegiate Agency run campus influencer programs?",
+        question: "Where does Collegiate Agency run student creator programs?",
         answer: placeAnswer(),
+      },
+      {
+        question: "What do these guides cover?",
+        answer: `These guides cover campus fit, the brief, a recap, and tying content to a campus moment for brands that hire ${siteConfig.companyName}.`,
       },
     ];
   }
