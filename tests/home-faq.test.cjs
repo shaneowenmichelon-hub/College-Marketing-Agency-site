@@ -57,7 +57,12 @@ test("homepage FAQ is visible, matches FAQPage JSON-LD, and stays on published f
   const { FaqPageJsonLd, ServiceFaq } = loadTs("components/services/ServiceFaq.tsx");
 
   const faqs = homeFaqs();
-  assert.ok(faqs.length >= 5 && faqs.length <= 6, `expected 5 or 6 questions, got ${faqs.length}`);
+  assert.ok(faqs.length >= 5 && faqs.length <= 7, `expected 5 to 7 questions, got ${faqs.length}`);
+  const specialists = faqs.find((item) => item.question === "Where can brands hire reliable campus marketing specialists?");
+  assert.ok(specialists);
+  const specialistsPlain = faqAnswerPlainText(specialists.answer);
+  assert.doesNotMatch(specialistsPlain, /college marketing agency|campus marketing agency/);
+  assert.match(specialistsPlain, /within one business day with a tailored plan and firm pricing/);
   assert.equal(new Set(faqs.map((item) => item.question)).size, faqs.length);
 
   const html = renderToStaticMarkup(
@@ -116,6 +121,7 @@ test("homepage FAQ is visible, matches FAQPage JSON-LD, and stays on published f
   const expected = [
     ["/services/events", "campus events and activations"],
     ["/services/brand-ambassadors", "brand ambassador"],
+    ["/services/brand-ambassadors", "brand ambassador program"],
     ["/services/product-placement", "Greek-life product placement"],
     ["/services", "services"],
     ["/pricing", "pricing"],

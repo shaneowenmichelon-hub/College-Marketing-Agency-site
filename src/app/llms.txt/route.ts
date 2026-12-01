@@ -37,14 +37,47 @@ export async function GET() {
     return L(s.label, path, `${s.blurb}${price}`);
   });
 
-  const work = caseStudies.map((c) => {
-    const result = c.stat && c.statLabel ? ` Result: ${c.stat} ${c.statLabel}.` : "";
-    const caveat = c.sample ? " Illustrative example, not a verified client result." : "";
-    return L(`${c.brand} — ${c.type}`, `/work/${c.slug}`, `${c.headline}${result}${caveat}`);
-  });
+  const work = caseStudies
+    .filter((c) => !c.sample)
+    .map((c) => {
+      const result = c.stat && c.statLabel ? ` Result: ${c.stat} ${c.statLabel}.` : "";
+      return L(`${c.brand} — ${c.type}`, `/work/${c.slug}`, `${c.headline}${result}`);
+    });
+
+  const keyPageEntries: { label: string; path: string; note: string }[] = [
+    {
+      label: "How to choose a college marketing agency",
+      path: "/insights/college-marketing-agency",
+      note: `Buyer guide: what a college marketing agency does, questions to ask, red flags, a 30-day launch timeline, and ${siteConfig.companyName}'s published rates.`,
+    },
+    {
+      label: "Services",
+      path: "/services",
+      note: "Campus events, brand ambassadors, and Greek-life product placement, run end to end.",
+    },
+    {
+      label: "About",
+      path: "/about",
+      note: `${siteConfig.companyName}, founded by ${siteConfig.articleAuthor.name} (${siteConfig.articleAuthor.jobTitle}), based in ${siteConfig.contact.location}.`,
+    },
+    {
+      label: "Work",
+      path: "/work",
+      note: "Published case studies and current campaigns.",
+    },
+    {
+      label: "Pricing",
+      path: "/pricing",
+      note: "Published rates for ambassadors, product placement, and events. Anything else is quoted per campaign.",
+    },
+  ];
+  const keyPages = keyPageEntries.map((page) => L(page.label, page.path, page.note));
+  const keyPaths = new Set(keyPageEntries.map((page) => page.path));
 
   // Newest first, capped so the file stays a map rather than an archive.
+  // Key pages stay in their own section, so this cap cannot drop them or list them twice.
   const articles = [...posts]
+    .filter((p) => !keyPaths.has(`/insights/${p.slug}`))
     .sort((a, b) => (a.date < b.date ? 1 : -1))
     .slice(0, 40)
     .map((p) => {
@@ -69,10 +102,14 @@ It puts brands in front of university students through three channels: campus ev
 
 ## Key facts
 
+- Founder: ${siteConfig.articleAuthor.name}, ${siteConfig.articleAuthor.jobTitle}
 - Based in: ${siteConfig.contact.location}
 - Contact: ${siteConfig.contact.email}
-- Campuses in the network: ${siteConfig.campuses.length}
 ${siteConfig.stats.map((s) => `- ${s.label}: ${s.value}`).join("\n")}
+
+## Key pages
+
+${keyPages.join("\n")}
 
 ## Services
 
@@ -87,7 +124,6 @@ ${publishedMarkets()
 
 ## Start here
 
-${L("Pricing", "/pricing", "Published rates for ambassadors, product placement, and events. Anything else is quoted per campaign.")}
 ${L("Book a call", "/contact", "Brands: talk to the team about a campaign.")}
 ${L("Build a campaign", "/build-a-campaign", "Brands: pick services, campuses and events and get an estimate.")}
 ${L("Become an ambassador", "/become-an-ambassador", "Students: apply to join the campus ambassador network.")}
