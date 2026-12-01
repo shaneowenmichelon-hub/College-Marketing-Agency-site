@@ -1,6 +1,6 @@
 # SEO Keyword Map
 
-Last updated: 2026-11-30
+Last updated: 2026-12-01
 
 Method: refreshed for brand-buyer inbound after reviewing the live `/insights/` sitemap, local MDX articles, the autopublisher state, and public search results for campus marketing, experiential, activation, sampling, and college agency queries on 2026-10-08. Search volume and numeric difficulty tools were not available in this environment, so volume is omitted and difficulty is qualitative marked ESTIMATE. Competing URLs are observed public search results where parseable. Competing URLs are not endorsed sources.
 
@@ -92,6 +92,43 @@ Method: refreshed for brand-buyer inbound after reviewing the live `/insights/` 
 - 2026-11-27 - `college marketing for fitness brands` - `/insights/college-marketing-for-fitness-brands`
 - 2026-11-28 - `college marketing for gaming brands` - `/insights/college-marketing-for-gaming-brands`
 - 2026-11-30 - `college marketing for telecom brands` - `/insights/college-marketing-for-telecom-brands`
+- 2026-12-01 - `college marketing for streaming brands` - `/insights/college-marketing-for-streaming-brands`
+
+## Run 56 research note (2026-12-01)
+
+Primary chosen: `college marketing for streaming brands`.
+
+The term is the open vertical runner-up from the run 55 note. It is outside the 60-day lockout, not on the reserved pillar list, and not already an article. It was not in `keyword-map.md`, `publish-log.md`, `keyword-queue.json`, or `content/blog` before this run. The slug matches the keyword and does not contain `agency`. The title is `College Marketing for Streaming Brands: Trials, Screenings, and Premieres`. The closest existing title, `College Marketing for Gaming Brands: Labs, Watch Parties, and Streams`, scores 0.761 on a sequence match, under the 0.88 duplicate-title threshold. It is outside the ambassador cluster being consolidated in `content/seo/backlog.md`. Collegiate Agency had no streaming article. The page is a vertical hiring guide: a written yes for the room, the offer that is live that day, and a code the brand already tracks. The staffed hour, a chapter placement, and a month of posts stay separate lines. It links the gaming, telecom, and college-sports guides instead of restating them. A gameplay watch party stays on the gaming guide. A home-internet bundle stays on the telecom guide. A stadium hour or an athletics mark stays on the college-sports guide. Competitor performance figures are left out. This page is not a price quote beyond the published rates, and it is not legal advice.
+
+The money-page link uses the anchor `college advertising agency`. `college marketing agency` was used on run 55. `student marketing agency` was used on run 54. The phrase `campus marketing agency` links to `/services`. The ambassador-hiring link uses `college brand ambassador agency` and points at `/services/brand-ambassadors`.
+
+`next_run_at` was 2026-12-01T16:10:44-06:00. The publish log time is at or after that clock, and the next run advances from the live check so the cadence does not publish early or burst a second article.
+
+Dated pages cited in the article, re-opened 2026-12-01:
+
+- Peacock, Christopher Rosa, "Students and Young Adults Can Now Join Peacock at a Big Discount: Details," updated September 3, 2026 (https://www.peacocktv.com/blog/peacock-student-discount). Eligible students and young adults ages 18 to 24 can get Peacock Premium for $6.99 a month for 12 months, instead of $12.99 a month, and can renew each year if they are still eligible. Students redeem at PeacockTV.com/student. People ages 18 to 24 redeem at PeacockTV.com/young-adult. Peacock uses SheerID to verify, then sends a promo code. It is not a Collegiate Agency offer, and the article says those prices are not a promise for a later date.
+- Greenhouse job page, "Tubi College Brand Manager," Archrival Agents and Tubi, `published_at` August 11, 2026 (https://job-boards.greenhouse.io/tubi/jobs/8121879). The role is labeled National - College Campus. It asks a student to host up to three campus screenings in the academic year, post on Instagram and TikTok, pitch one campus activation, and help drive registrations. The hourly pay on the posting was not copied. The posting is not a room reservation and not a Collegiate Agency program.
+- Peacock, Matthew Jackson, "How to Watch College Football Streaming on Peacock," updated November 17, 2026 (https://www.peacocktv.com/blog/how-to-watch-college-football-streaming-on-peacock). Peacock streams every college football game broadcast by NBC Sports during the 2026-2027 season, including Big Ten matchups and all Notre Dame home games. Select Big Ten games sit under the Big Ten hub. The page says content availability may vary over time. It is not a campus permit and not a Collegiate Agency result.
+- Federal Trade Commission, "Guides Concerning the Use of Endorsements and Testimonials in Advertising," Federal Register, July 26, 2023, effective that day (https://www.govinfo.gov/content/pkg/FR-2023-07-26/html/2023-14795.htm). A material connection needs to be disclosed when a significant minority of the audience does not understand or expect the connection. Clear and conspicuous means difficult to miss and easily understandable by ordinary consumers. For an online disclosure to work, it has to be unavoidable. A profile-only disclosure is easy to miss. A disclosure behind a "more" control is one people can miss when the post itself is visible. Example 9 is a college student who earns points for posts and can exchange them for prizes such as concert tickets or electronics.
+
+Read the same day and not cited. Performance lines on these pages were not copied. Pages without a publication date were not used as article sources:
+
+- YMC, "FilmStruck College Ambassador Program" (https://youthmarketing.com/case-study/filmstruck/). No publication date on the fetched page. The page describes a college ambassador program aimed at free-trial sign-ups and paid subscribers. Engaged-student, microsite, trial, and subscriber totals were not copied.
+- Archrival, "Spotify Campus Program" (https://archrival.com/case-studies/the-spotify-campus-program). No publication date on the fetched page. The page describes a student bundle with Hulu and SHOWTIME, campus ambassadors, and a SHOWTIME watch party at Howard University. Awareness, impression, and subscriber lines were not copied.
+- VIBRANT Marketing, "Spotify - Campus Heroes" (https://vibrant.marketing/project/spotify-campus-heroes/). No publication date on the fetched page. The page describes an 8-week Canadian campus program, a 16-stop truck tour, and student brand managers for Spotify Student Premium. The subscription-increase line was not copied.
+- The Campus Agency, "NBA League Pass" (https://thecampusagency.com/nba-league-pass-marketing-case-study/). No publication date on the fetched page. The body says the ambassador program launched in the fall 2023 semester. Flyer, reach, impression, and click totals were not copied.
+- The Campus Agency, "YouTubeTV's on Campus Marketing Plan" (https://thecampusagency.com/youtubetvs-on-campus-marketing-plan/). No publication date on the fetched page. The page describes ambassadors, viewing parties, bookstore placement, and campus events for YouTube TV. Viewership, experience, and download totals were not copied.
+- Home From College, Julia Haber, "How Peacock Tapped Gen Z with a Big Ten Campus Competition" (https://homefromcollege.com/blog/case-studies/peacock-x-hfc). No publication date on the fetched page. The page describes Big Ten campus activations and student ambassadors for a Peacock student offer, including Ohio State, Purdue, and Iowa. Ambassador counts and sign-up claims were not copied.
+- Wisconsin Badgers, "Wisconsin on Peacock" (https://uwbadgers.com/sports/2023/9/26/wisconsin-on-peacock). The URL path contains 2023/9/26. The fetched article body did not display a separate publication date, so it was not cited. Plan prices and the student-savings line on that page were not copied.
+
+Runner-ups, not locked:
+
+- `college marketing for travel brands`. Overlaps the published spring-break marketing guide. Not chosen.
+- `college marketing for food delivery brands`. Overlaps the published restaurant guide. Not chosen.
+- `college marketing for AI/tech tool brands`. Overlaps the published college app marketing guide and the ambassador cluster. Not chosen.
+- `college marketing for music brands`. Overlaps festival sponsorship. Not chosen.
+
+Photo supply: 3 owned photos were free under the 4-article window (`beatbox-stage-crowd-festival.jpg`, `nutrl-bar-takeover.jpg`, `bloom-sampling-campus-nightlife.jpg`). That is a low-photo-supply warning. The run still publishes. Hero is a BEATBOX carton held toward a stage and crowd (product). Inline frames are a NUTRL bar setup with a bartender holding a can (setup) and one attendee holding a Bloom can at a nightlife event (crowd). The previous article's hero, `nutrl-outdoor-campus-event.jpg`, was not reused. The premiere step-and-repeat stayed in the recent window and was not used. The slug does not contain `agency`, so that frame would have been legal on rights grounds if it had been outside the window.
 
 ## Run 55 research note (2026-11-30)
 
