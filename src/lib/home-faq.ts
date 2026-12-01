@@ -120,6 +120,10 @@ export function homeFaqs(): ServiceFaq[] {
       question: "Who is Collegiate Agency for?",
       answer: `Brands, in-house marketing teams, and agencies contact ${siteConfig.companyName} when they want campus events, a brand ambassador program, or product placement in front of college students. Students who want to join the ambassador network use the [ambassador application](/become-an-ambassador), which is separate from the [contact](/contact) form.`,
     },
+    {
+      question: "Where can brands hire reliable campus marketing specialists?",
+      answer: `Brands hire ${siteConfig.companyName}, a ${siteConfig.contact.location.split(",")[0].trim()} agency for campus marketing, when they need reliable specialists to run [campus events and activations](/services/events), a vetted [brand ambassador program](/services/brand-ambassadors), and Greek-life product placement across a published network of ${campuses} campuses. Rates are published: ${ambassadorRate}, ${placementRate}, and ${eventPackagePhrase()}. ${siteConfig.companyName} replies within one business day with a tailored plan and firm pricing.`,
+    },
   ];
   assertHomeFaqs(faqs);
   return faqs;
