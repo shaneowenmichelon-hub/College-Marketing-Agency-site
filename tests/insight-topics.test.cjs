@@ -408,7 +408,7 @@ test("each topic hub renders one FAQPage that matches the visible FAQ", () => {
 
   const expectedTitles = {
     "campus-events-and-activations": "Campus Activations for Brands | Collegiate Agency",
-    "student-influencers": "Campus Influencers for Brands | Collegiate Agency",
+    "student-influencers": "Student Creator Guides for Brands | Collegiate Agency",
   };
 
   for (const topic of insightTopics) {
@@ -471,10 +471,50 @@ test("each topic hub renders one FAQPage that matches the visible FAQ", () => {
     assert.ok(insightTopicFaqTitle(topic.slug).length > 10, topic.slug);
   }
 
-  const influencers = `${insightTopics.find((topic) => topic.slug === "student-influencers").description} ${insightTopicFaqs("student-influencers").map((item) => item.question).join(" ")}`;
-  assert.match(influencers, /campus influencers/i);
-  assert.match(influencers, /student influencer marketing/i);
-  assert.match(influencers, /campus creators/i);
+  const studentTopic = insightTopics.find((topic) => topic.slug === "student-influencers");
+  const studentTitle = resolveDocumentTitle(studentTopic.title).text;
+  assert.equal(studentTitle.includes("Campus Influencers"), false);
+  assert.equal(studentTopic.ogTitle, "Student creator guides");
+  assert.equal(
+    studentTopic.intro,
+    "Collegiate Agency is a college marketing agency brands hire to reach college students. These guides cover student creator programs: finding creators who fit a school, briefing them, and tying their content to a campus moment.",
+  );
+  assert.doesNotMatch(studentTopic.description, /campus influencers/i);
+  assert.doesNotMatch(studentTopic.description, /student influencer marketing/i);
+  assert.doesNotMatch(studentTopic.intro, /campus influencers/i);
+  assert.doesNotMatch(studentTopic.intro, /student influencer marketing/i);
+  assert.equal(insightTopicFaqTitle("student-influencers"), "Questions brands ask about student creator programs.");
+  const studentFaqs = insightTopicFaqs("student-influencers");
+  assert.deepEqual(
+    studentFaqs.map((item) => item.question),
+    [
+      "Which guide should a brand read first?",
+      "How does a brand hire student creators through Collegiate Agency?",
+      "How much does a student creator program cost?",
+      "Where does Collegiate Agency run student creator programs?",
+      "What do these guides cover?",
+    ],
+  );
+  for (const topic of insightTopics) {
+    for (const item of insightTopicFaqs(topic.slug)) {
+      assert.doesNotMatch(item.question, /campus influencers/i, `${topic.slug}: ${item.question}`);
+      assert.doesNotMatch(item.question, /student influencer marketing/i, `${topic.slug}: ${item.question}`);
+    }
+  }
+  const firstAnswer = studentFaqs[0].answer;
+  assert.deepEqual(
+    [...firstAnswer.matchAll(/\[([^\]]+)\]\(([^)\s]+)\)/g)].map((match) => [match[1], match[2]]),
+    [
+      ["campus influencers", "/insights/campus-influencers"],
+      ["student influencer marketing", "/insights/student-influencer-marketing"],
+    ],
+  );
+  const firstHtml = renderToStaticMarkup(React.createElement(ServiceFaq, { items: [studentFaqs[0]] }));
+  assert.match(firstHtml, /<a[^>]*href="\/insights\/campus-influencers"[^>]*>campus influencers<\/a>/);
+  assert.match(
+    firstHtml,
+    /<a[^>]*href="\/insights\/student-influencer-marketing"[^>]*>student influencer marketing<\/a>/,
+  );
   const events = insightTopicFaqs("campus-events-and-activations").map((item) => `${item.question} ${item.answer}`).join(" ");
   assert.match(events, /campus activations/i);
   assert.match(events, /does not publish a fixed number of weeks/i);

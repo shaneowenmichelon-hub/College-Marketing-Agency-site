@@ -88,17 +88,17 @@ export const insightTopics: InsightTopic[] = [
   },
   {
     slug: "student-influencers",
-    title: "Campus Influencers for Brands",
+    title: "Student Creator Guides for Brands",
     description:
-      "Campus influencers and student influencer marketing for brands hiring Collegiate Agency. Guides on campus creators that brands brief to reach college students.",
+      "Guides for brands hiring Collegiate Agency to run student creator programs: vetting creators for school fit, the brief, and tying posts to a campus event.",
     heading: "Student influencers and campus content.",
     breadcrumb: "Student influencers and content",
     navLabel: "Student influencers and content",
     intro:
-      "Collegiate Agency is a college marketing agency brands hire to reach college students. These articles cover campus influencers and student influencer marketing: finding campus creators, briefing them, and tying their content to a campus moment.",
+      "Collegiate Agency is a college marketing agency brands hire to reach college students. These guides cover student creator programs: finding creators who fit a school, briefing them, and tying their content to a campus moment.",
     serviceHref: "/services/brand-ambassadors",
     serviceLabel: "See the brand ambassador program",
-    ogTitle: "Campus influencers",
+    ogTitle: "Student creator guides",
     ogAccent: "Creators brands hire",
   },
 ];
