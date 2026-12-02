@@ -285,6 +285,66 @@ test("updated dates use the same value as JSON-LD dateModified on insights and w
   assert.match(insightPage, /<ArticleByline author=\{post\.author\} date=\{post\.date\} dateModified=\{post\.dateModified\}/);
 });
 
+test("three guides link college marketing campaigns with one exact body anchor each", () => {
+  const { getPost, posts } = loadTs("lib/content.ts");
+  const expected = {
+    "college-marketing-strategy": "college marketing campaigns",
+    "how-to-market-to-college-students": "college advertising campaigns",
+    "college-event-marketing-agency": "campus advertising",
+  };
+  const target = "/insights/college-marketing-campaigns";
+  const kept = {
+    "college-marketing-strategy": {
+      title: "College Marketing Strategy: Build a Campus Plan That Works",
+      primaryKeyword: "college marketing strategy",
+      date: "2026-08-20",
+    },
+    "how-to-market-to-college-students": {
+      title: "How to Market to College Students Without Wasting Budget",
+      primaryKeyword: "how to market to college students",
+      date: "2026-09-01",
+    },
+    "college-event-marketing-agency": {
+      title: "College Event Marketing Agency: What to Buy and What to Skip",
+      primaryKeyword: "college event marketing agency",
+      date: "2026-11-02",
+    },
+  };
+
+  for (const [slug, anchor] of Object.entries(expected)) {
+    const post = getPost(slug);
+    assert.equal(post.dateModified, "2026-12-02", slug);
+    assert.equal(post.date, kept[slug].date, slug);
+    assert.equal(post.title, kept[slug].title, slug);
+    assert.equal(post.primaryKeyword, kept[slug].primaryKeyword, slug);
+    const paragraphs = post.body.filter((block) => block.type === "p");
+    const paragraphLinks = paragraphs.flatMap((block) => linksIn(block.html || ""));
+    const hits = paragraphLinks.filter((link) => link.href === target && link.anchor === anchor);
+    assert.equal(hits.length, 1, `${slug} paragraph anchor`);
+    const bodyHits = linksIn(bodyText(post)).filter((link) => link.href === target);
+    assert.equal(bodyHits.length, 1, `${slug} body`);
+    assert.equal(bodyHits[0].anchor, anchor, slug);
+    const headings = post.body.filter((block) => block.type === "h2").map((block) => block.html || block.text || "");
+    assert.equal(headings.some((html) => html.includes(target) || html.includes(anchor)), false, slug);
+    assert.equal(JSON.stringify(post.faq || []).includes(target), false, slug);
+    assert.equal(JSON.stringify(post.faq || []).includes(`[${anchor}]`), false, slug);
+  }
+
+  const campaign = getPost("college-marketing-campaigns");
+  assert.equal(campaign.dateModified, "2026-11-22");
+  assert.equal(campaign.primaryKeyword, "college marketing campaigns");
+  assert.equal(campaign.title, "College Marketing Campaigns: What Brands Can Run");
+
+  for (const post of posts) {
+    for (const link of linksIn(bodyText(post))) {
+      const owner = Object.entries(expected).find(([, anchor]) => anchor === link.anchor);
+      if (!owner) continue;
+      assert.equal(post.slug, owner[0], `${post.slug} reuses "${link.anchor}"`);
+      assert.equal(link.href, target, `${post.slug} ${link.anchor}`);
+    }
+  }
+});
+
 test("two varied inlinks point at each wave-2 target, and the exact agency anchor stays on the money page", () => {
   const { posts } = loadTs("lib/content.ts");
   const targets = {
