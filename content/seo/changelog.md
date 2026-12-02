@@ -1,5 +1,19 @@
 # SEO changelog
 
+## 2026-12-02 — Exact-anchor inlinks to college marketing campaigns (C13)
+
+No new article. No new page. No redirect. No layout change. Titles, meta titles, meta descriptions, H1s, slugs, FAQs, short answers, and canonicals are unchanged. `/insights/college-marketing-campaigns` was not edited. The byline stays Shane Michelon, Founder. The inquiry path stays the form. `content/seo/publish-log.md`, `content/seo/autopublish-state.json`, `content/seo/keyword-map.md`, and `scripts/collegiate_seo_autopublish.py` were not edited. No new statistic, client, result, review, price, or claim was added.
+
+Google Search Console connector, sc-domain:collegiateagency.com, web, final data Nov 3–30 2026, pulled Dec 2 2026 10:31 AM ET. `/insights/college-marketing-campaigns` had 0 clicks, 80 impressions, average position 16.6. Queries on that page, all 0 clicks: "college advertising campaigns" 11 impressions, position 16.2; "college marketing campaigns" 10 impressions, position 15.4; "campus advertising" 6 impressions, position 27.2. Review date Dec 16, 2026.
+
+Each source now has exactly one body link to `/insights/college-marketing-campaigns`, in a sentence about picking a campaign by format: a sample, a pop-up, a sponsored event, placement, or posts, each priced as its own line.
+
+- `/insights/college-marketing-strategy` — `college marketing campaigns`
+- `/insights/how-to-market-to-college-students` — `college advertising campaigns`
+- `/insights/college-event-marketing-agency` — `campus advertising`
+
+`dateModified` is `2026-12-02` on those three files. Publish dates stay the same, so those three sitemap `lastmod` values are `2026-12-02`. `/insights` follows the newest-revision rule, so its sitemap `lastmod` moves to `2026-12-02`. Its title, copy, and FAQ were not edited. `/insights/topics/campus-events-and-activations` includes the college event marketing article, so that hub follows the same rule to `2026-12-02`. Its title, copy, and FAQ were not edited. `/insights/topics/student-influencers` stays `2026-11-26`.
+
 ## 2026-12-01 — College marketing for streaming brands
 
 New insight at `/insights/college-marketing-for-streaming-brands`. Primary keyword `college marketing for streaming brands`. Buyer is a subscription service, a free ad-supported streamer, or a live-sports stream hiring a campus partner. The page requires a written yes for the room, the offer that is live that day, and a code the brand already tracks. The staffed hour, a sorority placement, and a month of posts stay separate lines. It links to `/insights/college-marketing-for-gaming-brands`, `/insights/college-marketing-for-telecom-brands`, and `/insights/college-sports-marketing-agency` instead of restating those guides. The one link to `/insights/college-marketing-agency` uses the anchor `college advertising agency`. `campus marketing agency` links to `/services`. The ambassador link uses `college brand ambassador agency` and points at `/services/brand-ambassadors`. Dated sources re-opened the same day are Peacock's student-discount post (updated September 3, 2026), the Tubi College Brand Manager Greenhouse posting (published August 11, 2026), Peacock's college-football streaming post (updated November 17, 2026), and the FTC endorsement guides (July 26, 2023). No competitor performance figure, client result, or subscriber forecast was added. Hero and two inline photos are owned activation frames outside the previous four articles. `date` and `dateModified` are 2026-12-01, so the article sitemap `lastmod` is 2026-12-01. The sitemap is generated from posts, so `/insights` `lastmod` moves to 2026-12-01. The article is not assigned to a topic hub.
