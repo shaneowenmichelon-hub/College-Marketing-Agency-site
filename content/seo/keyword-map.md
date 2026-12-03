@@ -1,6 +1,6 @@
 # SEO Keyword Map
 
-Last updated: 2026-12-01
+Last updated: 2026-12-03
 
 Method: refreshed for brand-buyer inbound after reviewing the live `/insights/` sitemap, local MDX articles, the autopublisher state, and public search results for campus marketing, experiential, activation, sampling, and college agency queries on 2026-10-08. Search volume and numeric difficulty tools were not available in this environment, so volume is omitted and difficulty is qualitative marked ESTIMATE. Competing URLs are observed public search results where parseable. Competing URLs are not endorsed sources.
 
@@ -93,6 +93,42 @@ Method: refreshed for brand-buyer inbound after reviewing the live `/insights/` 
 - 2026-11-28 - `college marketing for gaming brands` - `/insights/college-marketing-for-gaming-brands`
 - 2026-11-30 - `college marketing for telecom brands` - `/insights/college-marketing-for-telecom-brands`
 - 2026-12-01 - `college marketing for streaming brands` - `/insights/college-marketing-for-streaming-brands`
+- 2026-12-03 - `college marketing for consumer electronics brands` - `/insights/college-marketing-for-consumer-electronics-brands`
+
+## Run 57 research note (2026-12-03)
+
+Primary chosen: `college marketing for consumer electronics brands`.
+
+The term is outside the 60-day lockout, not on the reserved pillar list, and not already an article. It was not in `keyword-map.md`, `publish-log.md`, `keyword-queue.json`, or `content/blog` before this run. The slug matches the keyword and does not contain `agency`. The title is `College Marketing for Consumer Electronics Brands: Demos, Loaners, and Posts`. The closest existing title, `College Marketing for Telecom Brands: Plans, Ports, and Hours`, scores 0.730 on a sequence match, under the 0.88 duplicate-title threshold. It is outside the ambassador cluster being consolidated in `content/seo/backlog.md`. Collegiate Agency had no consumer electronics article. The page is a vertical hiring guide: a written yes for the table, the demo or loaner that is live that day, and a code the brand already tracks. The staffed hour, a chapter placement, and a month of posts stay separate lines. It links the telecom, gaming, and streaming guides instead of restating them. A phone plan or a number port stays on the telecom guide. A gameplay lab or a game watch party stays on the gaming guide. A screening or a student streaming plan stays on the streaming guide. Competitor performance figures are left out. This page is not a price quote beyond the published rates, and it is not legal advice.
+
+The money-page link uses the anchor `student marketing agency`. `college advertising agency` was used on run 56. `college marketing agency` was used on run 55. `student marketing agency` was used on run 54. The phrase `campus marketing agency` links to `/services`. The ambassador-hiring link uses `college brand ambassador agency` and points at `/services/brand-ambassadors`.
+
+`next_run_at` was 2026-12-03T04:41:45-06:00. The publish log time is at or after that clock, and the next run advances from the live check so the cadence does not publish early or burst a second article.
+
+Dated pages cited in the article, re-opened 2026-12-03:
+
+- HARMAN, "JBL Campus Returns with a New Generation of Student Athletes and Creators Driving Culture Through Sound," October 20, 2025, Stamford, Connecticut (https://news.harman.com/releases/jbl-campus-returns-with-a-new-generation-of-student-athletes-and-creators-driving-culture-through-sound). The release says JBL Campus returned with in-person work at the University of South Carolina during a football game against the University of Oklahoma. A content creator handed out JBL products and merch. The release says the program will keep using social posts, on-campus pop-ups, and surprise giveaways, including the JBL Grip speaker. It is not a Collegiate Agency result, and a stadium handout is not permission to use a school's mark.
+- Marketing Dive, Chris Kelly, "How JBL's college marketing is evolving to deliver long-term brand value," December 18, 2024 (https://www.marketingdive.com/news/jbl-campus-college-nil-gen-z-marketing/735634/). Chris Epple, vice president of marketing for the Americas at Harman, says the campus work covers music, lifestyle, fashion, and dorm life, not only sports, and that brands still need to be present with students while social posts carry the message. Impression totals on the page were not copied. It is not a Collegiate Agency result. On 2026-12-03 an HTTP client received 403 for that host, so the URL stays in the article as text and is not a markdown link.
+- Youthfluence, Nitish Ranjan, "Campus ambassador program for smartphone and electronics brands in India," published November 4, 2026 (https://www.youthfluence.in/youth-intelligence/campus-ambassador-program-for-smartphone-and-electronics-brands/). The guide says a phone or electronics program puts the device in a student's hand, and it tells the brand to keep a sign-out log, reset the unit between students, and keep personal logins off the demo unit. It also says the student should not sell the device at the table or promise a price the brand did not approve. The guide is about colleges in India. It is not a U.S. campus rule and not a Collegiate Agency result. Motorola counts and rupee ranges on the page were not copied.
+- HARMAN, January 24, 2024, Stamford, Connecticut (https://news.harman.com/releases/jbl-launches-nil-student-influencer-program-jbl-campus-to-empower-eardividuals-across-college-campuses). The release announces JBL Campus and says the program pairs student athletes and lifestyle influencers on U.S. campuses who post on TikTok and Instagram. The page headline includes a word on the article banned-phrase list, so the article names the launch as "JBL Launches NIL and Student Influencer Program, JBL Campus" and does not copy that word. Roster counts were not copied. It is not a Collegiate Agency program.
+- Federal Trade Commission, "Guides Concerning the Use of Endorsements and Testimonials in Advertising," Federal Register, July 26, 2023, effective that day (https://www.govinfo.gov/content/pkg/FR-2023-07-26/html/2023-14795.htm). A material connection needs to be disclosed when a significant minority of the audience does not understand or expect the connection. Free or discounted products, early access, and the chance of a prize can be that connection. Clear and conspicuous means difficult to miss and easily understandable by ordinary consumers. For an online disclosure to work, it has to be unavoidable. A profile-only disclosure is easy to miss. A disclosure behind a "more" control is one people can miss when the post itself is visible. A site that ranks wireless headphones and takes money from manufacturers for a higher rank is deceptive, and a disclosure that the site receives payments does not fix a rank the payment decided. An affiliate fee should be disclosed when the site does not sell rank. Example 9 is a college student who earns points for posts and can exchange them for prizes such as concert tickets or electronics.
+
+Read the same day and not cited. Performance lines on these pages were not copied. Pages without a publication date, and the page that could not be re-opened, were not used as article sources:
+
+- YMC, "LG Electronics" / "LG College Ambassador Program" (https://youthmarketing.com/case-study/lg-electronics-campus-student-ambassador-program/). No publication date on the fetched page. The page describes campus ambassadors, on-campus activations, and short-form posts for LG. Impression, interaction, visit, post, and event totals were not copied.
+- YMC, "Samsung Campus Marketing Program" (https://youthmarketing.com/case-study/samsung-college-campus-ambassadors/). No publication date on the fetched page. The page describes ambassadors, demos, and trials for Galaxy devices. Trial, impression, activation, view, and post totals were not copied.
+- Youthfluence, "Motorola" case study (https://www.youthfluence.in/case-studies/motorola/). No publication date on the fetched page. The page describes hands-on trials and creator posts in Delhi NCR. View, like, comment, ambassador, and creator totals were not copied.
+- Fast Company, "Brands That Matter 2025" JLab college-athlete TikTok page (https://www.fastcompany.com/91446261/brands-that-matter-2025-jlab-college-athletes-tiktok). The page was not re-opened. A fetch timed out, and an HTTP client received 403. It is not cited.
+
+Runner-ups, not locked:
+
+- `college marketing for insurance brands`. Adjacent to the published fintech guide. Not chosen.
+- `college marketing for automotive brands`. Evidence is mostly old student-competition programs. Not chosen.
+- `campus marketing ROI measurement`. Overlaps the published campaigns guide and `/pricing`. Competitor ROI stats were not verifiable. Not chosen.
+- `welcome week brand activation`. Next in `keyword-queue.json` before this keyword was added, and it overlaps `/insights/back-to-school-campus-activation` and the activations cluster. Not chosen.
+- `student organization sponsorship for brands`. Overlaps the sponsorship cluster under consolidation in `content/seo/backlog.md`. Not chosen.
+
+Photo supply: 3 owned photos were free under the 4-article window (`nutrl-toast-tent-activation.jpg`, `dazed-merch-table-activation.jpg`, `beatbox-performer-on-stage.jpg`). That is a low-photo-supply warning. The run still publishes. Hero is two attendees toasting NUTRL cans under a tent (product). Inline frames are two people at an outdoor Dazed merchandise table (setup) and a performer on stage holding a BEATBOX carton (crowd). The previous article's hero, `beatbox-stage-crowd-festival.jpg`, was not reused. The premiere step-and-repeat stayed in the recent window and was not used.
 
 ## Run 56 research note (2026-12-01)
 
