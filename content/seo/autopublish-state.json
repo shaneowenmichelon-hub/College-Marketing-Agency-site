@@ -1,19 +1,19 @@
 {
   "last_success": {
-    "primary_keyword": "college marketing for streaming brands",
-    "run_no": 56,
-    "slug": "college-marketing-for-streaming-brands",
-    "url": "https://collegiateagency.com/insights/college-marketing-for-streaming-brands",
-    "word_count": 1698,
-    "verified_at": "2026-12-01T16:16:51-06:00",
-    "note": "Run 56 streaming hiring guide. verified_at is the live check. The clock advanced 36 hours plus 1494 seconds from that check so a resumed routine does not burst a second article."
+    "primary_keyword": "college marketing for consumer electronics brands",
+    "run_no": 57,
+    "slug": "college-marketing-for-consumer-electronics-brands",
+    "url": "https://collegiateagency.com/insights/college-marketing-for-consumer-electronics-brands",
+    "word_count": 1689,
+    "verified_at": "2026-12-03T04:48:16-06:00",
+    "note": "Run 57 consumer electronics hiring guide. verified_at is the live check. The clock advanced 36 hours plus 1673 seconds from that check so a resumed routine does not burst a second article."
   },
-  "next_run_at": "2026-12-03T04:41:45-06:00",
+  "next_run_at": "2026-12-04T17:16:09-06:00",
   "retry_at": null,
   "retry_count": 0,
   "retry_run_no": null,
-  "schedule_anchor": "2026-12-01T16:16:51-06:00",
-  "schedule_jitter_seconds": 1494,
+  "schedule_anchor": "2026-12-03T04:48:16-06:00",
+  "schedule_jitter_seconds": 1673,
   "schedule_policy": "36 elapsed hours + uniform integer 0..1800 seconds; first watchdog tick at/after eligibility",
-  "schedule_repair": "Run 56 advanced the clock 36 hours plus 1494 seconds from the live check so a resumed routine does not burst a second article."
+  "schedule_repair": "Run 57 advanced the clock 36 hours plus 1673 seconds from the live check so a resumed routine does not burst a second article."
 }

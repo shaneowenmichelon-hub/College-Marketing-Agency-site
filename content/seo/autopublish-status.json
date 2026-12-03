@@ -1,17 +1,17 @@
 {
   "status": "ok",
   "reason": "low-photo-supply",
-  "next_run_at": "2026-12-03T04:41:45-06:00",
-  "updated_at": "2026-12-01T16:16:51-06:00",
-  "run_no": 56,
-  "slug": "college-marketing-for-streaming-brands",
-  "keyword": "college marketing for streaming brands",
+  "next_run_at": "2026-12-04T17:16:09-06:00",
+  "updated_at": "2026-12-03T04:48:16-06:00",
+  "run_no": 57,
+  "slug": "college-marketing-for-consumer-electronics-brands",
+  "keyword": "college marketing for consumer electronics brands",
   "photo_supply": {
     "owned": 15,
     "eligible": 3,
     "chosen": 3,
     "window": 4,
     "warning": true,
-    "detail": "3 owned photos are free under a 4-article rotation (low-photo-supply warning). Publishing continues. Preferred hero /images/blog/beatbox-stage-crowd-festival.jpg."
+    "detail": "3 owned photos are free under a 4-article rotation (low-photo-supply warning). Publishing continues. Preferred hero /images/blog/nutrl-toast-tent-activation.jpg."
   }
 }
