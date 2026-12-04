@@ -1,17 +1,17 @@
 {
   "status": "ok",
   "reason": "low-photo-supply",
-  "next_run_at": "2026-12-04T17:16:09-06:00",
-  "updated_at": "2026-12-03T04:48:16-06:00",
-  "run_no": 57,
-  "slug": "college-marketing-for-consumer-electronics-brands",
-  "keyword": "college marketing for consumer electronics brands",
+  "next_run_at": "2026-12-06T05:47:48-06:00",
+  "updated_at": "2026-12-04T17:27:59-06:00",
+  "run_no": 58,
+  "slug": "college-marketing-for-automotive-brands",
+  "keyword": "college marketing for automotive brands",
   "photo_supply": {
     "owned": 15,
-    "eligible": 3,
+    "eligible": 6,
     "chosen": 3,
     "window": 4,
     "warning": true,
-    "detail": "3 owned photos are free under a 4-article rotation (low-photo-supply warning). Publishing continues. Preferred hero /images/blog/nutrl-toast-tent-activation.jpg."
+    "detail": "6 owned photos are free under a 4-article rotation (low-photo-supply warning). Publishing continues. Preferred hero /images/blog/beatbox-premiere-step-and-repeat.jpg."
   }
 }
