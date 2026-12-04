@@ -1,6 +1,6 @@
 # SEO Keyword Map
 
-Last updated: 2026-12-03
+Last updated: 2026-12-04
 
 Method: refreshed for brand-buyer inbound after reviewing the live `/insights/` sitemap, local MDX articles, the autopublisher state, and public search results for campus marketing, experiential, activation, sampling, and college agency queries on 2026-10-08. Search volume and numeric difficulty tools were not available in this environment, so volume is omitted and difficulty is qualitative marked ESTIMATE. Competing URLs are observed public search results where parseable. Competing URLs are not endorsed sources.
 
@@ -94,6 +94,42 @@ Method: refreshed for brand-buyer inbound after reviewing the live `/insights/` 
 - 2026-11-30 - `college marketing for telecom brands` - `/insights/college-marketing-for-telecom-brands`
 - 2026-12-01 - `college marketing for streaming brands` - `/insights/college-marketing-for-streaming-brands`
 - 2026-12-03 - `college marketing for consumer electronics brands` - `/insights/college-marketing-for-consumer-electronics-brands`
+- 2026-12-04 - `college marketing for automotive brands` - `/insights/college-marketing-for-automotive-brands`
+
+## Run 58 research note (2026-12-04)
+
+Primary chosen: `college marketing for automotive brands`.
+
+The term is the open vertical runner-up from the run 57 note. It is outside the 60-day lockout, not on the reserved pillar list, and not already an article. It was not in `keyword-map.md`, `publish-log.md`, `keyword-queue.json`, or `content/blog` before this run. The slug matches the keyword and does not contain `agency`. The title is `College Marketing for Automotive Brands: Lots, Displays, and Codes`. The closest existing title, `College Marketing for Fashion Brands: Drops, Pop-Ups, and Codes`, scores 0.775 on a sequence match, under the 0.88 duplicate-title threshold. It is outside the ambassador cluster and the sponsorship cluster being consolidated in `content/seo/backlog.md`. Collegiate Agency had no automotive article. The page is a vertical hiring guide: a written yes for the lot, the vehicle on site that day, and whether a student may drive it. The staffed hour, a chapter placement, and a month of posts stay separate lines. It links the campaigns, street-team, and college-sports guides instead of restating them. The campaigns link uses the anchor `college marketing campaigns guide` so it does not take the exact anchor reserved for `/insights/college-marketing-strategy`. A format the brand has not picked stays on the campaigns guide. A walking team stays on the street-team guide. A stadium hour or an athletics mark stays on the college-sports guide. Competitor performance figures are left out. This page is not a price quote beyond the published rates, and it is not legal advice.
+
+The money-page link uses the anchor `college marketing agency`. `student marketing agency` was used on run 57. `college advertising agency` was used on run 56. The phrase `campus marketing agency` links to `/services`. The ambassador-hiring link uses `college brand ambassador agency` and points at `/services/brand-ambassadors`.
+
+`next_run_at` was 2026-12-04T17:16:09-06:00. The publish log time is at or after that clock, and the next run advances from the live check so the cadence does not publish early or burst a second article.
+
+Dated pages cited in the article, re-opened 2026-12-04:
+
+- PR Newswire, source Hyundai Motor America, "Hyundai Drives Towards a More Sustainable Future with College Campus Campaign," October 28, 2019, Fountain Valley, California (https://www.prnewswire.com/news-releases/hyundai-drives-towards-a-more-sustainable-future-with-college-campus-campaign-300946473.html). The release names Pepperdine University, Loyola Marymount University, and Santa Clara University, a ride and drive of alternative-fuel vehicles, and sustainable tailgate parties. The winning school's Office of Sustainability was to receive a $100,000 grant. INNOCEAN USA managed the activations. Van Wagner Sports, the athletics multimedia rights holder for those three schools, secured the partnership. It is not a Collegiate Agency result. The grant is the release's figure.
+- US Reporter, "Interactive Dallas's Role in North Texas Event Production," November 24, 2026 (https://usreporter.com/interactive-dallas-s-role-in-north-texas-event-production/). The article treats Interactive Dallas as the activation supplier on a Nissan college-marketing case study. The brand was Nissan. The agency partners are not named. The venues are described as college football campuses, five to ten each weekend over three fall seasons, with no school named. The supplier provided a touchscreen kiosk with projection mapping onto a Nissan Rogue, people trained to run it, and the move of the equipment and the vehicle. The article says the case study publishes no attendance or sales figures. It is not a Collegiate Agency result.
+- Federal Trade Commission, "Guides Concerning the Use of Endorsements and Testimonials in Advertising," Federal Register, July 26, 2023, effective that day (https://www.govinfo.gov/content/pkg/FR-2023-07-26/html/2023-14795.htm). A material connection needs to be disclosed when a significant minority of the audience does not understand or expect the connection. A free ride, a prize, or a payment for a post can be that connection. The disclosure has to be difficult to miss. A profile-only line is easy to miss.
+
+Read the same day and not cited. Performance lines on these pages were not copied. Pages without a publication date were not used as article sources:
+
+- College Marketing Co., "Automotive College Marketing" (https://collegemarketing.co/industries/automotive). No publication date on the fetched page. The page lists campus test drives, tailgate and game-day displays, ride-share programs, and student discount programs. Unsourced lines about purchase timing were not copied.
+- Augeo, "Sustainability activations fuel brand devotion," September 8, 2022 (https://www.helloaugeo.com/resources/case-studies/experiential-marketing-016). The page describes three-campus ride-and-drives, sustainable tailgates, and a $100,000 grant, and it does not name the automaker. Result totals were not copied. It is not cited because the dated Hyundai release already names the schools, the ride and drive, and the grant, and it names INNOCEAN USA rather than Augeo as the manager.
+- Augeo, "Hyundai Drive the Future: Campus Brand Activation Case Study" (https://www.helloaugeo.com/experience/cases/hyundai-drive-the-future). No publication date on the fetched page. The page names Hyundai and a ride-and-drive across three California universities. The ride-and-drive total on the page was not copied.
+- Velocity XD, "Ford Club 115" (https://www.velocityxd.com/ford-case-study). No publication date on the fetched page. The page describes a Ford certified-preowned activation at Georgia Tech and Auburn. The registrant total was not copied.
+- YMC, "Chrysler Jeep/Dodge/Fiat Campus Tour" (https://youthmarketing.com/case-study/chrysler/). No publication date on the fetched page. The page describes vehicles in high-traffic campus areas. Distribution, engagement, and conversion figures were not copied.
+- Interactive Dallas, "Case Study: Nissan and College Students" (https://www.interactivedallas.com/case-study-nissan-college-student). No publication date on the fetched page. The US Reporter article above is the dated account used instead. Result lines on the case study were not copied.
+- Get News, "Nissan Drives Fan Engagement with Interactive Dallas Digital Graffiti Activation," July 21, 2025 (https://www.getnews.info/1484922/nissan-drives-fan-engagement-with-interactive-dallas-digital-graffiti-activation.html). A company announcement. The US Reporter article is the account cited in the body because it separates the supplier's role from a result.
+
+Runner-ups, not locked:
+
+- `college marketing for insurance brands`. Adjacent to the published fintech guide. Not chosen.
+- `campus marketing ROI measurement`. Overlaps the published campaigns guide and `/pricing`. Competitor ROI stats were not verifiable. Not chosen.
+- `welcome week brand activation`. Next in `keyword-queue.json` before this keyword was added, and it overlaps `/insights/back-to-school-campus-activation` and the activations cluster. Not chosen.
+- `student organization sponsorship for brands`. Overlaps the sponsorship cluster under consolidation in `content/seo/backlog.md`. Not chosen.
+
+Photo supply: 6 owned photos were free under the 4-article window. Each of those photos has already run at least 8 times, so this is a low-photo-supply warning. The run still publishes. Hero is two attendees holding BEATBOX cartons at a film premiere step-and-repeat (product). Inline frames are NUTRL koozies and sunglasses on a lit cart (setup) and two attendees holding BEATBOX cartons at a venue (crowd). The previous article's hero, `nutrl-toast-tent-activation.jpg`, was not reused. The slug does not contain `agency`, so the premiere frame is allowed. The film artwork is not described as a client.
 
 ## Run 57 research note (2026-12-03)
 
