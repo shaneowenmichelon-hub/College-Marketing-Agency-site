@@ -62,3 +62,4 @@
 | 56 | 2026-12-01 | 16:11 CST | college-marketing-for-streaming-brands | college marketing for streaming brands | 1698 | prepared; live receipt in publisher state |
 | 57 | 2026-12-03 | 04:43 CST | college-marketing-for-consumer-electronics-brands | college marketing for consumer electronics brands | 1689 | prepared; live receipt in publisher state |
 | 58 | 2026-12-04 | 17:17 CST | college-marketing-for-automotive-brands | college marketing for automotive brands | 1690 | prepared; live receipt in publisher state |
+| 59 | 2026-12-06 | 02:40 CST | college-marketing-for-cpg-brands | college marketing for cpg brands | 1688 | prepared; live receipt in publisher state |
