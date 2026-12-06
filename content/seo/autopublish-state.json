@@ -5,15 +5,15 @@
     "slug": "college-marketing-for-cpg-brands",
     "url": "https://collegiateagency.com/insights/college-marketing-for-cpg-brands",
     "word_count": 1688,
-    "verified_at": "2026-12-06T02:40:05-06:00",
-    "note": "Run 59 CPG hiring guide. verified_at is the commit clock and is replaced by the live check. The clock advanced 36 hours plus 459 seconds from this commit so the 05:47 slot does not publish a second article."
+    "verified_at": "2026-12-06T02:54:12-06:00",
+    "note": "Run 59 CPG hiring guide. verified_at is the live check. The clock advanced 36 hours plus 459 seconds from that check so a resumed routine does not burst a second article."
   },
-  "next_run_at": "2026-12-07T14:47:44-06:00",
+  "next_run_at": "2026-12-07T15:01:51-06:00",
   "retry_at": null,
   "retry_count": 0,
   "retry_run_no": null,
-  "schedule_anchor": "2026-12-06T02:40:05-06:00",
+  "schedule_anchor": "2026-12-06T02:54:12-06:00",
   "schedule_jitter_seconds": 459,
   "schedule_policy": "36 elapsed hours + uniform integer 0..1800 seconds; first watchdog tick at/after eligibility",
-  "schedule_repair": "Run 59 advanced the clock 36 hours plus 459 seconds from the commit so a resumed routine does not burst a second article. The live check replaces the anchor."
+  "schedule_repair": "Run 59 advanced the clock 36 hours plus 459 seconds from the live check so a resumed routine does not burst a second article."
 }
