@@ -1,6 +1,6 @@
 # SEO Keyword Map
 
-Last updated: 2026-12-04
+Last updated: 2026-12-06
 
 Method: refreshed for brand-buyer inbound after reviewing the live `/insights/` sitemap, local MDX articles, the autopublisher state, and public search results for campus marketing, experiential, activation, sampling, and college agency queries on 2026-10-08. Search volume and numeric difficulty tools were not available in this environment, so volume is omitted and difficulty is qualitative marked ESTIMATE. Competing URLs are observed public search results where parseable. Competing URLs are not endorsed sources.
 
@@ -95,6 +95,42 @@ Method: refreshed for brand-buyer inbound after reviewing the live `/insights/` 
 - 2026-12-01 - `college marketing for streaming brands` - `/insights/college-marketing-for-streaming-brands`
 - 2026-12-03 - `college marketing for consumer electronics brands` - `/insights/college-marketing-for-consumer-electronics-brands`
 - 2026-12-04 - `college marketing for automotive brands` - `/insights/college-marketing-for-automotive-brands`
+- 2026-12-06 - `college marketing for cpg brands` - `/insights/college-marketing-for-cpg-brands`
+
+## Run 59 research note (2026-12-06)
+
+Primary chosen: `college marketing for cpg brands`.
+
+The term is outside the 60-day lockout, not on the reserved pillar list, and not already an article. It was not in `keyword-map.md`, `publish-log.md`, `keyword-queue.json`, or `content/blog` before this run. The slug matches the keyword and does not contain `agency`. The title is `College Marketing for CPG Brands: Samples, Stores, and Codes`. The closest existing title, `College Marketing for Telecom Brands: Plans, Ports, and Hours`, scores 0.793 on a sequence match, under the 0.88 duplicate-title threshold. It is outside the ambassador cluster and the other clusters under consolidation in `content/seo/backlog.md`. It links the sampling primary instead of joining that cluster. Collegiate Agency had no packaged-goods article for food, snacks, household goods, or personal care. The page is a vertical hiring guide: a written yes for the table, the unit a student can take that day, and a code the brand already tracks. The staffed hour, a chapter placement, and a month of posts stay separate lines. Drinks go to the beverage guide. Cosmetics and skincare go to the beauty guide. The handoff stays on the sampling guide. Competitor performance figures are left out. This page is not a price quote beyond the published rates, and it is not legal advice.
+
+The money-page link uses the anchor `college advertising agency`. `college marketing agency` was used on run 58. `student marketing agency` was used on run 57. The phrase `campus marketing agency` links to `/services`. The ambassador-hiring link uses `college brand ambassador agency` and points at `/services/brand-ambassadors`.
+
+`next_run_at` was 2026-12-06T05:47:48-06:00. This is an owner-directed publication on that calendar day. The publish log time is 02:40 CST. A provisional clock of 36 hours plus 459 seconds runs from 2026-12-06T02:40:00-06:00 so the 05:47 slot does not publish a second article. The live check replaces that anchor.
+
+Dated pages cited in the article, re-opened 2026-12-06:
+
+- P&G, "How We HBCYOU: P&G and Its Brands Take Campus Culture on the Road," September 10, 2026 (https://us.pg.com/blogs/hbcyou-program/). The page says the tour launched August 10, 2026, and would stop from August through November 2026 at Howard University, Southern University, Texas Southern University, Spelman College and Morehouse College, Hampton University, Florida A&M University, and North Carolina A&T State University. The Everyday Essentials Shop offers samples and giveaways. Named products are Bounty and Swiffer, Tide, Gain, and Downy Unstopables, and Crest, Gillette, Head & Shoulders, Always, and Charmin. It is not a Collegiate Agency result. No unit total was on the page to copy.
+- UWire, "CLIF Brings THE CLIF ENERGY BAR College Tour to Campuses Across the East Coast," posted April 22, 2026 (https://www.uwire.com/2026/04/22/clif-brings-the-clif-energy-bar-college-tour-to-campuses-across-the-east-coast/). The page says CLIF would stop at Harvard University, Boston College, Colgate University, Binghamton University, and Rutgers University, and that students could take free energy bar samples from a mobile bus. It is not a Collegiate Agency result. A run meetup on the page is not treated as the bar count.
+- U.S. Food and Drug Administration, "Food Allergies," content current as of March 11, 2026 (https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies). The page says the major food allergens are milk, eggs, fish, Crustacean shellfish, tree nuts, peanuts, wheat, soybeans, and sesame. The food source has to appear on the label, in parentheses after the ingredient or in a Contains statement next to the ingredient list. The page says the labeling rules do not cover a food placed in a wrapper after a customer orders it at the counter.
+- Federal Trade Commission, "Guides Concerning the Use of Endorsements and Testimonials in Advertising," Federal Register, July 26, 2023, effective that day (https://www.govinfo.gov/content/pkg/FR-2023-07-26/html/2023-14795.htm). A material connection needs to be disclosed when a significant minority of the audience does not understand or expect the connection. A free product, a prize, or a payment for a post can be that connection. The disclosure has to be difficult to miss. A profile-only line is easy to miss.
+
+Read the same day and not cited. Performance lines on these pages were not copied. The SKIPPY host returned 403, so that URL is not a markdown link:
+
+- PR Newswire, Hormel Foods, "SKIPPY Crushin' It Tour Celebrates Student Hustle with Peanut Butter on College Campuses," August 13, 2025 (https://www.prnewswire.com/news-releases/skippy-crushin-it-tour-celebrates-student-hustle-with-peanut-butter-on-college-campuses-302528669.html). An HTTP client received 403. It is not cited.
+- ExchangeWire, "NIVEA Expands Further Into the Student Marketplace With Dig In's Bespoke Sampling Opportunities," November 20, 2025 (https://www.exchangewire.com/blog/2025/11/20/nivea-expands-further-into-the-student-marketplace-with-dig-ins-bespoke-sampling-opportunities/). The page mixes a body lotion with a deodorant and prints survey rates. Those rates were not copied. A lotion stays on the beauty guide, so the page was not cited.
+- Big 12 Conference, "Big 12 Conference and Heluva Good! Announce Strategic Partnership, Starting with 2025 Big 12 Fall Tour," September 18, 2025 (https://big12sports.com/news/2025/9/18/general-big-12-conference-and-heluva-good-announce-strategic-partnership-starting-with-2025-big-12-fall-tour.aspx). A conference tailgate overlaps the published sports and tailgate guides. It is not cited.
+
+The assignment recorded that EvolveZ titles its homepage "College Marketing Agency for CPG Brands" and that AI answers for "college marketing for CPG brands agency" cite EvolveZ and FLAIR. Those pages were not used as article sources. Snack and food case-study pages named in the assignment (EvolveZ, AHA!, YMC, The Campus Agency) were not re-opened for a result line. Listicles named for "best college marketing agency 2026" were not cited.
+
+Runner-ups, not locked:
+
+- `college marketing for food brands`. Folded into this CPG scope. Not a separate article.
+- `college marketing for travel brands`. Overlaps the published spring-break marketing guide. Not chosen.
+- `college marketing for insurance brands`. Partial overlap with the published fintech guide. Not chosen.
+- `welcome week brand activation`. Overlaps `/insights/back-to-school-campus-activation`. Not chosen.
+- `college marketing for AI study tool brands`. Overlaps `/insights/college-app-marketing-agency`. Not chosen.
+
+Photo supply: 3 owned photos were free under the 4-article window (`nutrl-crowd-campus-event.jpg`, `dazed-branded-hats-activation.jpg`, `nutrl-attendees-sponsored-show.jpg`). None of those frames is a setup shot, so the trio is one product frame and two crowd frames. That is a low-photo-supply warning. The run still publishes. Hero is two attendees holding a NUTRL can in a campus crowd (product). Inline frames are attendees wearing branded Dazed hats (crowd) and two attendees holding NUTRL cans at a sponsored show (crowd). The previous article's hero, `beatbox-premiere-step-and-repeat.jpg`, was not reused. Each of the three photos has already run 11 times.
 
 ## Run 58 research note (2026-12-04)
 

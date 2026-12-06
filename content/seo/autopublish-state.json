@@ -1,19 +1,19 @@
 {
   "last_success": {
-    "primary_keyword": "college marketing for automotive brands",
-    "run_no": 58,
-    "slug": "college-marketing-for-automotive-brands",
-    "url": "https://collegiateagency.com/insights/college-marketing-for-automotive-brands",
-    "word_count": 1690,
-    "verified_at": "2026-12-04T17:27:59-06:00",
-    "note": "Run 58 automotive hiring guide. verified_at is the live check. The clock advanced 36 hours plus 1189 seconds from that check so a resumed routine does not burst a second article."
+    "primary_keyword": "college marketing for cpg brands",
+    "run_no": 59,
+    "slug": "college-marketing-for-cpg-brands",
+    "url": "https://collegiateagency.com/insights/college-marketing-for-cpg-brands",
+    "word_count": 1688,
+    "verified_at": "2026-12-06T02:40:05-06:00",
+    "note": "Run 59 CPG hiring guide. verified_at is the commit clock and is replaced by the live check. The clock advanced 36 hours plus 459 seconds from this commit so the 05:47 slot does not publish a second article."
   },
-  "next_run_at": "2026-12-06T05:47:48-06:00",
+  "next_run_at": "2026-12-07T14:47:44-06:00",
   "retry_at": null,
   "retry_count": 0,
   "retry_run_no": null,
-  "schedule_anchor": "2026-12-04T17:27:59-06:00",
-  "schedule_jitter_seconds": 1189,
+  "schedule_anchor": "2026-12-06T02:40:05-06:00",
+  "schedule_jitter_seconds": 459,
   "schedule_policy": "36 elapsed hours + uniform integer 0..1800 seconds; first watchdog tick at/after eligibility",
-  "schedule_repair": "Run 58 advanced the clock 36 hours plus 1189 seconds from the live check so a resumed routine does not burst a second article."
+  "schedule_repair": "Run 59 advanced the clock 36 hours plus 459 seconds from the commit so a resumed routine does not burst a second article. The live check replaces the anchor."
 }
