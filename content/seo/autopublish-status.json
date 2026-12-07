@@ -1,17 +1,17 @@
 {
   "status": "ok",
   "reason": "low-photo-supply",
-  "next_run_at": "2026-12-07T15:01:51-06:00",
-  "updated_at": "2026-12-06T02:54:12-06:00",
-  "run_no": 59,
-  "slug": "college-marketing-for-cpg-brands",
-  "keyword": "college marketing for cpg brands",
+  "next_run_at": "2026-12-09T02:50:23-06:00",
+  "updated_at": "2026-12-07T14:40:00-06:00",
+  "run_no": 60,
+  "slug": "college-marketing-roi",
+  "keyword": "college marketing ROI",
   "photo_supply": {
     "owned": 15,
     "eligible": 3,
     "chosen": 3,
     "window": 4,
     "warning": true,
-    "detail": "3 owned photos are free under a 4-article rotation (low-photo-supply warning). Publishing continues. Preferred hero /images/blog/nutrl-crowd-campus-event.jpg."
+    "detail": "3 owned photos are free under a 4-article rotation (low-photo-supply warning). Publishing continues. Preferred hero /images/blog/beatbox-poured-behind-bar.jpg."
   }
 }

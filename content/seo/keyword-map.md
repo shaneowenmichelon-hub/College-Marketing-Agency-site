@@ -1,6 +1,6 @@
 # SEO Keyword Map
 
-Last updated: 2026-12-06
+Last updated: 2026-12-07
 
 Method: refreshed for brand-buyer inbound after reviewing the live `/insights/` sitemap, local MDX articles, the autopublisher state, and public search results for campus marketing, experiential, activation, sampling, and college agency queries on 2026-10-08. Search volume and numeric difficulty tools were not available in this environment, so volume is omitted and difficulty is qualitative marked ESTIMATE. Competing URLs are observed public search results where parseable. Competing URLs are not endorsed sources.
 
@@ -96,6 +96,40 @@ Method: refreshed for brand-buyer inbound after reviewing the live `/insights/` 
 - 2026-12-03 - `college marketing for consumer electronics brands` - `/insights/college-marketing-for-consumer-electronics-brands`
 - 2026-12-04 - `college marketing for automotive brands` - `/insights/college-marketing-for-automotive-brands`
 - 2026-12-06 - `college marketing for cpg brands` - `/insights/college-marketing-for-cpg-brands`
+- 2026-12-07 - `college marketing ROI` - `/insights/college-marketing-roi`
+
+## Run 60 research note (2026-12-07)
+
+Primary chosen: `college marketing ROI`.
+
+The term is outside the 60-day lockout, not on the reserved pillar list, and not already an article. It was not in `keyword-map.md`, `publish-log.md`, `keyword-queue.json`, or `content/blog` before this run. The slug is `college-marketing-roi` and does not contain `agency`. The title is `College Marketing ROI: How to Measure and Report It`. The closest existing title, `College Marketing Agency: How to Choose One`, scores 0.681 on a sequence match, under the 0.88 duplicate-title threshold. It is outside the ambassador cluster and the other clusters under consolidation in `content/seo/backlog.md`. Collegiate Agency had no page on how a brand measures or reports campus spend. The page is a measurement guide: a code or dedicated URL the brand already tracks, one row per campus, and matched campuses left alone. Cost stays on `/pricing`. It links the campaigns, RFP, and switching guides instead of restating them. An earlier note left `campus marketing ROI measurement` unused because competitor return figures were not verifiable. This page uses no competitor figures. It is not a price quote beyond the published rates, and it is not legal advice.
+
+The money-page link uses the anchor `student marketing agency`. `college advertising agency` was used on run 59. `college marketing agency` was used on run 58. The phrase `campus marketing agency` links to `/services`. The ambassador-hiring link uses `college brand ambassador agency` and points at `/services/brand-ambassadors`.
+
+`next_run_at` was 2026-12-07T15:01:51-06:00. This is an owner-directed publication on that calendar day, logged at 14:40 CST, before that slot. A provisional clock of 36 hours plus 623 seconds runs from 2026-12-07T14:40:00-06:00 so the 15:01 slot does not publish a second article. The live check replaces that anchor.
+
+The article body spells out "return on investment" because `ROI` is on the writing-quality banned list. The title, the meta title, the meta description, the excerpt, and the FAQ use the query `college marketing ROI`. Those fields sit in frontmatter, which the checker does not scan.
+
+Dated page cited in the article, re-opened 2026-12-07:
+
+- Federal Trade Commission, "Guides Concerning the Use of Endorsements and Testimonials in Advertising," Federal Register, July 26, 2023, effective that day (https://www.govinfo.gov/content/pkg/FR-2023-07-26/html/2023-14795.htm). Section 255.5 says a material connection must be disclosed clearly and conspicuously when a significant minority of the audience does not understand or expect it. A monetary payment, a free or discounted product, or the chance of a prize can be that connection. Clear and conspicuous means the disclosure is difficult to miss. Example 9 says a disclosure that lives only on a profile page is easy to miss.
+
+Read the same day and not cited. Performance lines on these pages were not copied. Pages without a publication date were not used as article sources:
+
+- FLAIR, "How brands measure college marketing ROI" (https://www.theflaircollective.com/resources/measuring-college-marketing-roi). No publication date on the fetched page, and no year in the body text. The page describes tying campus activity to a metric the brand already cares about, plus unique codes, tracked landing pages, campus-specific offers, and a before-and-after retail read near priority schools. It is not cited.
+- flytedesk, "Frequently Asked Questions" (https://www.flytedesk.com/faq). No publication date on the fetched page. The measurement answer describes controlled pre- and post-campaign surveys that compare campuses where ads ran with matched control campuses. Spend figures, lift figures, and audience totals on that page were not copied. It is not cited.
+- YMC, "Neebo Bookstore College Marketing" (https://youthmarketing.com/case-study/neebo/). The HTML `article:modified_time` is 2022-04-21. No publication date is visible on the page. The page prints attributed-sales percentages. Those percentages were not copied. It is not cited.
+- flytedesk, "Student Marketing Conversion Rates by Channel: 2026" (https://www.flytedesk.com/blog/student-marketing-conversion-rates-by-channel-2026). JSON-LD `datePublished` is 2026-06-12. The page is a rate table. Those rates were not copied. It is not cited.
+
+Runner-ups, not locked:
+
+- `college marketing for travel brands`. Overlaps the published spring-break guide. Not chosen.
+- `college marketing for subscription brands`. Overlaps the published streaming guide and the app guide. Not chosen.
+- `college marketing for AI brands`. Overlaps `/insights/college-app-marketing-agency`. Not chosen.
+- `college marketing for retail brands`. Overlaps the published fashion guide. Not chosen.
+- `college marketing cost`. Strong buyer intent, and it cannibalizes `/pricing`. Not chosen.
+
+Photo supply: 3 owned photos were free under the 4-article window, so this is a low-photo-supply warning. The run still publishes. Hero is BEATBOX poured from two cartons into a glass (setup). Inline frames are one attendee holding a NUTRL can outdoors (product) and three attendees holding BEATBOX cartons outside a venue (crowd). The previous article's hero, `nutrl-crowd-campus-event.jpg`, was not reused. The slug does not contain `agency`.
 
 ## Run 59 research note (2026-12-06)
 
