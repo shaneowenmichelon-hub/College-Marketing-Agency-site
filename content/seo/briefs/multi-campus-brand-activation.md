@@ -36,13 +36,13 @@ Table: 30-day check for this article. Leave the result cells blank.
 
 | Signal | Result |
 | --- | --- |
-| GA4 sessions | |
-| cta_click events (`?article=multi-campus-brand-activation`) | |
-| generate_lead events (`?article=multi-campus-brand-activation`) | |
-| Search Console clicks | |
-| Search Console impressions | |
+| GA4 sessions | Not pulled: no GA4 access on Dec 7, 2026 |
+| cta_click events (`?article=multi-campus-brand-activation`) | Not pulled: no GA4 access on Dec 7, 2026 |
+| generate_lead events (`?article=multi-campus-brand-activation`) | Not pulled: no GA4 access on Dec 7, 2026 |
+| Search Console clicks | 1 (GSC, 2026-11-07–2026-12-05, pulled Dec 7, 2026 ET) |
+| Search Console impressions | 17 (avg position 61.6; primary query "multi-campus brand activation": 0 impressions) (GSC, 2026-11-07–2026-12-05, pulled Dec 7, 2026 ET; data final through 2026-12-05) |
 
-Search Console clicks and impressions stay blank until Search Console is connected.
+Search Console connected; GA4 rows still to fill.
 
 ## 60-day check
 
