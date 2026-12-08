@@ -1,5 +1,9 @@
 # SEO changelog
 
+## 2026-12-07 — 30-day Search Console checks for four article briefs
+
+Google Search Console API, sc-domain:collegiateagency.com, final data pulled Dec 7, 2026 at 8:46 AM ET. Filled only the 30-day check tables: college-event-marketing-agency (2026-11-02–2026-12-01) 1 click, 50 impressions, position 18; campus-pop-up-activation (2026-11-03–2026-12-02) 7 clicks, 192 impressions, position 5.9; campus-product-sampling-agency (2026-11-05–2026-12-04) 0 clicks, 28 impressions, position 11.4; multi-campus-brand-activation (2026-11-07–2026-12-05, data final through 2026-12-05) 1 click, 17 impressions, position 61.6. Each primary query had 0 impressions. GA4 rows stay unpulled. No article, page, or site code was edited.
+
 ## 2026-12-02 — Exact-anchor inlinks to college marketing campaigns (C13)
 
 No new article. No new page. No redirect. No layout change. Titles, meta titles, meta descriptions, H1s, slugs, FAQs, short answers, and canonicals are unchanged. `/insights/college-marketing-campaigns` was not edited. The byline stays Shane Michelon, Founder. The inquiry path stays the form. `content/seo/publish-log.md`, `content/seo/autopublish-state.json`, `content/seo/keyword-map.md`, and `scripts/collegiate_seo_autopublish.py` were not edited. No new statistic, client, result, review, price, or claim was added.

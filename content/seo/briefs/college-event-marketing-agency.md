@@ -36,13 +36,13 @@ Table: 30-day check for this article. Leave the result cells blank.
 
 | Signal | Result |
 | --- | --- |
-| GA4 sessions | |
-| cta_click events (`?article=college-event-marketing-agency`) | |
-| generate_lead events (`?article=college-event-marketing-agency`) | |
-| Search Console clicks | |
-| Search Console impressions | |
+| GA4 sessions | Not pulled: no GA4 access on Dec 7, 2026 |
+| cta_click events (`?article=college-event-marketing-agency`) | Not pulled: no GA4 access on Dec 7, 2026 |
+| generate_lead events (`?article=college-event-marketing-agency`) | Not pulled: no GA4 access on Dec 7, 2026 |
+| Search Console clicks | 1 (GSC, 2026-11-02–2026-12-01, pulled Dec 7, 2026 ET) |
+| Search Console impressions | 50 (avg position 18; primary query "college event marketing agency": 0 impressions) (GSC, 2026-11-02–2026-12-01, pulled Dec 7, 2026 ET) |
 
-Search Console clicks and impressions stay blank until Search Console is connected.
+Search Console connected; GA4 rows still to fill.
 
 ## 60-day check
 
