@@ -1,6 +1,6 @@
 # SEO Keyword Map
 
-Last updated: 2026-12-07
+Last updated: 2026-12-09
 
 Method: refreshed for brand-buyer inbound after reviewing the live `/insights/` sitemap, local MDX articles, the autopublisher state, and public search results for campus marketing, experiential, activation, sampling, and college agency queries on 2026-10-08. Search volume and numeric difficulty tools were not available in this environment, so volume is omitted and difficulty is qualitative marked ESTIMATE. Competing URLs are observed public search results where parseable. Competing URLs are not endorsed sources.
 
@@ -97,6 +97,42 @@ Method: refreshed for brand-buyer inbound after reviewing the live `/insights/` 
 - 2026-12-04 - `college marketing for automotive brands` - `/insights/college-marketing-for-automotive-brands`
 - 2026-12-06 - `college marketing for cpg brands` - `/insights/college-marketing-for-cpg-brands`
 - 2026-12-07 - `college marketing ROI` - `/insights/college-marketing-roi`
+- 2026-12-09 - `campus recruiting marketing` - `/insights/campus-recruiting-marketing`
+
+## Run 61 research note (2026-12-09)
+
+Primary chosen: `campus recruiting marketing`.
+
+The term is outside the 60-day lockout, not on the reserved pillar list, and not already an article. It was not in `keyword-map.md`, `publish-log.md`, `keyword-queue.json`, or `content/blog` before this run. The slug is `campus-recruiting-marketing` and does not contain `agency`. The title is `Campus Recruiting Marketing: What to Hire and What to Keep`. The closest existing title, `College Event Marketing Agency: What to Buy and What to Skip`, scores 0.644 on a sequence match, under the 0.88 duplicate-title threshold. It is outside the ambassador cluster and the other clusters under consolidation in `content/seo/backlog.md`. Collegiate Agency had no page on employer, university-recruiting, or early-careers use of campus marketing. The page is a hiring split: a campus partner can staff the hour the campus approves, and the employer's recruiting team keeps the applicant tracking system, interviews, offers, and career services. It does not claim an employer client or a hiring result. Cost stays on `/pricing`. It links the college-event, staffing, and measurement guides instead of restating them.
+
+The money-page link uses the anchor `college marketing agency`. `student marketing agency` was used on run 60. `college advertising agency` was used on run 59. The phrase `campus marketing agency` links to `/services`. The ambassador-hiring link uses `college brand ambassador agency` and points at `/services/brand-ambassadors`.
+
+`next_run_at` was 2026-12-09T03:18:22-06:00. This is an owner-directed publication on that calendar day, logged at 02:40 CST, before that slot. A provisional clock of 36 hours plus 1228 seconds runs from 2026-12-09T02:40:00-06:00 so the 03:18 slot does not publish a second article. The live check replaces that anchor.
+
+The article body does not use the banned acronym `ROI`. The measurement guide is linked as `how to measure college marketing`.
+
+Dated pages cited in the article, re-opened 2026-12-09:
+
+- College Recruiter, "The 10 Best Tools for Employers to Engage Early Career Talent," December 2, 2026 (https://www.collegerecruiter.com/blog/2026/12/02/what-are-the-10-best-tools-for-employers-to-engage-early-career-talent). The page says recruiting college students is no longer as simple as posting a job and setting up a folding table at a fall career fair. The ten tools are software: job distribution, a university network, matching, a marketplace, career-fair check-in, career-services portals, hackathons, chat screening, video interviews, and text interviews.
+- Built In, "Top Recruitment Marketing Agencies for Employer Branding and Hiring," updated by Seth Wilson on October 14, 2026 (https://builtin.com/articles/recruitment-marketing-agencies). The page says those agencies support employer branding, recruitment advertising, and candidate engagement across digital channels. The question section lists employer brand strategy, recruitment advertising, media planning, career site support, content creation, and campaign analytics.
+- College Recruiter, "Gen Z Recruitment in 2026: 16 Fall Campus Hiring Trends Employers Need to Know," October 7, 2026 (https://www.collegerecruiter.com/blog/2026/10/07/gen-z-recruitment-in-2026-16-fall-campus-hiring-trends-employers-need-to-know). Steven Lu, CEO of Pin.com, says that for events he would drop the twenty-minute company overview and run a scored exercise at the table. The platform search counts on that page were not copied.
+- College Recruiter, "Shift Your Strategy: Navigating Fall Campus Recruiting for Gen Z Talent," October 3, 2026 (https://www.collegerecruiter.com/blog/2026/10/03/shift-your-strategy-navigating-fall-campus-recruiting-for-gen-z-talent). Chris Toy writes that meetings should carry QR codes detailing the job, the pay band, sample skill requirements, the timeline for review, and who the recruiter is. Ambassador counts and conversion rates elsewhere on the page were not copied.
+
+Read the same day and not cited:
+
+- Sapia.ai, "Graduate and early careers: The complete employer's guide to campus recruitment (2026 edition)," dated 19 Jan 2026 on the page (https://sapia.ai/resources/blog/campus-recruitment-guide/). The page is an employer hiring process from targets through offers and onboarding. Its process metrics were not copied. It is not cited.
+
+Named in the assignment and not re-opened, so not cited: Built In "Top Employer Branding Agencies" (Oct 8, 2026), Web Tonic recruitment marketing roundups, and Higherin Boost.
+
+Runner-ups, not locked:
+
+- `college marketing for insurance brands`. Adjacent to the published fintech guide. Not chosen.
+- `college marketing for healthcare brands`. Search results skew to hospital and HCP marketing, with weak campus buyer intent. Not chosen.
+- `college marketing for home goods brands`. Overlaps the published back-to-school campus activation guide. Not chosen.
+- `campus marketing platform vs agency`. Overlaps the money page and the switching-agencies guide. Not chosen.
+- `graduation season marketing`. Seasonal, and adjacent to the published finals-week guide. Not chosen.
+
+Photo supply: 3 owned photos were free under the 4-article window, so this is a low-photo-supply warning. The run still publishes. Hero is an attendee holding a Bloom can at a nightlife activation (product). Inline frames are a NUTRL bar setup with a bartender (setup) and a BEATBOX carton held toward a stage and crowd (crowd). The previous article's hero, `beatbox-poured-behind-bar.jpg`, was not reused. The slug does not contain `agency`.
 
 ## Run 60 research note (2026-12-07)
 
