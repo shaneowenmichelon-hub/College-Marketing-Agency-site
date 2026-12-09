@@ -1,19 +1,19 @@
 {
   "last_success": {
-    "primary_keyword": "college marketing ROI",
-    "run_no": 60,
-    "slug": "college-marketing-roi",
-    "url": "https://collegiateagency.com/insights/college-marketing-roi",
-    "word_count": 1696,
-    "verified_at": "2026-12-07T15:07:59-06:00",
-    "note": "Run 60 measurement guide. verified_at is the live check. The clock advanced 36 hours plus 623 seconds from that check so a resumed routine does not burst a second article."
+    "primary_keyword": "campus recruiting marketing",
+    "run_no": 61,
+    "slug": "campus-recruiting-marketing",
+    "url": "https://collegiateagency.com/insights/campus-recruiting-marketing",
+    "word_count": 1691,
+    "verified_at": "2026-12-09T02:40:00-06:00",
+    "note": "Run 61 employer campus-awareness guide. verified_at is provisional from the publish log until the live check replaces it. The clock advanced 36 hours plus the sampled seconds from that log so the 03:18 CT slot does not publish a second article."
   },
-  "next_run_at": "2026-12-09T03:18:22-06:00",
+  "next_run_at": "2026-12-10T15:00:28-06:00",
   "retry_at": null,
   "retry_count": 0,
   "retry_run_no": null,
-  "schedule_anchor": "2026-12-07T15:07:59-06:00",
-  "schedule_jitter_seconds": 623,
+  "schedule_anchor": "2026-12-09T02:40:00-06:00",
+  "schedule_jitter_seconds": 1228,
   "schedule_policy": "36 elapsed hours + uniform integer 0..1800 seconds; first watchdog tick at/after eligibility",
-  "schedule_repair": "Run 60 advanced the clock 36 hours plus 623 seconds from the live check so a resumed routine does not burst a second article."
+  "schedule_repair": "Run 61 advanced the clock 36 hours plus 1228 seconds from the publish log so the 03:18 CT slot does not publish a second article. The live check replaces that anchor."
 }
