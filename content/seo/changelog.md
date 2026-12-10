@@ -1,5 +1,13 @@
 # SEO changelog
 
+## 2026-12-10 — Organization sameAs: added SelectedFirms and AgencyListed profiles
+
+Organization sameAs: added SelectedFirms and AgencyListed profiles; entity-clarity change for Google/AI answers; measure brand-query impressions and AI mentions from Dec 24.
+
+`https://selectedfirms.co/agency/collegiate-agency` and `https://agencylisted.com/agencies/collegiate-agency` are appended to Organization `sameAs`. Both returned HTTP 200 with the Collegiate Agency profile on Dec 10, 2026 ~10:29 AM ET. Existing entries and order are unchanged, including the ZMM Events Instagram, Night School Instagram, zmm.events, LinkedIn, Clutch, and Sortlist URLs. The contact email is still `shane@zmmevents.com`. The profiles are not added to the footer. No title, meta, H1, or copy change. No new page. `content/seo/publish-log.md`, `content/seo/autopublish-state.json`, `content/seo/keyword-map.md`, and `scripts/collegiate_seo_autopublish.py` were not edited.
+
+`src/lib/seo.ts` is a source file for `/`, `/services/events`, `/about`, and `/insights`, so `STATIC_ROUTE_UPDATED` for those four routes is `2026-12-10`. `/insights` sitemap `lastmod` moves from `2026-12-09` to `2026-12-10` because that route date is newer than the newest article revision. No copy on those pages was edited.
+
 ## 2026-12-02 — Exact-anchor inlinks to college marketing campaigns (C13)
 
 No new article. No new page. No redirect. No layout change. Titles, meta titles, meta descriptions, H1s, slugs, FAQs, short answers, and canonicals are unchanged. `/insights/college-marketing-campaigns` was not edited. The byline stays Shane Michelon, Founder. The inquiry path stays the form. `content/seo/publish-log.md`, `content/seo/autopublish-state.json`, `content/seo/keyword-map.md`, and `scripts/collegiate_seo_autopublish.py` were not edited. No new statistic, client, result, review, price, or claim was added.
