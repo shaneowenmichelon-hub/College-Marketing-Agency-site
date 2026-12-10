@@ -209,6 +209,8 @@ export const LOGO_HEIGHT = 512;
  * (bot-blocked, page exists) are kept. A 404 is not added.
  * https://www.crunchbase.com/organization/collegiate-agency returned 403 and
  * was left off: that profile is added only on a public 200.
+ * SelectedFirms and AgencyListed returned HTTP 200 with the Collegiate Agency
+ * profile on 2026-12-10 ~10:29 AM ET and are appended after this list.
  */
 export const ORGANIZATION_PROFILES = [
   "https://clutch.co/profile/collegiate-agency",
@@ -218,6 +220,8 @@ export const ORGANIZATION_PROFILES = [
   "https://campusmarketingplaybook.wordpress.com",
   "https://campusmarketingnotesforbrands.blogspot.com",
   "https://www.tumblr.com/campusnotesforbrands",
+  "https://selectedfirms.co/agency/collegiate-agency",
+  "https://agencylisted.com/agencies/collegiate-agency",
 ] as const;
 
 /**

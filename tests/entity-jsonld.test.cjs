@@ -13,6 +13,8 @@ const NEW_ORG_PROFILES = [
   "https://campusmarketingplaybook.wordpress.com",
   "https://campusmarketingnotesforbrands.blogspot.com",
   "https://www.tumblr.com/campusnotesforbrands",
+  "https://selectedfirms.co/agency/collegiate-agency",
+  "https://agencylisted.com/agencies/collegiate-agency",
 ];
 const KEPT_ORG_PROFILES = [
   "https://www.instagram.com/zmmevents",
@@ -97,7 +99,15 @@ test("homepage, about, and the money page keep one organization id and the new p
 
   const home = jsonLdBlocks(renderToStaticMarkup(createElement(OrganizationJsonLd)));
   assert.deepEqual([...new Set(organizationIds(home))], [ORG_ID]);
-  assert.equal(home.filter((node) => Array.isArray(node["@type"]) && node["@type"].includes("Organization")).length, 1);
+  const renderedOrg = home.filter((node) => Array.isArray(node["@type"]) && node["@type"].includes("Organization"));
+  assert.equal(renderedOrg.length, 1);
+  for (const url of [
+    "https://selectedfirms.co/agency/collegiate-agency",
+    "https://agencylisted.com/agencies/collegiate-agency",
+  ]) {
+    assert.ok(renderedOrg[0].sameAs.includes(url), url);
+    assert.equal(JSON.stringify(renderedOrg[0]).includes(url), true, url);
+  }
 
   const aboutHtml = renderToStaticMarkup(createElement(AboutPageJsonLd));
   const about = jsonLdBlocks(aboutHtml);
