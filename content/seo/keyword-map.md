@@ -1,6 +1,6 @@
 # SEO Keyword Map
 
-Last updated: 2026-12-09
+Last updated: 2026-12-10
 
 Method: refreshed for brand-buyer inbound after reviewing the live `/insights/` sitemap, local MDX articles, the autopublisher state, and public search results for campus marketing, experiential, activation, sampling, and college agency queries on 2026-10-08. Search volume and numeric difficulty tools were not available in this environment, so volume is omitted and difficulty is qualitative marked ESTIMATE. Competing URLs are observed public search results where parseable. Competing URLs are not endorsed sources.
 
@@ -98,6 +98,37 @@ Method: refreshed for brand-buyer inbound after reviewing the live `/insights/` 
 - 2026-12-06 - `college marketing for cpg brands` - `/insights/college-marketing-for-cpg-brands`
 - 2026-12-07 - `college marketing ROI` - `/insights/college-marketing-roi`
 - 2026-12-09 - `campus recruiting marketing` - `/insights/campus-recruiting-marketing`
+- 2026-12-10 - `college campus advertising` - `/insights/college-campus-advertising`
+
+## Run 62 research note (2026-12-10)
+
+Primary chosen: `college campus advertising`.
+
+The term is outside the 60-day lockout, not on the reserved pillar list, and not already an article. It was not in `keyword-map.md`, `publish-log.md`, `keyword-queue.json`, or `content/blog` before this run. The slug is `college-campus-advertising` and does not contain `agency`. The title is `College Campus Advertising: Formats a Brand Can Buy`. The closest existing title, `College Marketing Campaigns: What Brands Can Run`, scores 0.626 on a sequence match, under the 0.88 duplicate-title threshold. It is outside the ambassador cluster and the other clusters under consolidation in `content/seo/backlog.md`. Collegiate Agency had no page on the formats a brand can buy. The page is a buying guide: posters and screens, student media, tabling and sampling, event sponsorship, street teams, and ambassadors or creators, each as its own line. It links the street-team, sampling, sponsorship, spring-break, and Greek-life guides instead of restating them. Difficulty is ESTIMATE. No volume tool was available.
+
+The money-page link uses the anchor `college advertising agency`. `college marketing agency` was used on run 61. `student marketing agency` was used on run 60. The phrase `campus marketing agency` links to `/services`. The ambassador-hiring link uses `college brand ambassador agency` and points at `/services/brand-ambassadors`.
+
+`next_run_at` was 2026-12-10T15:14:35-06:00. This is an owner-directed publication on that calendar day, logged at 14:38 CST, before that slot. A provisional clock of 36 hours plus 1325 seconds runs from 2026-12-10T14:38:11-06:00 so the 15:14 slot does not publish a second article. The live check replaces that anchor.
+
+Dated pages opened 2026-12-10 and cited:
+
+- AdQuick, "College Campus Advertising | Plan & Buy Instantly," updated December 2026 (https://www.adquick.com/college-university-campus-advertising).
+- AdQuick, "How much does digital advertising on campus cost?", reviewed by Adam Singer, September 2026 (https://www.adquick.com/answers/ooh-basics/how-much-does-digital-advertising-on-campus-cost). The short answer uses a per-month screen unit. The campus page uses a four-week unit. Both are cited so a buyer can see the unit change.
+- American Guerrilla Marketing, "Campus Advertising: The Complete Guide for Brands Targeting Students," September 12, 2026 (https://americanguerrillamarketing.com/articles/campus-advertising/).
+- American Guerrilla Marketing, the page at https://americanguerrillamarketing.com/articles/college-campus-advertising/ on this day. The visible title was the agency sales page, not a separate formats article dated 2026-09-08. The snipes and six-hour shift figures come from that page. https://americanguerrillamarketing.com/articles/on-campus-advertising/ served the same sales page and is not cited separately.
+- Blue Line Media, "College & University Advertising" (https://www.bluelinemedia.com/college-university-campus-advertising).
+- Campus Commandos, "How to advertise on college campuses," June 9, 2026 (https://campuscommandos.com/on-campus-advertising/). Unsourced click claims and named brand stories on that page were not copied.
+
+Opened the same day and not cited: Fizz, "How to Advertise to College Students (2026 Guide)," November 19, 2026, updated December 1, 2026 (https://fizz.social/blog/how-to-advertise-to-college-students). Survey figures on that page were not copied.
+
+Runner-ups, not locked:
+
+- `college marketing for wellness brands`. Fresh Fitt Insider coverage exists, and the term overlaps the published fitness guide. Not chosen.
+- `college marketing for insurance brands`. Adjacent to the published fintech guide. Not chosen.
+- `college marketing for entertainment brands` / film. Campus-screening evidence overlaps the published streaming guide. Not chosen.
+- `student organization sponsorship for brands`. Already queued. The sponsorship cluster is under consolidation. Not chosen this run.
+
+Photo supply: 3 owned photos were free under the 4-article window, so this is a low-photo-supply warning. The run still publishes. Hero is a performer on stage holding a BEATBOX carton (crowd). Inline frames are a Dazed merchandise table (setup) and two attendees toasting NUTRL cans under a tent (product). The previous article's hero, `bloom-sampling-campus-nightlife.jpg`, was not reused. The slug does not contain `agency`.
 
 ## Run 61 research note (2026-12-09)
 

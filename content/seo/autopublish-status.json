@@ -1,17 +1,17 @@
 {
   "status": "ok",
   "reason": "low-photo-supply",
-  "next_run_at": "2026-12-10T15:14:35-06:00",
-  "updated_at": "2026-12-09T02:54:24-06:00",
-  "run_no": 61,
-  "slug": "campus-recruiting-marketing",
-  "keyword": "campus recruiting marketing",
+  "next_run_at": "2026-12-12T03:00:16-06:00",
+  "updated_at": "2026-12-10T14:38:11-06:00",
+  "run_no": 62,
+  "slug": "college-campus-advertising",
+  "keyword": "college campus advertising",
   "photo_supply": {
     "owned": 15,
     "eligible": 3,
     "chosen": 3,
     "window": 4,
     "warning": true,
-    "detail": "3 owned photos are free under a 4-article rotation (low-photo-supply warning). Publishing continues. Preferred hero /images/blog/bloom-sampling-campus-nightlife.jpg."
+    "detail": "3 owned photos are free under a 4-article rotation (low-photo-supply warning). Publishing continues. Preferred hero /images/blog/beatbox-performer-on-stage.jpg."
   }
 }
