@@ -2,7 +2,7 @@
 
 ## 2026-12-10 — College campus advertising FAQ link
 
-The visible FAQ sits inside the article prose, so a pricing link there would be counted on top of the body link to `/pricing`. The rate answer now names the pricing page in plain text. The body link is unchanged. No other copy, date, or photo changed. This note is the file change that asks the production git deployment to build that fix.
+The visible FAQ sits inside the article prose, so a pricing link there would be counted on top of the body link to `/pricing`. The rate answer now names the pricing page in plain text. The body link is unchanged. No other copy, date, or photo changed. This note is the file change that asks the production git deployment to build that fix. AdQuick's two pages return HTTP 403 to the live link checker, so those URLs stay in the sentences as text. The other source pages stay linked.
 
 ## 2026-12-10 — College campus advertising
 
