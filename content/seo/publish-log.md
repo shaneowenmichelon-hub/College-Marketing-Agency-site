@@ -65,4 +65,4 @@
 | 59 | 2026-12-06 | 02:40 CST | college-marketing-for-cpg-brands | college marketing for cpg brands | 1688 | prepared; live receipt in publisher state |
 | 60 | 2026-12-07 | 14:40 CST | college-marketing-roi | college marketing ROI | 1696 | prepared; live receipt in publisher state |
 | 61 | 2026-12-09 | 02:40 CST | campus-recruiting-marketing | campus recruiting marketing | 1691 | prepared; live receipt in publisher state |
-| 62 | 2026-12-10 | 14:38 CST | college-campus-advertising | college campus advertising | 1699 | prepared; live receipt in publisher state |
+| 62 | 2026-12-10 | 14:38 CST | college-campus-advertising | college campus advertising | 1701 | prepared; live receipt in publisher state |

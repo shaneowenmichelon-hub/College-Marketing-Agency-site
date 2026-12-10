@@ -108,7 +108,7 @@ The term is outside the 60-day lockout, not on the reserved pillar list, and not
 
 The money-page link uses the anchor `college advertising agency`. `college marketing agency` was used on run 61. `student marketing agency` was used on run 60. The phrase `campus marketing agency` links to `/services`. The ambassador-hiring link uses `college brand ambassador agency` and points at `/services/brand-ambassadors`.
 
-`next_run_at` was 2026-12-10T15:14:35-06:00. This is an owner-directed publication on that calendar day, logged at 14:38 CST, before that slot. A provisional clock of 36 hours plus 1325 seconds runs from 2026-12-10T14:38:11-06:00 so the 15:14 slot does not publish a second article. The live check replaces that anchor.
+`next_run_at` was 2026-12-10T15:14:35-06:00. This is an owner-directed publication on that calendar day, logged at 14:38 CST, before that slot. The live check passed at 2026-12-10T15:07:18-06:00. The clock advanced 36 hours plus 904 seconds from that check so the 15:14 slot does not publish a second article.
 
 Dated pages opened 2026-12-10 and cited:
 

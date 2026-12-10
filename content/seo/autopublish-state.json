@@ -4,16 +4,16 @@
     "run_no": 62,
     "slug": "college-campus-advertising",
     "url": "https://collegiateagency.com/insights/college-campus-advertising",
-    "word_count": 1699,
-    "verified_at": null,
-    "note": "Run 62 campus advertising formats guide. Owner-directed publication logged at 14:38 CST, before the 15:14 slot. verified_at stays null until the live check. The provisional clock runs 36 hours plus 1325 seconds from 2026-12-10T14:38:11-06:00 so that slot does not publish a second article. The live check replaces this anchor."
+    "word_count": 1701,
+    "verified_at": "2026-12-10T15:07:18-06:00",
+    "note": "Run 62 campus advertising formats guide. verified_at is the live check. The clock advanced 36 hours plus 904 seconds from that check so a resumed routine does not burst a second article."
   },
-  "next_run_at": "2026-12-12T03:00:16-06:00",
+  "next_run_at": "2026-12-12T03:22:22-06:00",
   "retry_at": null,
   "retry_count": 0,
   "retry_run_no": null,
-  "schedule_anchor": "2026-12-10T14:38:11-06:00",
-  "schedule_jitter_seconds": 1325,
+  "schedule_anchor": "2026-12-10T15:07:18-06:00",
+  "schedule_jitter_seconds": 904,
   "schedule_policy": "36 elapsed hours + uniform integer 0..1800 seconds; first watchdog tick at/after eligibility",
-  "schedule_repair": "Run 62 advanced a provisional clock 36 hours plus 1325 seconds from the logged publish time so the prior 15:14 slot does not publish a second article. The live check replaces the anchor."
+  "schedule_repair": "Run 62 advanced the clock 36 hours plus 904 seconds from the live check so a resumed routine does not burst a second article."
 }
