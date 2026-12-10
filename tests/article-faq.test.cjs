@@ -191,6 +191,11 @@ test("commercial articles render one FAQPage whose text matches the visible FAQ"
     const run51 = new Set(["college-street-team-marketing"]);
     const run50 = new Set(["college-marketing-campaigns"]);
     const run49 = new Set(["college-marketing-for-restaurant-brands"]);
+    const contentRefresh = new Set([
+      "campus-brand-activation-agency",
+      "university-activations",
+      "campus-product-sampling-ideas",
+    ]);
     const wave2 = new Set([
       "campus-influencers",
       "campus-brand-activation-agency",
@@ -244,7 +249,9 @@ test("commercial articles render one FAQPage whose text matches the visible FAQ"
       "how-to-market-to-college-students",
       "college-event-marketing-agency",
     ]);
-    const revisedOn = run61.has(slug)
+    const revisedOn = contentRefresh.has(slug)
+      ? "2026-12-10"
+      : run61.has(slug)
       ? "2026-12-09"
       : run60.has(slug)
       ? "2026-12-07"
@@ -373,14 +380,20 @@ test("striking-distance articles render one FAQPage whose Q&A matches the visibl
       /campus influencers/i,
       /campus creators/i,
     ],
-    "university-activations": [/campus activations/i, /on-campus activation/i, /university activation/i],
+    "university-activations": [
+      /campus activations/i,
+      /on-campus activation/i,
+      /university activation/i,
+      /student activations/i,
+      /brand activation strategies for academic programs/i,
+    ],
     "college-event-sponsorship": [/college event sponsorship/i, /sponsorship for college events/i],
     "campus-product-launch": [/campus product launch/i, /campus launch/i],
     "on-campus-product-sampling": [/student product sampling/i, /student product samples/i],
   };
   const hubs = {
     "student-influencers": "2026-11-26",
-    "campus-events-and-activations": "2026-12-02",
+    "campus-events-and-activations": "2026-12-10",
   };
 
   const byLoc = new Map(sitemap().map((entry) => [entry.url, entry]));
@@ -409,7 +422,7 @@ test("striking-distance articles render one FAQPage whose Q&A matches the visibl
       slug === "on-campus-product-sampling"
         ? "2026-11-28"
         : slug === "university-activations"
-          ? "2026-11-26"
+          ? "2026-12-10"
           : "2026-11-18";
     assert.equal(post.dateModified, revised, slug);
     assert.equal(post.date === "2026-11-11", false, slug);
@@ -473,6 +486,8 @@ test("next striking-distance articles render one FAQPage from the rewritten FAQ"
       /campus activation/i,
       /on-campus activation/i,
       /experiential brand activation for universities/i,
+      /brand activation campaign checklist/i,
+      /university brand activation/i,
     ],
     "college-experiential-marketing-agency": [
       /experiential marketing in college campuses/i,
@@ -497,7 +512,7 @@ test("next striking-distance articles render one FAQPage from the rewritten FAQ"
     "college-tour-marketing": "2026-08-14",
   };
   const hubs = {
-    "campus-events-and-activations": "2026-12-02",
+    "campus-events-and-activations": "2026-12-10",
     "student-influencers": "2026-11-26",
   };
 
@@ -524,7 +539,7 @@ test("next striking-distance articles render one FAQPage from the rewritten FAQ"
     const revised = slug === "college-experiential-marketing-agency" || slug === "campus-field-marketing-agency"
       ? "2026-11-25"
       : slug === "campus-brand-activation-agency"
-      ? "2026-11-24"
+      ? "2026-12-10"
       : slug === "student-housing-marketing-agency"
       ? "2026-11-23"
       : slug === "college-marketing-agency"
@@ -598,6 +613,9 @@ test("third striking-distance batch renders one FAQPage from the rewritten FAQ",
       /on-campus product sampling agency/i,
       /college sampling programs/i,
       /campus product sampling/i,
+      /creative sampling ideas/i,
+      /venue-based product sampling/i,
+      /unique sampling/i,
     ],
     "student-brand-reps": [/student brand reps/i, /field brief/i, /30 days/i],
     "college-brand-ambassadors": [
@@ -634,7 +652,7 @@ test("third striking-distance batch renders one FAQPage from the rewritten FAQ",
     "college-brand-ambassador-program": "2026-08-24",
   };
   const hubs = {
-    "campus-events-and-activations": "2026-12-02",
+    "campus-events-and-activations": "2026-12-10",
     "student-influencers": "2026-11-26",
   };
 
@@ -661,7 +679,7 @@ test("third striking-distance batch renders one FAQPage from the rewritten FAQ",
     const post = getPost(slug);
     assert.ok(post?.faq, slug);
     assert.equal(post.faq.length, 5, slug);
-    const revised = slug === "campus-product-sampling-ideas" ? "2026-11-18" : "2026-11-22";
+    const revised = slug === "campus-product-sampling-ideas" ? "2026-12-10" : "2026-11-22";
     assert.equal(post.dateModified, revised, slug);
     assert.equal(post.date, published[slug], slug);
     assert.equal(post.author, "Shane Michelon", slug);
@@ -702,7 +720,7 @@ test("third striking-distance batch renders one FAQPage from the rewritten FAQ",
   }
 
   const events = servicePageSeo("events");
-  assert.equal(events.faqs.length, 5);
+  assert.equal(events.faqs.length, 7);
   const eventVisible = events.faqs.map((item) => `${item.question} ${item.answer}`).join(" ");
   for (const pattern of [
     /campus activations/i,
@@ -713,6 +731,10 @@ test("third striking-distance batch renders one FAQPage from the rewritten FAQ",
     /school activations/i,
     /sponsorship for college events/i,
     /end-to-end brand activation programs for higher education institutions/i,
+    /event-based branding for higher education/i,
+    /sponsorship activation agency/i,
+    /festival sponsorship activations/i,
+    /sponsorship event activation services/i,
   ]) {
     assert.match(eventVisible, pattern);
   }

@@ -47,6 +47,8 @@ export type ServicePageProps = {
   secondaryCta?: { label: string; href: string };
   /** Rendered right after the pricing block (used for the Events sponsorship directory). */
   afterTactics?: ReactNode;
+  /** Full-width block under the hero. Events uses it for the short answer and the included table. */
+  afterHero?: ReactNode;
   /** New pages omit the ZMM / Night School pedigree line. Existing pages keep it. */
   hidePedigree?: boolean;
 };
@@ -65,6 +67,7 @@ export function ServicePage({
   icon: Icon,
   secondaryCta,
   afterTactics,
+  afterHero,
   hidePedigree = false,
 }: ServicePageProps) {
   const related = postsForService(slug);
@@ -111,6 +114,7 @@ export function ServicePage({
 
       {/* Overview */}
       <Section tone="light">
+        {afterHero ? <div className="mb-14">{afterHero}</div> : null}
         <div className="grid items-center gap-10 lg:grid-cols-2">
           <SectionHeading eyebrow="Overview" title="What it looks like." />
           <Reveal delay={0.1} className="space-y-4">

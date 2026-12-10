@@ -211,10 +211,10 @@ test("second CTR pass snippets name the brand buyer and move lastmod", () => {
     assert.equal(post.metaTitle, lead);
     assert.equal(
       post.dateModified,
-      slug === "on-campus-product-sampling"
+      slug === "university-activations" || slug === "campus-product-sampling-ideas"
+        ? "2026-12-10"
+        : slug === "on-campus-product-sampling"
         ? "2026-11-28"
-        : slug === "university-activations"
-        ? "2026-11-26"
         : slug === "campus-field-marketing-agency"
         ? "2026-11-25"
         : slug === "student-housing-marketing-agency"
@@ -314,10 +314,10 @@ test("second CTR pass snippets name the brand buyer and move lastmod", () => {
   for (const slug of Object.keys(expected)) {
     assert.equal(
       byLoc.get(`https://collegiateagency.com/insights/${slug}`).lastModified.toISOString(),
-      slug === "on-campus-product-sampling"
+      slug === "university-activations" || slug === "campus-product-sampling-ideas"
+        ? "2026-12-10T00:00:00.000Z"
+        : slug === "on-campus-product-sampling"
         ? "2026-11-28T00:00:00.000Z"
-        : slug === "university-activations"
-        ? "2026-11-26T00:00:00.000Z"
         : slug === "campus-field-marketing-agency"
         ? "2026-11-25T00:00:00.000Z"
         : slug === "student-housing-marketing-agency"
@@ -628,7 +628,7 @@ test("sitemap uses real dates and omits samples and duplicate insight URLs", () 
   );
   assert.equal(
     byLoc.get("https://collegiateagency.com/insights/campus-brand-activation-agency").lastModified.toISOString(),
-    "2026-11-24T00:00:00.000Z",
+    "2026-12-10T00:00:00.000Z",
   );
   const { STATIC_ROUTE_UPDATED: homeUpdated } = loadTs("lib/route-updated.ts");
   assert.equal(byLoc.get("https://collegiateagency.com").lastModified.toISOString(), `${homeUpdated["/"]}T00:00:00.000Z`);

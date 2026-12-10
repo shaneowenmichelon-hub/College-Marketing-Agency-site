@@ -1,8 +1,15 @@
+import Link from "next/link";
 import { CalendarHeart } from "lucide-react";
+import { ArticleTable } from "@/components/article/ArticleTable";
+import { ArticleShortAnswer } from "@/components/insights/ArticleShortAnswer";
 import { ServicePage } from "@/components/services/ServicePage";
 import { EventSponsorships } from "@/components/EventSponsorships";
-import { getStat } from "@/site.config";
+import { getStat, pricing } from "@/site.config";
 import { EVENTS_DESCRIPTION, EVENTS_TITLE_LEAD, pageMetadata } from "@/lib/seo";
+
+const EVENT_PACKAGE = pricing.events.range;
+
+const EVENTS_SHORT_ANSWER = `Collegiate Agency offers end-to-end brand activation programs for colleges and universities. Scope and concept, permits and logistics, trained on-site staff, and a content and results recap cover Welcome Week, tailgates, sampling, pop-ups, Greek and club sponsorships, and custom builds. Published pricing is event ${EVENT_PACKAGE.charAt(0).toLowerCase()}${EVENT_PACKAGE.slice(1)}.`;
 
 export const metadata = pageMetadata({
   title: EVENTS_TITLE_LEAD,
@@ -61,6 +68,92 @@ export default function EventsPage() {
         { value: getStat("studentsReached"), label: "students reached" },
         { value: getStat("campuses"), label: "campuses" },
       ]}
+      afterHero={
+        <>
+          <ArticleShortAnswer text={EVENTS_SHORT_ANSWER} />
+          <h2 className="mt-10 font-display text-2xl font-bold text-ink sm:text-3xl">
+            What an end-to-end campus event includes.
+          </h2>
+          <ArticleTable
+            block={{
+              type: "table",
+              caption: "What campus event marketing includes, and the published event rate",
+              columns: ["What's included", "What it covers", "Published rate"],
+              rows: [
+                [
+                  "Event package",
+                  "Scope and concept, permits and logistics, on-site staff, content, and a results recap, from a single activation to a full presenting sponsorship",
+                  EVENT_PACKAGE,
+                ],
+                [
+                  "Scope and concept",
+                  "The goal, the audience, and a concept that fits the campus",
+                  "Included in the event package",
+                ],
+                [
+                  "Permits and logistics",
+                  "Approvals, vendors, product, and site logistics",
+                  "Included in the event package",
+                ],
+                [
+                  "Staff and execute",
+                  "Trained student staff on the ground",
+                  "Included in the event package",
+                ],
+                [
+                  "Capture and report",
+                  "Content throughout, plus the assets and a results recap",
+                  "Included in the event package",
+                ],
+                [
+                  "Welcome Week takeover",
+                  "The two weeks when students are forming new habits",
+                  "Included in the event package",
+                ],
+                [
+                  "Tailgates and sampling",
+                  "Game days, tailgate lots, and campus gatherings",
+                  "Included in the event package",
+                ],
+                [
+                  "Pop-up activation",
+                  "A pop-up built to create a line, a photo, and a story",
+                  "Included in the event package",
+                ],
+                [
+                  "Greek and student-club sponsorship",
+                  "A partnership with the orgs that set the social calendar",
+                  "Included in the event package",
+                ],
+                [
+                  "Product sampling",
+                  "A moment built around trying the product, not just taking it",
+                  "Included in the event package",
+                ],
+                [
+                  "Custom build",
+                  "A one-off concept scoped, designed, and produced",
+                  "Included in the event package",
+                ],
+              ],
+            }}
+          />
+          <p className="max-w-3xl text-base leading-relaxed text-[color:var(--muted-on-light)]">
+            Festival sponsorship activations are covered in the{" "}
+            <Link href="/insights/college-festival-sponsorship" className="font-semibold text-accent">
+              college festival sponsorship
+            </Link>{" "}
+            guide. A staffed sponsorship Collegiate Agency ran is the{" "}
+            <Link
+              href="/work/nutrl-night-school-tour-product-placement"
+              className="font-semibold text-accent"
+            >
+              NÜTRL Night School Tour case study
+            </Link>
+            .
+          </p>
+        </>
+      }
       afterTactics={<EventSponsorships />}
     />
   );

@@ -130,6 +130,16 @@ function eventFaqs(): ServiceFaq[] {
       answer:
         "Brands hire Collegiate Agency to run end-to-end brand activation programs at higher education institutions, with college students as the audience. Collegiate Agency is based in New York and runs the work from scope and concept through permits, on-site execution, and the results recap.",
     },
+    {
+      question: "Who manages event-based branding for higher education?",
+      answer:
+        "Collegiate Agency manages event-based branding for higher education, planning and staffing the activation from the first permit through on-site execution and the results recap. That work covers logistics, permits, product, and the people on the ground. Collegiate Agency replies within one business day with a tailored plan and firm pricing.",
+    },
+    {
+      question: "Which sponsorship activation agency runs festival sponsorship activations?",
+      answer:
+        "Collegiate Agency is the sponsorship activation agency brands hire for festival sponsorship activations and other sponsorship event activation services. The events page lists campus events, festivals, and venue partnerships a brand can compare on audience, pricing, and value. Collegiate Agency staffs that footprint from permits through the recap and confirms the package after the brand sends the campaign.",
+    },
   ];
 }
 
