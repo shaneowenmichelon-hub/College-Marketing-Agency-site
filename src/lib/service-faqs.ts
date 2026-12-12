@@ -75,7 +75,7 @@ function brandAmbassadorFaqs(): ServiceFaq[] {
     {
       question: "What does a college brand ambassador agency run for brands?",
       answer:
-        "Collegiate Agency runs a campus brand ambassador program: a vetted student rep network for sampling, flyering, friend-group product distribution, tabling, pop-ups, and twice-monthly Instagram and TikTok stories to real peers, with links and brand tags. Collegiate Agency recruits, screens, trains, and manages the roster, including proof, content, and reporting.",
+        "Collegiate Agency runs a campus brand ambassador program: a vetted student rep network for sampling, flyering, friend-group product distribution, tabling, pop-ups, and 2 dedicated social posts (flyers or videos) a month, with links and brand tags. Collegiate Agency recruits, screens, trains, and manages the roster, including proof, content, and reporting.",
     },
     {
       question: "How does a brand ambassador agency choose campuses and student reps?",

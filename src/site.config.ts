@@ -378,7 +378,7 @@ export const servicesHub: ServicesHub = {
           ],
           [
             "Pop-up activations",
-            "Campus leaders posting 2x a month on Instagram/TikTok stories to real peers",
+            "2 dedicated social posts (flyers or videos) with links and brand tags",
             "Recruit → screen → train → manage",
             "Optional paid media boosting",
           ],
@@ -935,7 +935,7 @@ export const eventSponsorships: {
           valuePerEvent: "2,500+",
           basePackage: "$10,000",
           presentingSponsor: "$500,000",
-          baseDetail: "Per-trip sponsorship starting at $10,000. FLAG: Vegas floor assumed at $10,000; Shane to confirm if it should differ.",
+          baseDetail: "Per-trip sponsorship starting at $10,000.",
           presentingDetail: "Las Vegas senior-trip premium/presenting sponsorship up to $500,000.",
           highlights: [
             "Senior-year celebration trip",
@@ -1210,7 +1210,7 @@ export const jobs: Job[] = [
     brand: "Whoosh",
     title: "UGC creator (Instagram + TikTok)",
     category: "Brand Ambassadors",
-    compensation: { cash: "$100", product: "One month of product free" },
+    compensation: { cash: "Quoted per campaign", product: "One month of product free" },
     slotsTotal: 10,
     slotsFilled: 0,
     description:
