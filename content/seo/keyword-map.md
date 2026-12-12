@@ -109,7 +109,7 @@ The term is outside the 60-day lockout, not on the reserved pillar list, and not
 
 The money-page link uses the anchor `student marketing agency`. `college advertising agency` was used on run 62. `college marketing agency` was used on run 61. The phrase `campus marketing agency` links to `/services`. The ambassador-hiring link uses `college brand ambassador agency` and points at `/services/brand-ambassadors`.
 
-`next_run_at` was 2026-12-12T03:22:22-06:00. This is an owner-directed publication on that calendar day, logged at 02:42 CST, before that slot. A provisional clock of 36 hours plus 413 seconds runs from 2026-12-12T02:42:00-06:00 so the 03:22 slot does not publish a second article. The live check replaces that anchor.
+The live check passed at 2026-12-12T02:58:50-06:00. The clock advanced 36 hours plus 565 seconds from that check so the 03:22 slot does not publish a second article.
 
 The article does not copy competitor performance figures. Youth Marketing Connection case studies for Hims, La Roche-Posay, BioClarity, and ACHA were opened on 2026-12-12. None shows a publication date on the page, so none is cited. Result figures on those pages were not copied. La Roche-Posay and BioClarity are skincare sampling and overlap the beauty guide. ACHA VaxForward is a vaccine-confidence campaign with the CDC, not a telehealth brand hire.
 
