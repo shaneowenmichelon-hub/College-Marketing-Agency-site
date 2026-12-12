@@ -1,5 +1,8 @@
 import { NextResponse, after } from "next/server";
 import { ageFromDOB, isEduEmail } from "@/lib/utils";
+import { isCurrentStudent, parseFollowers } from "@/lib/ambassadors/student";
+import { normalizePhone } from "@/lib/ambassadors/phone";
+import { recordPublicApplication } from "@/lib/ambassadors/actions";
 import { sendEmail, AGENCY_INBOX } from "@/lib/email";
 import { studentConfirmation, internalNotification } from "@/lib/email-templates";
 import { rateLimit, clientIp, sweep } from "@/lib/rate-limit";
@@ -47,8 +50,9 @@ export async function POST(request: Request) {
   const dob = str("dob");
   const school = str("school");
   const schoolEmail = str("schoolEmail");
-  const phone = str("phone");
+  const phone = normalizePhone(str("phone"));
   const why = str("why");
+  const gradYear = Number(str("gradYear"));
   const agreements = (body.agreements ?? {}) as Record<string, unknown>;
 
   const errors: Record<string, string> = {};
@@ -59,12 +63,13 @@ export async function POST(request: Request) {
   if (!school) errors.school = "Your school is required.";
   if (!schoolEmail) errors.schoolEmail = "School email is required.";
   else if (!isEduEmail(schoolEmail)) errors.schoolEmail = "Use a valid .edu email.";
-  if (!phone) errors.phone = "Your phone number is required.";
+  if (!phone) errors.phone = "Enter a mobile number with area code.";
+  if (!isCurrentStudent(gradYear)) errors.gradYear = "Current college students only. Choose this year's class or later.";
   if (!agreements.age) errors.age = "You must confirm you're 18+.";
   if (!agreements.terms) errors.terms = "You must accept the terms.";
   if (!agreements.ftc) errors.ftc = "Please acknowledge the disclosure requirement.";
 
-  if (Object.keys(errors).length > 0) {
+  if (Object.keys(errors).length > 0 || !phone) {
     return NextResponse.json({ ok: false, errors }, { status: 422 });
   }
 
@@ -79,12 +84,14 @@ export async function POST(request: Request) {
     kind: "student_application",
     fullName,
     dob,
-    phone: str("phone"),
+    phone,
     city: str("city"),
     state: str("state"),
     school,
     schoolEmail,
-    gradYear: str("gradYear"),
+    gradYear: String(gradYear),
+    greekOrg: str("greekOrg"),
+    clubs: str("clubs"),
     major: str("major"),
     instagram: str("instagram"),
     tiktok: str("tiktok"),
@@ -133,7 +140,30 @@ export async function POST(request: Request) {
 
   // Send both emails AFTER the response is returned so the applicant isn't kept
   // waiting on Resend's round-trip (Vercel keeps the function alive for after()).
-  const confirmation = studentConfirmation(lead);
+  const leadSource = str("source") === "apply-link" ? "apply-link" : "seo";
+  const saved = await recordPublicApplication({
+    fullName,
+    email: schoolEmail,
+    phone,
+    school,
+    gradYear,
+    instagram: str("instagram"),
+    tiktok: str("tiktok"),
+    igFollowers: parseFollowers(str("igFollowers")),
+    ttFollowers: parseFollowers(str("ttFollowers")),
+    greekOrg: str("greekOrg"),
+    clubs: str("clubs"),
+    why,
+    major: str("major"),
+    city: str("city"),
+    state: str("state"),
+    niche: str("niche"),
+    source: leadSource,
+    sourceTag: str("sourceTag"),
+  });
+  const questionnaireLink = saved.ok && saved.kind !== "already_approved" ? saved.questionnaireUrl : undefined;
+
+  const confirmation = studentConfirmation(lead, { questionnaireUrl: questionnaireLink });
   const internal = internalNotification("student_application", lead);
   // Attempt the TEAM notification WITHIN the request (awaited) so it never
   // depends on after() keep-alive — this is the email you must receive.
@@ -157,5 +187,11 @@ export async function POST(request: Request) {
     });
   });
 
-  return NextResponse.json({ ok: true, emailed: notified.ok && !notified.skipped });
+  return NextResponse.json({
+    ok: true,
+    emailed: notified.ok && !notified.skipped,
+    alreadyApproved: saved.ok && saved.kind === "already_approved",
+    questionnaireUrl: questionnaireLink,
+    smsStubbed: saved.ok && saved.kind !== "already_approved" ? saved.smsStubbed : false,
+  });
 }

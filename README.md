@@ -80,6 +80,51 @@ put secrets in them. `RESEND_API_KEY` is server-only.
 
 ---
 
+## Ambassador onboarding pipeline
+
+Applications from `/become-an-ambassador` still email the agency inbox. They also
+save to Postgres (`DATABASE_URL`, the same Neon/Vercel Marketplace variable the
+brand pipeline uses). Approved ambassadors and allowlisted admins sign in at
+`/dashboard` with a phone SMS code. Admin is `/dashboard/admin`. That route is
+not in the nav, the sitemap, or robots, and every admin action checks the
+session on the server.
+
+The older `/portal` job board is unchanged. It is still the shared-code prototype
+described below. New onboarding, campus counts, and campaign offers live at
+`/dashboard`.
+
+Without Twilio, texts are logged and the login page shows the OTP in dev and on
+Vercel preview. Production never shows a code. Without `AI_GATEWAY_API_KEY`,
+questionnaire answers still get a checklist score (0–100, rationale,
+approve / waitlist / decline). The model is used when the gateway key or Vercel
+OIDC token is present. Stripe transfers stay off until
+`STRIPE_PAYOUTS_ENABLED=true` and the key is a test key. "Mark paid in the
+ledger" does not move money.
+
+| Variable | Purpose |
+| --- | --- |
+| `DATABASE_URL` | Neon/Postgres. Required for production. Unset: memory locally, encrypted blob on Vercel preview. |
+| `AMBASSADOR_DATA_SECRET` | Encrypts the preview blob. Falls back to the blob token. |
+| `AMBASSADOR_SESSION_SECRET` | OTP hash and session cookie. Falls back to `ADMIN_SESSION_SECRET`, then the blob token. `openssl rand -hex 32`. |
+| `AMBASSADOR_ADMIN_PHONES` | Comma-separated admin phones, e.g. `+15045550100,+15045550101`. |
+| `AMBASSADOR_ADMIN_EMAILS` | Comma-separated emails. A phone login whose ambassador profile email is listed is an admin. |
+| `APP_URL` | Origin for links in texts. Preview uses its own host. Example: `https://collegiateagency.com`. |
+| `TWILIO_ACCOUNT_SID` | Twilio account SID. |
+| `TWILIO_AUTH_TOKEN` | Twilio auth token. |
+| `TWILIO_VERIFY_SERVICE_SID` | Twilio Verify service for login codes. |
+| `TWILIO_MESSAGING_NUMBER` | Twilio number for questionnaire, welcome, campaign, and payout texts. |
+| `AI_GATEWAY_API_KEY` | Vercel AI Gateway key. OIDC on Vercel is also accepted. |
+| `STRIPE_SECRET_KEY` | Stripe secret for Connect Express onboarding. |
+| `STRIPE_WEBHOOK_SECRET` | Stripe webhook signing secret for `account.updated`. |
+| `STRIPE_PAYOUTS_ENABLED` | `true` turns on the payout button. Test keys only. |
+
+Seeded campaigns: Have Blue product sampling at Tulane (live, January 2027, pay and
+details left "To be confirmed"), a hidden K-beauty CEO-talks draft (Austin
+mid-February 2027 and UC Berkeley April 2027), and a hidden skincare UGC draft
+(25 creators, February or March 2027). Drafts are not returned to ambassadors.
+
+---
+
 ## Ambassador ID verification & the job portal
 
 **Photo ID upload (ambassador application).** The application collects a front and back
@@ -96,7 +141,7 @@ still submits and the email flags the ID as `not uploaded — storage not config
 > signed URLs** — nothing else changes. Delete IDs once verification is done
 > (`ID_RETENTION_DAYS`, cleanup routine is a TODO).
 
-**Job portal (`/portal`).** A gated area (kept `noindex`) where approved ambassadors log
+**Job portal (`/portal`).** The onboarding pipeline and per-campus roster are at `/dashboard` (see above). This older prototype is unchanged. A gated area (kept `noindex`) where approved ambassadors log
 in with their `.edu` email + the shared `PORTAL_ACCESS_CODE`, browse jobs
 (`/portal/jobs`), sign up (one active job at a time), and submit proof of completion
 (`/portal/submit/[slug]`). Signups and submissions email `AGENCY_INBOX`. Jobs are edited

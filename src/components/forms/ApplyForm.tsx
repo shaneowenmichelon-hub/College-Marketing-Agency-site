@@ -4,6 +4,8 @@ import { useEffect, useState } from "react";
 import { Check, Loader2 } from "lucide-react";
 
 import { ageFromDOB, isEduEmail } from "@/lib/utils";
+import { campusCatalog } from "@/lib/ambassadors/campuses";
+import { isCurrentStudent } from "@/lib/ambassadors/student";
 import { trackEvent } from "@/lib/analytics";
 import { useAttribution, useElapsed } from "@/lib/client-forms";
 import { celebrate } from "@/lib/confetti";
@@ -56,6 +58,9 @@ export function ApplyForm() {
   const [agreements, setAgreements] = useState({ age: false, terms: false, ftc: false });
   const [errors, setErrors] = useState<Errors>({});
   const [status, setStatus] = useState<"idle" | "loading" | "success" | "error">("idle");
+  const [questionnaireUrl, setQuestionnaireUrl] = useState("");
+  const [smsStubbed, setSmsStubbed] = useState(false);
+  const [alreadyApproved, setAlreadyApproved] = useState(false);
   const [followers, setFollowers] = useState({ ig: "", tt: "" });
   // Live snapshot of uncontrolled fields - for the XP meter / card / badges only.
   // Never used for validation or submission (that stays on FormData).
@@ -124,6 +129,7 @@ export function ApplyForm() {
       schoolEmail: String(data.get("schoolEmail") ?? "").trim(),
       phone: String(data.get("phone") ?? "").trim(),
       why: String(data.get("why") ?? "").trim(),
+      gradYear: Number(data.get("gradYear")),
     };
 
     const next: Errors = {};
@@ -134,6 +140,7 @@ export function ApplyForm() {
     if (!values.schoolEmail) next.schoolEmail = "School email is required.";
     else if (!isEduEmail(values.schoolEmail)) next.schoolEmail = "Use a valid .edu email.";
     if (!values.phone) next.phone = "Your phone number is required.";
+    if (!isCurrentStudent(values.gradYear)) next.gradYear = "Current college students only.";
     if (!agreements.age) next.age = "Please confirm you're 18 or older.";
     if (!agreements.terms) next.terms = "You must accept the terms.";
     if (!agreements.ftc) next.ftc = "Please acknowledge the disclosure requirement.";
@@ -150,7 +157,9 @@ export function ApplyForm() {
     const fields = [
       "phone", "city", "state", "gradYear", "major",
       "instagram", "tiktok", "igFollowers", "ttFollowers", "niche",
+      "greekOrg", "clubs",
     ];
+    const params = new URLSearchParams(window.location.search);
     const payload: Record<string, unknown> = {
       kind: "student_application",
       fullName: values.fullName,
@@ -162,6 +171,8 @@ export function ApplyForm() {
       nickname: String(data.get("nickname") ?? ""),
       agreements,
       attribution,
+      source: params.get("src") === "apply-link" ? "apply-link" : "seo",
+      sourceTag: params.get("tag") || "",
     };
     for (const f of fields) payload[f] = String(data.get(f) ?? "");
 
@@ -178,6 +189,9 @@ export function ApplyForm() {
         return;
       }
       trackEvent("student_application", { form: "ambassador" });
+      setQuestionnaireUrl(typeof json.questionnaireUrl === "string" ? json.questionnaireUrl : "");
+      setSmsStubbed(Boolean(json.smsStubbed));
+      setAlreadyApproved(Boolean(json.alreadyApproved));
       setStatus("success");
     } catch {
       setStatus("error");
@@ -194,10 +208,27 @@ export function ApplyForm() {
           You&apos;re in the game! 🎉
         </h3>
         <p className="mx-auto mt-2 max-w-md text-sm text-[color:var(--muted-on-light)]">
-          Thanks for applying to the ambassador network. We review applications on a
-          rolling basis and reach out when there&apos;s a brand match on your campus.
-          Keep an eye on your inbox.
+          {alreadyApproved
+            ? "This number is already approved. Log in to the portal with the code we text you."
+            : "Thanks for applying. Next, answer a short questionnaire so an admin can review you. We also emailed the link."}
         </p>
+        {alreadyApproved ? (
+          <a href="/dashboard/login" className="mt-6 inline-flex min-h-12 items-center justify-center rounded-[3px] border-2 border-ink bg-accent px-6 text-sm font-bold uppercase text-white">
+            Log in
+          </a>
+        ) : null}
+        {questionnaireUrl ? (
+          <div className="mx-auto mt-6 max-w-md text-left">
+            {smsStubbed ? (
+              <p className="mb-3 rounded-[3px] border-2 border-ink bg-[color:var(--accent-2)] px-4 py-3 text-sm text-ink">
+                Preview mode: texts are logged, not sent. Use this link to finish.
+              </p>
+            ) : null}
+            <a href={questionnaireUrl} className="inline-flex min-h-12 w-full items-center justify-center rounded-[3px] border-2 border-ink bg-accent px-6 text-sm font-bold uppercase text-white">
+              Start the questionnaire
+            </a>
+          </div>
+        ) : null}
         <div className="mx-auto mt-8 max-w-xs">
           <AmbassadorCard card={card} level={level} flipped />
         </div>
@@ -277,7 +308,12 @@ export function ApplyForm() {
         <SectionTitle n={2} title="Your campus" done={questFlags.school} />
         <div className="grid gap-5 sm:grid-cols-2">
           <FormField label="School" htmlFor="school" required error={errors.school} className="sm:col-span-2">
-            <Input id="school" name="school" placeholder="e.g. Ohio State" error={errors.school} />
+            <Input id="school" name="school" list="campus-list" placeholder="e.g. Tulane, UCLA, UF" error={errors.school} />
+            <datalist id="campus-list">
+              {campusCatalog().map((campus) => (
+                <option key={campus.key} value={campus.label} />
+              ))}
+            </datalist>
           </FormField>
           <FormField
             label="School email (.edu)"
@@ -294,8 +330,8 @@ export function ApplyForm() {
               error={errors.schoolEmail}
             />
           </FormField>
-          <FormField label="Graduation year" htmlFor="gradYear">
-            <Select id="gradYear" name="gradYear" defaultValue="">
+          <FormField label="Graduation year" htmlFor="gradYear" required error={errors.gradYear}>
+            <Select id="gradYear" name="gradYear" defaultValue="" error={errors.gradYear}>
               <option value="" disabled>
                 Select
               </option>
@@ -376,6 +412,12 @@ export function ApplyForm() {
       <section>
         <SectionTitle n={4} title="A little more (optional)" />
         <div className="grid gap-5">
+          <FormField label="Greek organization" htmlFor="greekOrg" hint="Optional.">
+            <Input id="greekOrg" name="greekOrg" placeholder="Chapter, if you're in one" />
+          </FormField>
+          <FormField label="Clubs and campus orgs" htmlFor="clubs" hint="Optional. Teams, clubs, student government.">
+            <Textarea id="clubs" name="clubs" placeholder="What you're active in this year" />
+          </FormField>
           <FormField label="Why do you want to join?" htmlFor="why">
             <Textarea
               id="why"
@@ -394,12 +436,14 @@ export function ApplyForm() {
             checked={agreements.age}
             onChange={(v) => setAgreements((a) => ({ ...a, age: v }))}
             error={errors.age}
+            name="agree-age"
             label="I confirm I am 18 years of age or older."
           />
           <Checkbox
             checked={agreements.terms}
             onChange={(v) => setAgreements((a) => ({ ...a, terms: v }))}
             error={errors.terms}
+            name="agree-terms"
             label={
               <>
                 I agree to the{" "}
@@ -418,6 +462,7 @@ export function ApplyForm() {
             checked={agreements.ftc}
             onChange={(v) => setAgreements((a) => ({ ...a, ftc: v }))}
             error={errors.ftc}
+            name="agree-ftc"
             label="I understand I'll tag paid posts #ad / #sponsored as instructed (FTC disclosure)."
           />
         </div>

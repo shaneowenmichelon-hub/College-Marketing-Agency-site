@@ -9,9 +9,12 @@ import { wrap, button, h1, p, escapeHtml, colors } from "./base";
 export type RenderedEmail = { subject: string; html: string; text: string };
 
 /* ── Student application confirmation (to the applicant) ─────────────────── */
-export function studentConfirmation(data: StudentLead): RenderedEmail {
+export function studentConfirmation(data: StudentLead, extras?: { questionnaireUrl?: string }): RenderedEmail {
   const name = (data.fullName || "there").split(" ")[0];
   const subject = `Thanks for applying to ${siteConfig.companyName}`;
+  const next = extras?.questionnaireUrl
+    ? `Next step: answer a few short questions so we can review your application. It takes about five minutes.`
+    : `Here's what happens next: our team reviews applications and reaches out with brand opportunities that fit your campus and your socials. Keep an eye on your inbox.`;
   const body =
     h1(`You're on our radar, ${escapeHtml(name)}! 🎉`) +
     p(
@@ -19,10 +22,10 @@ export function studentConfirmation(data: StudentLead): RenderedEmail {
         siteConfig.companyName,
       )} ambassador network. We've got your application.`,
     ) +
-    p(
-      `Here's what happens next: our team reviews applications and reaches out with brand opportunities that fit your campus and your socials. There's nothing else you need to do right now - just keep an eye on your inbox.`,
-    ) +
-    `<div style="margin:22px 0;">${button("Explore the site", siteConfig.url)}</div>` +
+    p(escapeHtml(next)) +
+    (extras?.questionnaireUrl
+      ? `<div style="margin:22px 0;">${button("Finish your questionnaire", extras.questionnaireUrl)}</div>`
+      : `<div style="margin:22px 0;">${button("Explore the site", siteConfig.url)}</div>`) +
     p(
       `Excited to have you in the mix.<br/>- The ${escapeHtml(siteConfig.companyName)} team`,
     );
@@ -30,10 +33,8 @@ export function studentConfirmation(data: StudentLead): RenderedEmail {
 
 Thanks for applying to the ${siteConfig.companyName} ambassador network. We've got your application.
 
-What happens next: our team reviews applications and reaches out with brand opportunities that fit your campus and your socials. Nothing else to do right now - keep an eye on your inbox.
-
-Explore the site: ${siteConfig.url}
-
+${next}
+${extras?.questionnaireUrl ? `\nFinish your questionnaire: ${extras.questionnaireUrl}\n` : `\nExplore the site: ${siteConfig.url}\n`}
 - The ${siteConfig.companyName} team
 ${siteConfig.companyDomain}`;
   return { subject, html: wrap(body, "We received your ambassador application."), text };

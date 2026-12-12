@@ -62,5 +62,9 @@ export type StudentLead = {
   ttFollowers?: string;
   niche?: string;
   why?: string;
+  greekOrg?: string;
+  clubs?: string;
+  source?: string;
+  sourceTag?: string;
   attribution?: Attribution;
 };
