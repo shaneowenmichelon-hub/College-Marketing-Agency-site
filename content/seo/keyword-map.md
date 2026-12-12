@@ -1,6 +1,6 @@
 # SEO Keyword Map
 
-Last updated: 2026-12-10
+Last updated: 2026-12-12
 
 Method: refreshed for brand-buyer inbound after reviewing the live `/insights/` sitemap, local MDX articles, the autopublisher state, and public search results for campus marketing, experiential, activation, sampling, and college agency queries on 2026-10-08. Search volume and numeric difficulty tools were not available in this environment, so volume is omitted and difficulty is qualitative marked ESTIMATE. Competing URLs are observed public search results where parseable. Competing URLs are not endorsed sources.
 
@@ -99,6 +99,45 @@ Method: refreshed for brand-buyer inbound after reviewing the live `/insights/` 
 - 2026-12-07 - `college marketing ROI` - `/insights/college-marketing-roi`
 - 2026-12-09 - `campus recruiting marketing` - `/insights/campus-recruiting-marketing`
 - 2026-12-10 - `college campus advertising` - `/insights/college-campus-advertising`
+- 2026-12-12 - `college marketing for telehealth brands` - `/insights/college-marketing-for-telehealth-brands`
+
+## Run 63 research note (2026-12-12)
+
+Primary chosen: `college marketing for telehealth brands`.
+
+The term is outside the 60-day lockout, not on the reserved pillar list, and not already an article. It was not in `keyword-map.md`, `publish-log.md`, `keyword-queue.json`, or `content/blog` before this run. The slug matches the keyword and does not contain `agency`. The title is `College Marketing for Telehealth Brands: Visits, Claims, and Codes`. The closest existing title, `College Marketing for Automotive Brands: Lots, Displays, and Codes`, scores 0.773 on a sequence match, under the 0.88 duplicate-title threshold. It is outside the ambassador cluster and the other clusters under consolidation in `content/seo/backlog.md`. It does not cannibalize `/insights/college-marketing-for-fitness-brands`, `/insights/college-marketing-for-beauty-brands`, `/insights/college-app-marketing-agency`, or `/insights/college-marketing-for-fintech-brands`. Those pages stay the gym and supplement hire, the cosmetic sample hire, the non-clinical app install, and the card or bank-link hire. This page is the virtual care, mental health, sexual health, or dermatology visit. An earlier note left `college marketing for healthcare brands` unused because results skewed to hospitals and HCP marketing. Telehealth is the brand-side query. No hard conflict, so the runner-ups were not substituted. Difficulty is ESTIMATE. No volume tool was available.
+
+The money-page link uses the anchor `student marketing agency`. `college advertising agency` was used on run 62. `college marketing agency` was used on run 61. The phrase `campus marketing agency` links to `/services`. The ambassador-hiring link uses `college brand ambassador agency` and points at `/services/brand-ambassadors`.
+
+`next_run_at` was 2026-12-12T03:22:22-06:00. This is an owner-directed publication on that calendar day, logged at 02:42 CST, before that slot. A provisional clock of 36 hours plus 413 seconds runs from 2026-12-12T02:42:00-06:00 so the 03:22 slot does not publish a second article. The live check replaces that anchor.
+
+The article does not copy competitor performance figures. Youth Marketing Connection case studies for Hims, La Roche-Posay, BioClarity, and ACHA were opened on 2026-12-12. None shows a publication date on the page, so none is cited. Result figures on those pages were not copied. La Roche-Posay and BioClarity are skincare sampling and overlap the beauty guide. ACHA VaxForward is a vaccine-confidence campaign with the CDC, not a telehealth brand hire.
+
+Dated pages opened 2026-12-12 and cited:
+
+- Schaefer Advertising, "Earning an A+ in brand differentiation," February 20, 2023 (https://schaeferadvertising.com/earning-an-a-in-brand-differentiation/). TimelyMD campaign "Wellness Is Now In Session," aimed at administrative decision-makers. Performance figures were not copied.
+- Mantra Health, "How Winona State University Scaled Student Care with Mantra Health's Marketing Engine," March 30, 2026 (https://mantrahealth.com/resource/how-wsu-scaled-student-care-with-mantra-healths-marketing-engine/). Institutional-partner marketing for Winona State University. Utilization figures were not copied.
+- Federal Trade Commission, "Guides Concerning the Use of Endorsements and Testimonials in Advertising," Federal Register, July 26, 2023, effective that day (https://www.govinfo.gov/content/pkg/FR-2023-07-26/html/2023-14795.htm).
+- eCFR, 45 CFR 164.508, opened 2026-12-12 (https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164/subpart-E/section-164.508). The page cites 67 FR 53268, August 14, 2002, as amended at 78 FR 5699, January 25, 2013.
+- University of Delaware, "Sales and Solicitations on Campus," originated September 12, 2005 (https://sites.udel.edu/policies/policies/sales-and-solicitations-on-campus/). One campus, not a national permit.
+
+Opened the same day and cited as text, not as a link, because the live checker could not open them (FTC HTML 404, HHS 403):
+
+- Federal Trade Commission staff, "Health Products Compliance Guidance," December 2022 (https://www.ftc.gov/business-guidance/resources/health-products-compliance-guidance). The PDF of the same guidance, opened the same day, ends with "December 2022."
+- Federal Trade Commission, "Complying with FTC's Health Breach Notification Rule" (https://www.ftc.gov/business-guidance/resources/complying-ftcs-health-breach-notification-rule-0). The page says July 2024 amendments cover health apps that are not under HIPAA.
+- U.S. Department of Health and Human Services, "Privacy Rule: Marketing," December 3, 2002, revised April 3, 2003, content last reviewed December 2, 2026 (https://www.hhs.gov/hipaa/for-professionals/privacy/guidance/marketing/index.html).
+
+Named in the assignment and not cited: College Marketing Co., Fizz, and flytedesk roundups of campus agencies. They are answer-engine listicles, not sources for a claim on this page.
+
+Runner-ups, not locked:
+
+- `student discount marketing`. Intent skews to discount platforms such as UNiDAYS, not an agency hire. Not chosen.
+- `college marketing for food delivery brands`. Overlaps the published restaurant guide. Not chosen.
+- `college marketing for insurance brands`. Overlaps the published fintech guide. Not chosen.
+- `college marketing for travel brands`. Overlaps the published spring-break guide. Not chosen.
+- `welcome week brand activation`. Overlaps the published back-to-school campus activation guide. Not chosen.
+
+Photo supply: 3 owned photos were free under the 4-article window, so this is a low-photo-supply warning. The run still publishes. Hero is two attendees holding BEATBOX cartons at a venue (crowd). Inline frames are NUTRL koozies and sunglasses on a cart (setup) and two attendees holding BEATBOX cartons at a film step-and-repeat (product). The previous article's hero, `beatbox-performer-on-stage.jpg`, was not reused. The slug does not contain `agency`, so the step-and-repeat is allowed. The film artwork is not described as a client.
 
 ## Run 62 research note (2026-12-10)
 
