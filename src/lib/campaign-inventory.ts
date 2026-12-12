@@ -16,8 +16,20 @@ export function formatUSD(n: number): string {
   return `$${Math.max(0, Math.round(n)).toLocaleString("en-US")}`;
 }
 
-export const AMBASSADOR_MONTHLY = parseUSD(pricing["brand-ambassadors"].range) || 250;
-export const PRODUCT_PLACEMENT_PER_CHAPTER = parseUSD(pricing["product-placement"].range) || 1500;
+function requirePublishedUSD(input: string, label: string): number {
+  const amount = parseUSD(input);
+  if (!amount) throw new Error(`${label} must be a published dollar amount`);
+  return amount;
+}
+
+export const AMBASSADOR_MONTHLY = requirePublishedUSD(
+  pricing["brand-ambassadors"].range,
+  "ambassador rate",
+);
+export const PRODUCT_PLACEMENT_PER_CHAPTER = requirePublishedUSD(
+  pricing["product-placement"].range,
+  "product placement rate",
+);
 
 export type CampaignEvent = {
   id: string;

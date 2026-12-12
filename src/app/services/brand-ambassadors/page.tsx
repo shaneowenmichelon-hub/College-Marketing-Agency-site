@@ -17,10 +17,10 @@ export default function BrandAmbassadorsPage() {
       icon={Users}
       eyebrow="Brand Ambassadors"
       title="A vetted student rep network that carries your brand on campus."
-      intro="As a college brand ambassador agency, our campus ambassador program combines boots-on-the-ground execution with real peer-to-peer social stories. We recruit, screen, train, and manage campus leaders so your product shows up through students their friends already trust."
+      intro="As a college brand ambassador agency, our campus ambassador program combines boots-on-the-ground execution with real peer-to-peer social posts. We recruit, screen, train, and manage campus leaders so your product shows up through students their friends already trust."
       overview={[
         "The program is built around real student operators - not random handles. Ambassadors sample, flyer, distribute product through friend groups, staff tables, support pop-ups, and create campus-native visibility.",
-        "Each ambassador can post 2x a month on Instagram/TikTok stories to real peers, with links and brand tags. When it makes sense, we add localized paid media boosting to extend what is already working organically.",
+        "Each ambassador includes 2 dedicated social posts (flyers or videos) a month, with links and brand tags. When it makes sense, we add localized paid media boosting to extend what is already working organically.",
       ]}
       tacticsHeading="What ambassadors do for brands."
       tactics={[
@@ -41,8 +41,8 @@ export default function BrandAmbassadorsPage() {
           body: "Short-run branded moments run by students who know the campus and the crowd.",
         },
         {
-          title: "2x monthly social stories",
-          body: "Campus leaders post Instagram/TikTok stories to real peers with links and brand tags.",
+          title: "2 dedicated social posts",
+          body: "Campus leaders post 2 dedicated social posts (flyers or videos) with links and brand tags.",
         },
         {
           title: "Optional paid media boosting",
