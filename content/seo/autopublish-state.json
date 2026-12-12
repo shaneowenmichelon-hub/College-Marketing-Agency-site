@@ -1,19 +1,19 @@
 {
   "last_success": {
-    "primary_keyword": "college campus advertising",
-    "run_no": 62,
-    "slug": "college-campus-advertising",
-    "url": "https://collegiateagency.com/insights/college-campus-advertising",
-    "word_count": 1701,
-    "verified_at": "2026-12-10T15:07:18-06:00",
-    "note": "Run 62 campus advertising formats guide. verified_at is the live check. The clock advanced 36 hours plus 904 seconds from that check so a resumed routine does not burst a second article."
+    "primary_keyword": "college marketing for telehealth brands",
+    "run_no": 63,
+    "slug": "college-marketing-for-telehealth-brands",
+    "url": "https://collegiateagency.com/insights/college-marketing-for-telehealth-brands",
+    "word_count": 1689,
+    "verified_at": null,
+    "note": "Run 63 telehealth brands guide. Owner-directed publication logged before the 03:22 slot. verified_at stays null until the live check. The provisional clock runs 36 hours plus 413 seconds from the logged time so that slot does not publish a second article. The live check replaces this anchor."
   },
-  "next_run_at": "2026-12-12T03:22:22-06:00",
+  "next_run_at": "2026-12-13T14:48:53-06:00",
   "retry_at": null,
   "retry_count": 0,
   "retry_run_no": null,
-  "schedule_anchor": "2026-12-10T15:07:18-06:00",
-  "schedule_jitter_seconds": 904,
+  "schedule_anchor": "2026-12-12T02:42:00-06:00",
+  "schedule_jitter_seconds": 413,
   "schedule_policy": "36 elapsed hours + uniform integer 0..1800 seconds; first watchdog tick at/after eligibility",
-  "schedule_repair": "Run 62 advanced the clock 36 hours plus 904 seconds from the live check so a resumed routine does not burst a second article."
+  "schedule_repair": "Run 63 advanced a provisional clock 36 hours plus 413 seconds from the logged publish time so the prior 03:22 slot does not publish a second article. The live check replaces the anchor."
 }

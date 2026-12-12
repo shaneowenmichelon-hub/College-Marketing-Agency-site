@@ -66,3 +66,4 @@
 | 60 | 2026-12-07 | 14:40 CST | college-marketing-roi | college marketing ROI | 1696 | prepared; live receipt in publisher state |
 | 61 | 2026-12-09 | 02:40 CST | campus-recruiting-marketing | campus recruiting marketing | 1691 | prepared; live receipt in publisher state |
 | 62 | 2026-12-10 | 14:38 CST | college-campus-advertising | college campus advertising | 1701 | prepared; live receipt in publisher state |
+| 63 | 2026-12-12 | 02:42 CST | college-marketing-for-telehealth-brands | college marketing for telehealth brands | 1689 | prepared; live receipt in publisher state |
