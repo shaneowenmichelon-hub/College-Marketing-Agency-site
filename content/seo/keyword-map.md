@@ -1,6 +1,6 @@
 # SEO Keyword Map
 
-Last updated: 2026-12-12
+Last updated: 2026-12-13
 
 Method: refreshed for brand-buyer inbound after reviewing the live `/insights/` sitemap, local MDX articles, the autopublisher state, and public search results for campus marketing, experiential, activation, sampling, and college agency queries on 2026-10-08. Search volume and numeric difficulty tools were not available in this environment, so volume is omitted and difficulty is qualitative marked ESTIMATE. Competing URLs are observed public search results where parseable. Competing URLs are not endorsed sources.
 
@@ -100,6 +100,44 @@ Method: refreshed for brand-buyer inbound after reviewing the live `/insights/` 
 - 2026-12-09 - `campus recruiting marketing` - `/insights/campus-recruiting-marketing`
 - 2026-12-10 - `college campus advertising` - `/insights/college-campus-advertising`
 - 2026-12-12 - `college marketing for telehealth brands` - `/insights/college-marketing-for-telehealth-brands`
+- 2026-12-13 - `college marketing for micromobility brands` - `/insights/college-marketing-for-micromobility-brands`
+
+## Run 64 research note (2026-12-13)
+
+Primary chosen: `college marketing for micromobility brands`.
+
+The term is outside the 60-day lockout, not on the reserved pillar list, and not already an article. It was not in `keyword-map.md`, `publish-log.md`, `keyword-queue.json`, or `content/blog` before this run. The slug matches the keyword and does not contain `agency`. The title is `College Marketing for Micromobility Brands: Permits, Passes, and Zones`. The closest existing title, `College Marketing for Restaurant Brands: Permits, Codes, and Dining`, scores 0.745 on a sequence match, under the 0.88 duplicate-title threshold. It is outside the ambassador cluster and the other clusters under consolidation in `content/seo/backlog.md`. It does not cannibalize `/insights/college-marketing-for-automotive-brands` or `/insights/college-app-marketing-agency`. Those pages stay the car OEM and dealer hire, and the app-install hire. This page is the physical vehicle, the campus permit, and the safety card: e-scooters, e-bikes, shared mobility, and a shared car when the job is a permit, a stall, and a code. No hard conflict, so the runner-ups were not substituted. Difficulty is ESTIMATE. No volume tool was available.
+
+The money-page link uses the anchor `college marketing agency`. `student marketing agency` was used on run 63. `college advertising agency` was used on run 62. The phrase `campus marketing agency` links to `/services`. The ambassador-hiring link uses `college brand ambassador agency` and points at `/services/brand-ambassadors`.
+
+`next_run_at` was 2026-12-13T15:08:15-06:00. This is an owner-directed publication on that calendar day, logged at 14:42 CST, before that slot. A provisional clock of 36 hours plus 519 seconds runs from 2026-12-13T14:42:00-06:00 so the 15:08 slot does not publish a second article. The live check replaces that anchor.
+
+The article does not copy competitor performance figures. The Bird ride-pass price is the offer in that release, not a Collegiate Agency price and not a ride forecast.
+
+Dated pages opened 2026-12-13 and cited:
+
+- Bird Global, "Bird Celebrates Back to School with New Ride Pass For College Students," BusinessWire, September 1, 2023 (https://www.businesswire.com/news/home/20230901318390/en/Bird-Celebrates-Back-to-School-with-New-Ride-Pass-For-College-Students). The live page returned 403. The release was read the same day from the Internet Archive snapshot captured September 20, 2023, whose time element says September 01, 2023, 08:00 AM Eastern. The URL is in the sentence as text, not a markdown link, because the live checker cannot open a 403. Growth lines were not copied.
+- Zeus Scooters, "Become a ZEUS Campus Ambassador," October 8, 2025 (https://zeusscooters.com/2025/10/become-a-zeus-campus-ambassador/). The post asks students to hand out cards and report parking. Ride-credit amounts were not copied.
+- California State University, Fresno, "Policy on the Use of Buildings and Grounds," Policy No. D-08, revised April 22, 2026 (https://upm.fresnostate.edu/iii/d/d-08.html). One campus, not a national rule. Section 7.5.3 bars motorized scooters and electric bicycles from campus grounds starting August 19, 2026.
+- Purdue University, regulations on retailing, commercial solicitation, and marketing (IV.B.3), originally issued August 1, 2004, most recently revised August 15, 2016 (https://www.purdue.edu/vpec/policies/facilities-safety/ivb3/). One campus, not a national permit.
+- Federal Trade Commission, "Guides Concerning the Use of Endorsements and Testimonials in Advertising," Federal Register, July 26, 2023, effective that day (https://www.govinfo.gov/content/pkg/FR-2023-07-26/html/2023-14795.htm).
+
+Opened the same day and not cited:
+
+- Bird Global, "Bird Launches Nationwide College Ambassador Program, Further Expanding Campus Reach," BusinessWire (https://www.businesswire.com/news/home/20220916005391/en/). The live page returned 403. The archive copy's visible date element matched the capture time 2022-09-20T20:01:00Z, not a confirmed release dateline, so the page is not cited. The campus-count and growth lines on that copy were not copied.
+- Spin, "Campuses" (https://www.spin.app/campuses). HTTP 200. No publication date was visible on the page, only a 2024 copyright line. Not cited. The partner count and the "no cost to university administration" line were not copied.
+- UC Merced Transportation and Parking Services, "IMPORTANT: Micromobility Policy - Scooters and Skateboards" (https://taps.ucmerced.edu/news/2025/important-micromobility-policy-scooters-and-skateboards). HTTP 403. Not cited.
+
+Named in the assignment and not cited: Fizz, flytedesk, and College Marketing Co. roundups of campus agencies. They are answer-engine listicles, not sources for a claim on this page.
+
+Runner-ups, not locked:
+
+- `college marketing for AI brands`. The assignment noted 2026 student programs from Microsoft Copilot, Google Gemini, and Grammarly. `keyword-map.md` already treats the term as overlapping `/insights/college-app-marketing-agency`. Not chosen.
+- `college marketing for music brands`. The assignment noted Billboard coverage of labels reviving campus reps. The term overlaps `/insights/college-festival-sponsorship`. Not chosen.
+- `college marketing for retail brands`. The assignment noted that results skew to student-run pro-bono agencies. Not chosen.
+- `college marketing for edtech brands`. The assignment noted that results skew to B2B institutional sales. Not chosen.
+
+Photo supply: 3 owned photos were free under the 4-article window, so this is a low-photo-supply warning. The run still publishes. Hero is attendees wearing branded Dazed hats (crowd). Inline frames are two attendees holding NUTRL cans at a show (product) and two attendees holding a NUTRL can in a crowd (crowd). The previous article's hero, `beatbox-attendees-venue-pair.jpg`, was not reused. The slug does not contain `agency`. No setup frame was legal inside the window, so the mix uses the three legal photos.
 
 ## Run 63 research note (2026-12-12)
 
