@@ -18,11 +18,12 @@ const LIME = "var(--accent-2)";
 const MAGENTA = "var(--magenta)";
 const ORANGE = "var(--orange)";
 
-export type CoverScene = "apartment" | "bolt";
+export type CoverScene = "apartment" | "bolt" | "chart";
 
 const SCENE_BG: Record<CoverScene, string> = {
   apartment: BLUE,
   bolt: ORANGE,
+  chart: MAGENTA,
 };
 
 /** Apartment block with windows lighting up and a swinging LEASED sign. */
@@ -142,9 +143,44 @@ function Bolt() {
   );
 }
 
+/** Rising bars. No people, and no numbers drawn on the art. */
+function Chart() {
+  const bars = [
+    { x: 86, h: 36, fill: "#fff", delay: "0s" },
+    { x: 132, h: 58, fill: LIME, delay: "0.2s" },
+    { x: 178, h: 84, fill: ORANGE, delay: "0.4s" },
+    { x: 224, h: 108, fill: "#fff", delay: "0.6s" },
+    { x: 270, h: 132, fill: LIME, delay: "0.8s" },
+  ];
+  return (
+    <g>
+      <line x1="64" y1="168" x2="336" y2="168" stroke={INK} strokeWidth="5" />
+      <line x1="64" y1="36" x2="64" y2="168" stroke={INK} strokeWidth="5" />
+      {bars.map((bar) => (
+        <rect
+          key={bar.x}
+          className="art-anim art-grow"
+          style={{ transformOrigin: `${bar.x + 18}px 168px`, animationDelay: bar.delay }}
+          x={bar.x}
+          y={168 - bar.h}
+          width="36"
+          height={bar.h}
+          fill={bar.fill}
+          stroke={INK}
+          strokeWidth="4"
+        />
+      ))}
+      <g className="art-anim art-float" style={{ transformOrigin: "318px 48px" }}>
+        <path d="M292 62l28-22 4 20h-16l-16 2z" fill="#fff" stroke={INK} strokeWidth="4" strokeLinejoin="round" />
+      </g>
+    </g>
+  );
+}
+
 const SCENES: Record<CoverScene, () => React.ReactElement> = {
   apartment: Apartment,
   bolt: Bolt,
+  chart: Chart,
 };
 
 export function CaseStudyCover({

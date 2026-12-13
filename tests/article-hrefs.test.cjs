@@ -53,7 +53,7 @@ function blockHtml(block) {
 test("rendered articles only link to site paths, hashes, http, mailto, or tel", () => {
   const { renderToStaticMarkup } = require("react-dom/server");
   const { createElement } = require("react");
-  const { posts, caseStudies } = loadTs("lib/content.ts");
+  const { posts, allCaseStudies } = loadTs("lib/content.ts");
   const { ArticlePhotoCredit } = loadTs("components/insights/ArticlePhotoCredit.tsx");
 
   const activation = posts.find((post) => post.slug === "campus-brand-activation-agency");
@@ -86,7 +86,7 @@ test("rendered articles only link to site paths, hashes, http, mailto, or tel", 
     }
   }
 
-  for (const study of caseStudies) {
+  for (const study of allCaseStudies) {
     const html = (study.article || []).map(blockHtml).join("\n");
     for (const href of hrefsIn(html)) {
       assert.match(href, SAFE_HREF, `${study.slug} href ${href}`);
@@ -151,7 +151,7 @@ test("service cards name the service, and the money page links the two real case
   assert.match(html, /href="\/work\/nutrl-night-school-tour-product-placement"/);
   assert.equal(html.includes("celsius-campus-sampling"), false);
   assert.equal(money.title, "College Marketing Agency: How to Choose One");
-  assert.equal(money.dateModified, "2026-11-19");
+  assert.equal(money.dateModified, "2026-12-13");
 
   const beauty = posts.find((post) => post.slug === "college-marketing-for-beauty-brands");
   assert.ok(beauty.metaDescription.length >= 140 && beauty.metaDescription.length <= 155, beauty.metaDescription.length);

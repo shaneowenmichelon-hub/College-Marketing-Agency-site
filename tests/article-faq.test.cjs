@@ -322,7 +322,7 @@ test("commercial articles render one FAQPage whose text matches the visible FAQ"
       : run48.has(slug)
       ? "2026-11-19"
       : slug === "college-marketing-agency"
-      ? "2026-11-19"
+      ? "2026-12-13"
       : run46.has(slug)
       ? "2026-11-18"
       : moneyPageLinks.has(slug)
@@ -567,7 +567,7 @@ test("next striking-distance articles render one FAQPage from the rewritten FAQ"
       : slug === "student-housing-marketing-agency"
       ? "2026-11-23"
       : slug === "college-marketing-agency"
-      ? "2026-11-19"
+      ? "2026-12-13"
       : "2026-11-18";
     assert.equal(post.dateModified, revised, slug);
     assert.equal(post.date, published[slug], slug);

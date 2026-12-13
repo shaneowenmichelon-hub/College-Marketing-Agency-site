@@ -610,7 +610,7 @@ test("sitemap uses real dates and omits samples and duplicate insight URLs", () 
   assert.equal(byLoc.has("https://collegiateagency.com/work/nutrl-night-school-tour-product-placement"), true);
 
   const article = byLoc.get("https://collegiateagency.com/insights/college-marketing-agency");
-  assert.equal(article.lastModified.toISOString(), "2026-11-19T00:00:00.000Z");
+  assert.equal(article.lastModified.toISOString(), "2026-12-13T00:00:00.000Z");
   for (const slug of ["campus-influencers", "college-event-sponsorship"]) {
     assert.equal(
       byLoc.get(`https://collegiateagency.com/insights/${slug}`).lastModified.toISOString(),

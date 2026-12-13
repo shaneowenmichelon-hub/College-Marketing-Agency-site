@@ -8,6 +8,32 @@ import { ORGANIZATION_ID, absoluteUrl, articleAuthorStructuredData } from "@/lib
  * The author is the shared founder Person. The publisher is the organization
  * `@id` already emitted by the layout. `about` is the client named on the page.
  */
+function articleAbout(study: CaseStudy) {
+  const names = study.aboutBrands?.length ? study.aboutBrands : [study.brand];
+  const orgs = names.map((name) => ({ "@type": "Organization" as const, name }));
+  return orgs.length === 1 ? orgs[0] : orgs;
+}
+
+/** ItemList of the featured /work cards, in that order. */
+export function WorkItemListJsonLd({ studies }: { studies: CaseStudy[] }) {
+  const data = {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    itemListElement: studies.map((study, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      url: `${siteConfig.url}/work/${study.slug}`,
+      name: study.headline,
+    })),
+  };
+  return (
+    <script
+      type="application/ld+json"
+      dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }}
+    />
+  );
+}
+
 export function CaseStudyArticleJsonLd({ study }: { study: CaseStudy }) {
   if (study.sample) return null;
   const url = `${siteConfig.url}/work/${study.slug}`;
@@ -25,7 +51,7 @@ export function CaseStudyArticleJsonLd({ study }: { study: CaseStudy }) {
     mainEntityOfPage: { "@type": "WebPage", "@id": url },
     author: articleAuthorStructuredData(),
     publisher: { "@id": ORGANIZATION_ID },
-    about: { "@type": "Organization", name: study.brand },
+    about: articleAbout(study),
   };
   return (
     <script

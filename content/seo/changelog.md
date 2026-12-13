@@ -1,5 +1,15 @@
 # SEO changelog
 
+## 2026-12-13 — /work featured case studies
+
+`/work` now leads with three measured client write-ups, in this order: Night School Tour Fall 2026 (NÜTRL and BeatBox, including the Dallas BeatBox Takeover), the BeatBox Austin private show at CAMP on West, and Polymarket Night School promo codes. Celsius, SOS Consultants Nola, and the original NÜTRL study stay off that grid. Their pages stay live. `/work/celsius-campus-sampling` is not redirected or deleted. SOS and NÜTRL keep their URLs, copy, and internal links. The original NÜTRL figures are unchanged. The homepage file and the homepage card list are unchanged.
+
+Copy uses the measured counts from the Fall 2026 recap, the Dallas and Austin recaps, and the Polymarket partner export through Oct 8, 2026. No estimates. No Anheuser-Busch. No confidential or prepared-for lines. No headliner, DJ, or fraternity names. No personal information. Shane Michelon approved one Polymarket sentence in the case-study results: "Those users generated $402K in trading volume on $21.6K of deposits." That sentence is not on the /work cards or in the /work indexable text. Polymarket uses a new illustrated bar-chart cover, not a photo of people.
+
+`/work` keeps the title "Campus Marketing Case Studies for Brands | Collegiate Agency", the same H1, the same meta description, one link to `/insights/college-marketing-agency` with the anchor "college marketing agency", and one FAQPage. An ItemList names the three featured studies. The Night School document title is "Night School Tour: NÜTRL and BeatBox | Collegiate Agency" so the brand suffix still fits the 60-character title cap.
+
+Pretune is capitalized on `/work`, in the `llms.txt` line, and in the one money-page sentence. HEVEBLUE's status is "Campus campaign running at Tulane University" on those same three surfaces. Pretune stays "on multiple U.S. college campuses." Tulane was not added to any city page. The money-page title, H1, and FAQ are unchanged. `dateModified` on that guide is `2026-12-13`. `content/seo/publish-log.md`, `autopublish-state.json`, `content/seo/keyword-map.md`, and `scripts/collegiate_seo_autopublish.py` were not edited.
+
 ## 2026-12-13 — Micromobility article live check
 
 The live check for `/insights/college-marketing-for-micromobility-brands` passed at 2026-12-13T14:54:45-06:00. Production deployment `dpl_HPLLb54NMfLy5FXLUaFdxjNkpR95` was ready at 2026-12-13T20:53:28Z. The article, sitemap URL, table, 15 body links, hero, and both inline images returned HTTP 200. `verified_at` is that live check. `next_run_at` is 2026-12-15T03:03:24-06:00, 36 hours plus 519 seconds later. No article copy, photo, or price changed.

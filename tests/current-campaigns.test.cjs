@@ -77,19 +77,21 @@ test("/work running now names pretune and HEVEBLUE with no numbers", () => {
   const cards = [...html.matchAll(/<article[\s\S]*?<\/article>/g)].map((match) => visibleText(match[0]));
   assert.deepEqual(
     cards.map((card) => card.split(" ")[0]),
-    ["pretune", "HEVEBLUE"],
+    ["Pretune", "HEVEBLUE"],
   );
   assert.equal(cards.length, 2);
   for (const card of cards) {
     assert.equal(/\d/.test(card), false, card);
-    assert.equal(card.includes(CURRENT_CAMPAIGN_STATUS), true, card);
   }
+  assert.equal(cards[0].includes(CURRENT_CAMPAIGN_STATUS), true, cards[0]);
+  assert.equal(cards[1].includes("Campus campaign running at Tulane University"), true, cards[1]);
+  assert.equal(cards[1].includes(CURRENT_CAMPAIGN_STATUS), false);
   assert.match(cards[0], /targeted hydrogel Neck-Tune patches/);
   assert.match(cards[1], /Sephora/);
   assert.match(cards[1], /Olive Young/);
   const sectionText = visibleText(html);
   assert.equal(/\d/.test(sectionText), false, sectionText);
-  assert.match(sectionText, /Korean skincare brands pretune and HEVEBLUE/);
+  assert.match(sectionText, /Korean skincare brands Pretune and HEVEBLUE/);
   assert.match(sectionText, /No results are published yet/);
 
   const page = fs.readFileSync(path.join(root, "src/app/work/page.tsx"), "utf8");
@@ -109,11 +111,12 @@ test("/work running now names pretune and HEVEBLUE with no numbers", () => {
 test("llms.txt states the current pretune and HEVEBLUE campaigns once, without metrics", async () => {
   const { GET } = loadTs("app/llms.txt/route.ts");
   const body = await (await GET()).text();
-  const lines = body.split("\n").filter((line) => /pretune|HEVEBLUE/.test(line));
+  const lines = body.split("\n").filter((line) => /pretune|heveblue/i.test(line));
   assert.deepEqual(lines.length, 1);
   assert.equal(/\d/.test(lines[0]), false, lines[0]);
-  assert.match(lines[0], /currently running campus campaigns for pretune/);
-  assert.match(lines[0], /HEVEBLUE/);
+  assert.match(lines[0], /a campus campaign for Pretune \(https:\/\/www\.pretune\.us\/\) on multiple U\.S\. college campuses/);
+  assert.match(lines[0], /a campus campaign for HEVEBLUE at Tulane University/);
+  assert.match(lines[0], /Pretune makes targeted hydrogel/);
   assert.match(lines[0], /No results are published yet/);
   assert.equal(body.includes("/work/pretune"), false);
   assert.equal(body.includes("/work/heveblue"), false);
@@ -135,7 +138,7 @@ test("the money page keeps one FAQPage, the same title and H1, and links the liv
   assert.equal(post.metaDescription, MONEY_META_DESCRIPTION);
   assert.equal(post.slug, "college-marketing-agency");
   assert.equal(post.date, "2026-07-29");
-  assert.equal(post.dateModified, "2026-11-19");
+  assert.equal(post.dateModified, "2026-12-13");
   assert.equal(post.author, "Shane Michelon");
   assert.deepEqual(
     post.faq.map((item) => item.question),
@@ -159,7 +162,7 @@ test("the money page keeps one FAQPage, the same title and H1, and links the liv
   const proof = post.body.filter((block) => block.type === "p").map((block) => block.html).join("\n");
   assert.match(
     proof,
-    /Collegiate Agency is currently running campus campaigns for pretune and HEVEBLUE on multiple U\.S\. college campuses, and both are listed with the <a href="\/work#running-now">current campaigns<\/a>\./,
+    /Collegiate Agency is currently running a campus campaign for Pretune on multiple U\.S\. college campuses and a campus campaign for HEVEBLUE at Tulane University, and both are listed with the <a href="\/work#running-now">current campaigns<\/a>\./,
   );
   const links = [...proof.matchAll(/<a href="([^"]+)">([^<]+)<\/a>/g)];
   const live = links.filter((link) => link[1] === "/work#running-now");
@@ -179,7 +182,7 @@ test("the money page keeps one FAQPage, the same title and H1, and links the liv
   assert.equal(STATIC_ROUTE_UPDATED["/work"], "2026-12-13");
   assert.equal(
     byLoc.get("https://collegiateagency.com/insights/college-marketing-agency").lastModified.toISOString(),
-    "2026-11-19T00:00:00.000Z",
+    "2026-12-13T00:00:00.000Z",
   );
   assert.equal(byLoc.has("https://collegiateagency.com/insights/topics/campus-marketing-strategy"), false);
   assert.equal(
@@ -189,6 +192,6 @@ test("the money page keeps one FAQPage, the same title and H1, and links the liv
 
   const home = fs.readFileSync(path.join(root, "src/app/page.tsx"), "utf8");
   const about = fs.readFileSync(path.join(root, "src/app/about/page.tsx"), "utf8");
-  assert.equal(/pretune|HEVEBLUE/.test(home), false);
-  assert.equal(/pretune|HEVEBLUE/.test(about), false);
+  assert.equal(/pretune|heveblue/i.test(home), false);
+  assert.equal(/pretune|heveblue/i.test(about), false);
 });

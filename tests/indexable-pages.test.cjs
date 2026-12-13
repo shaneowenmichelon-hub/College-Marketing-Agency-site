@@ -80,7 +80,7 @@ test("thin pages have unique titles, descriptions, and 150 to 350 words", () => 
 test("thin-page copy stays inside published facts and brand framing", () => {
   const pages = loadTs("lib/indexable-pages.ts");
   const { pricing, siteConfig } = loadTs("site.config.ts");
-  const { caseStudies } = loadTs("lib/content.ts");
+  const { allCaseStudies, workCaseStudies } = loadTs("lib/content.ts");
   const text = `${pages.workIndexableText()}\n${pages.contactIndexableText()}\n${pages.buildIndexableText()}`;
 
   assert.equal(text.includes("\u2014"), false);
@@ -97,8 +97,11 @@ test("thin-page copy stays inside published facts and brand framing", () => {
     assert.ok(allowedMoney.includes(amount), amount);
   }
 
-  for (const study of caseStudies) {
-    assert.ok(pages.workIndexableText().includes(study.challenge.trim()), study.slug);
+  const featured = new Set(workCaseStudies().map((study) => study.slug));
+  for (const study of allCaseStudies) {
+    if (featured.has(study.slug)) {
+      assert.ok(pages.workIndexableText().includes(study.challenge.trim()), study.slug);
+    }
     if (study.sample) {
       assert.match(pages.caseStudyBlurb(study), /^Industry example, not a verified client result\./);
     } else {
