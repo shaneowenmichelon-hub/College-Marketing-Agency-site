@@ -110,7 +110,7 @@ The term is outside the 60-day lockout, not on the reserved pillar list, and not
 
 The money-page link uses the anchor `college marketing agency`. `student marketing agency` was used on run 63. `college advertising agency` was used on run 62. The phrase `campus marketing agency` links to `/services`. The ambassador-hiring link uses `college brand ambassador agency` and points at `/services/brand-ambassadors`.
 
-`next_run_at` was 2026-12-13T15:08:15-06:00. This is an owner-directed publication on that calendar day, logged at 14:42 CST, before that slot. A provisional clock of 36 hours plus 519 seconds runs from 2026-12-13T14:42:00-06:00 so the 15:08 slot does not publish a second article. The live check replaces that anchor.
+`next_run_at` was 2026-12-13T15:08:15-06:00. This is an owner-directed publication on that calendar day, logged at 14:42 CST, before that slot. The live check passed at 2026-12-13T14:54:45-06:00. The clock advanced 36 hours plus 519 seconds from that check so the 15:08 slot does not publish a second article.
 
 The article does not copy competitor performance figures. The Bird ride-pass price is the offer in that release, not a Collegiate Agency price and not a ride forecast.
 

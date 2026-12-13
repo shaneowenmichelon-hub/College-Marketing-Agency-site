@@ -5,15 +5,15 @@
     "slug": "college-marketing-for-micromobility-brands",
     "url": "https://collegiateagency.com/insights/college-marketing-for-micromobility-brands",
     "word_count": 1696,
-    "verified_at": null,
-    "note": "Run 64 micromobility brands guide. verified_at is filled by the live check. A provisional clock of 36 hours plus 519 seconds runs from 2026-12-13T14:42:00-06:00 so the 15:08 slot does not publish a second article."
+    "verified_at": "2026-12-13T14:54:45-06:00",
+    "note": "Run 64 micromobility brands guide. verified_at is the live check. The clock advanced 36 hours plus 519 seconds from that check so a resumed routine does not burst a second article."
   },
-  "next_run_at": "2026-12-15T02:50:39-06:00",
+  "next_run_at": "2026-12-15T03:03:24-06:00",
   "retry_at": null,
   "retry_count": 0,
   "retry_run_no": null,
-  "schedule_anchor": "2026-12-13T14:42:00-06:00",
+  "schedule_anchor": "2026-12-13T14:54:45-06:00",
   "schedule_jitter_seconds": 519,
   "schedule_policy": "36 elapsed hours + uniform integer 0..1800 seconds; first watchdog tick at/after eligibility",
-  "schedule_repair": "Run 64 advanced the clock 36 hours plus 519 seconds from the provisional publish time so a resumed routine does not burst a second article. The live check replaces this anchor."
+  "schedule_repair": "Run 64 advanced the clock 36 hours plus 519 seconds from the live check so a resumed routine does not burst a second article."
 }
