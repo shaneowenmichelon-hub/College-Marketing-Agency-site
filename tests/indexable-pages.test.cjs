@@ -292,3 +292,19 @@ test("the three pages render the copy in server components and keep the forms", 
   );
   assert.equal(byLoc.has("https://collegiateagency.com/work/celsius-campus-sampling"), false);
 });
+
+test("work intro drops the near-phrase and links the money page once", () => {
+  const pages = loadTs("lib/indexable-pages.ts");
+  const intro = pages.blocksText(pages.workIntro());
+  assert.doesNotMatch(intro, /college and campus marketing agency/);
+  assert.match(pages.WORK_DESCRIPTION, /campus campaign work/i);
+  assert.match(pages.WORK_DESCRIPTION, /college marketing case studies/i);
+  const money = pages
+    .workIntro()
+    .flatMap((block) => (block.type === "p" ? block.parts : []))
+    .filter((part) => part.href === "/insights/college-marketing-agency");
+  assert.equal(money.length, 1);
+  assert.equal(money[0].text, "college marketing agency");
+  const words = pages.countWords(pages.workIndexableText());
+  assert.ok(words >= 150 && words <= 620, `workIndexableText has ${words} words`);
+});

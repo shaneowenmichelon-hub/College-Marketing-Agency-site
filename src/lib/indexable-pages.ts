@@ -18,7 +18,7 @@ export type CopyBlock = { type: "h2"; text: string } | { type: "p"; parts: CopyP
 
 export const WORK_TITLE = "Campus Marketing Case Studies for Brands";
 export const WORK_DESCRIPTION =
-  "Campus marketing case studies for brands hiring Collegiate Agency. Published write-ups cover campus events, brand ambassador programs, and product placement.";
+  "Campus campaign work and college marketing case studies from Collegiate Agency: write-ups on campus events, brand ambassador programs, and product placement.";
 
 export const CONTACT_TITLE = "Contact the college marketing agency";
 export const CONTACT_DESCRIPTION =
@@ -72,7 +72,7 @@ function p(parts: CopyPart[]): CopyBlock {
 export function workIntro(): CopyBlock[] {
   return [
     p([
-      { text: "Collegiate Agency is a college and campus marketing agency. Brands hire it to reach college students through " },
+      { text: "These are Collegiate Agency's campus campaign work and college marketing case studies. Brands hire it to reach college students through " },
       { text: "campus events", href: "/services/events" },
       { text: ", " },
       { text: "brand ambassador programs", href: "/services/brand-ambassadors" },
@@ -102,8 +102,8 @@ export function workIntro(): CopyBlock[] {
       { text: "build a campaign", href: "/build-a-campaign" },
       { text: " or " },
       { text: "contact Collegiate Agency", href: "/contact" },
-      { text: ". A brand still deciding who to hire can start with an " },
-      { text: "agency for college marketing", href: "/insights/college-marketing-agency" },
+      { text: ". A brand still deciding who to hire can read how to choose a " },
+      { text: "college marketing agency", href: "/insights/college-marketing-agency" },
       { text: "." },
     ]),
   ];
