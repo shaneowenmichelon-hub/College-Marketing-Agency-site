@@ -176,7 +176,7 @@ test("the money page keeps one FAQPage, the same title and H1, and links the liv
     byLoc.get("https://collegiateagency.com/work").lastModified.toISOString(),
     `${STATIC_ROUTE_UPDATED["/work"]}T00:00:00.000Z`,
   );
-  assert.equal(STATIC_ROUTE_UPDATED["/work"], "2026-11-19");
+  assert.equal(STATIC_ROUTE_UPDATED["/work"], "2026-12-13");
   assert.equal(
     byLoc.get("https://collegiateagency.com/insights/college-marketing-agency").lastModified.toISOString(),
     "2026-11-19T00:00:00.000Z",
@@ -184,7 +184,7 @@ test("the money page keeps one FAQPage, the same title and H1, and links the liv
   assert.equal(byLoc.has("https://collegiateagency.com/insights/topics/campus-marketing-strategy"), false);
   assert.equal(
     byLoc.get("https://collegiateagency.com/insights").lastModified.toISOString(),
-    "2026-12-12T00:00:00.000Z",
+    "2026-12-13T00:00:00.000Z",
   );
 
   const home = fs.readFileSync(path.join(root, "src/app/page.tsx"), "utf8");
