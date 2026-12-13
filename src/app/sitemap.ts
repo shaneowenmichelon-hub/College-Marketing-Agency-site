@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 import { siteConfig } from "@/site.config";
-import { caseStudies, posts } from "@/lib/content";
+import { allCaseStudies, posts } from "@/lib/content";
 import { insightTopicPath, insightTopicSitemapLastModified, insightTopics } from "@/lib/insight-topics";
 import { cityPath, publishedMarkets } from "@/lib/campus-markets";
 import { STATIC_ROUTE_UPDATED } from "@/lib/route-updated";
@@ -40,7 +40,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     };
   });
 
-  const workEntries: MetadataRoute.Sitemap = caseStudies
+  const workEntries: MetadataRoute.Sitemap = allCaseStudies
     .filter((study) => !study.sample)
     .map((study) => ({
       url: `${siteConfig.url}/work/${study.slug}`,

@@ -13,13 +13,13 @@ import { CTASection } from "@/components/CTASection";
 import { BreadcrumbJsonLd } from "@/components/seo/JsonLd";
 import { CaseStudyArticleJsonLd } from "@/components/seo/CaseStudyJsonLd";
 import { ArticleByline } from "@/components/insights/ArticleByline";
-import { caseStudies, caseStudyDescription, getCaseStudy } from "@/lib/content";
+import { allCaseStudies, caseStudyDescription, getCaseStudy } from "@/lib/content";
 import { pageMetadata } from "@/lib/seo";
 
 type Params = Promise<{ slug: string }>;
 
 export function generateStaticParams() {
-  return caseStudies.map((c) => ({ slug: c.slug }));
+  return allCaseStudies.map((c) => ({ slug: c.slug }));
 }
 
 export async function generateMetadata({ params }: { params: Params }): Promise<Metadata> {

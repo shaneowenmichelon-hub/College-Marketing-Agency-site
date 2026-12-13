@@ -431,9 +431,13 @@ export type CaseStudy = {
    * an illustrated scene. Set here rather than per page so the homepage, the
    * work index and the detail page can never drift apart.
    */
-  cover?: "apartment" | "bolt";
+  cover?: "apartment" | "bolt" | "chart";
   image?: string;
   imageAlt?: string;
+  /** Campus or cities shown on the /work card. Public facts only. */
+  campuses?: string;
+  /** Brands for Article.about when more than one brand is named. Falls back to [brand]. */
+  aboutBrands?: string[];
   /** Optional long-form case-study article rendered on the work detail page. */
   article?: ArticleBlock[];
 };
@@ -531,6 +535,13 @@ const nutrlNightSchoolArticle: ArticleBlock[] = [
   },
 ];
 
+/**
+ * Homepage cards, in the order src/app/page.tsx renders them.
+ * Shane Michelon on Dec 13, 2026: do not change the homepage, so this list
+ * stays SOS Consultants Nola, the Celsius industry example, and the original
+ * NÜTRL write-up. /work uses workCaseStudies(). Every live URL is in
+ * allCaseStudies.
+ */
 export const caseStudies: CaseStudy[] = [
   {
     slug: "sos-consultants-nola-campus-leasing-ambassadors",
@@ -607,8 +618,241 @@ export const caseStudies: CaseStudy[] = [
   },
 ];
 
+/**
+ * Featured /work cards, Dec 13, 2026. Measured figures only, from the
+ * Night School Fall 2026 recap (Oct 13, 2026), the Dallas BeatBox recap
+ * (Nov 5, 2026; posts read Nov 12, 2026), the Austin BeatBox recap
+ * (Nov 3, 2026), and the Polymarket partner-dashboard export (through Oct 8, 2026).
+ * No estimates, and no headliner, DJ, or fraternity names.
+ * The one Polymarket dollar sentence was approved by Shane Michelon on Dec 13, 2026.
+ */
+const featuredCaseStudies: CaseStudy[] = [
+  // Sources: Night School Fall 2026 recap (report Oct 13, 2026; social pulled Oct 13, 2026)
+  //          BeatBox Dallas recap (Tree Haus bar report; post data read Nov 12, 2026)
+  {
+    slug: "night-school-tour-fall-2026-nutrl-beatbox",
+    date: "2026-12-13",
+    dateModified: "2026-12-13",
+    metaTitle: "Night School Tour: NÜTRL and BeatBox",
+    metaDescription:
+      "Night School Tour, Fall 2026: 13 shows across 12 campus markets with NÜTRL and BeatBox, 3,232,103 organic content views, and a Dallas BeatBox Takeover.",
+    image: "/images/work/nutrl-can-activation.jpg",
+    imageAlt: "Staffer holding a NUTRL can at the branded NUTRL bar cart",
+    brand: "NÜTRL × BeatBox",
+    aboutBrands: ["NÜTRL", "BeatBox"],
+    campuses: "12 campus markets in 10 states, plus Austin and Dallas BeatBox Takeovers",
+    type: "Events",
+    headline: "Night School Tour, Fall 2026: NÜTRL and BeatBox across 13 college-market shows",
+    stat: "3.23M",
+    statLabel: "organic content views",
+    metrics: [
+      { value: "13", label: "shows, Aug 17 to Oct 10" },
+      { value: "12", label: "campus markets" },
+      { value: "137", label: "BeatBox units sold in Dallas" },
+    ],
+    metricFootnote:
+      "Views: per-post totals across 91 Instagram posts and 16 TikTok videos, pulled Oct 13, 2026 (Night School Fall 2026 recap). Dallas units: Tree Haus bar report, Nov 5, 2026.",
+    challenge:
+      "NÜTRL and BeatBox wanted to own the college night out across the fall semester, with the brands in the room and in the content, not just on a flyer.",
+    approach:
+      "NÜTRL was the presenting partner of the Night School Tour and BeatBox ran alongside it in the flyer lockups, in dedicated content and at the bar. The tour ran 13 shows from Aug 17 to Oct 10, 2026, across 12 campus markets in 10 states, from Tulane and LSU to Syracuse, UCSB and Wisconsin. BeatBox then took over two more dates in Austin (Oct 23) and Dallas (Nov 5).",
+    results:
+      "The tour's organic content drew 3,232,103 views across 91 Instagram posts and 16 TikTok videos, with 8 posts over 100K views. 87.2% of the Instagram account's 90-day views came from non-followers, reaching 101,237 accounts. 35 of 91 campaign posts carried a direct brand placement. At the Dallas BeatBox Takeover, Tree Haus sold 137 BeatBox units to 332 guests, or 0.41 units per person.",
+    article: [
+      { type: "h2", text: "What ran" },
+      {
+        type: "p",
+        html: "NÜTRL held the title position on the Fall 2026 Night School Tour: it was named in the tour account bio, on the tour poster and across show flyers and captions. BeatBox appeared in the flyer logo lockups and in its own dedicated content, and it had two BeatBox Takeover dates on the poster. On site, both brands were stocked at the bar, and the product showed up in performers' hands and on the decks.",
+      },
+      {
+        type: "p",
+        html: "The Oct 13 recap covers 13 shows from Aug 17 to Oct 10, 2026, across 12 campus markets in 10 states. The second BeatBox Takeover ran Nov 5, 2026, at Tree Haus in Dallas. The first one, in Austin, has <a href=\"/work/beatbox-austin-takeover-camp-on-west\">its own case study</a>.",
+      },
+      { type: "h2", text: "Measured results" },
+      {
+        type: "table",
+        caption: "Night School Tour Fall 2026: measured results",
+        columns: ["Measure", "Result", "Source"],
+        rows: [
+          ["Organic content views (Instagram + TikTok, per-post totals)", "3,232,103", "Platform view counts, pulled Oct 13, 2026"],
+          ["Campaign posts", "91 Instagram posts, 16 TikTok videos", "Platform, Oct 13, 2026"],
+          ["Posts over 100K views", "8", "Platform, Oct 13, 2026"],
+          ["Instagram views from non-followers (last 90 days)", "87.2%", "Instagram dashboard"],
+          ["Instagram accounts reached (last 90 days)", "101,237", "Instagram dashboard"],
+          ["Campaign posts with a direct NÜTRL or BeatBox placement", "35 of 91", "Content log"],
+          ["Pre-show sales, University of Mississippi show", "90% sold out before doors", "Recap, Oct 13, 2026"],
+          ["Pre-show sales, Syracuse show", "95% sold out pre-show", "Recap, Oct 13, 2026"],
+          ["BeatBox units sold, Dallas (Nov 5)", "137 to 332 guests (0.41 per person)", "Tree Haus bar report"],
+        ],
+      },
+      {
+        type: "p",
+        html: "What worked: campus interview content was the breakout format, at 986,947 views across 15 pieces, the highest views per piece of any content type. Announcement reels that carried the presenting line outperformed most standalone product edits.",
+      },
+      {
+        type: "p",
+        html: "Brands planning a tour sponsorship can compare formats on <a href=\"/services/events\">campus events</a>.",
+      },
+    ],
+  },
+  // Source: BeatBox Austin recap (report Nov 3, 2026; POS export; Instagram public data pulled Nov 3, 2026)
+  {
+    slug: "beatbox-austin-takeover-camp-on-west",
+    date: "2026-12-13",
+    dateModified: "2026-12-13",
+    metaTitle: "BeatBox Austin Takeover Case Study",
+    metaDescription:
+      "BeatBox took over the bar and branding at a private Night School show at CAMP on West 6th in Austin on Oct 23, 2026: 246 BeatBox items sold in one night.",
+    image: "/images/blog/beatbox-poured-behind-bar.jpg",
+    imageAlt: "BEATBOX poured from two cartons into a glass at a sponsored bar activation",
+    brand: "BeatBox",
+    campuses: "Austin, TX (UT Austin audience)",
+    type: "Events",
+    headline: "BeatBox Austin: a private-show bar takeover that sold 246 BeatBox items in one night",
+    stat: "246",
+    statLabel: "BeatBox items sold in one night",
+    metrics: [
+      { value: "233", label: "all-flavors units" },
+      { value: "13", label: "BeatBox cocktails" },
+      { value: "13", label: "pieces of content" },
+    ],
+    metricFootnote:
+      "Units: CAMP on West POS export for Oct 23, 2026, counting only entries labeled BeatBox. Content: 3 feed posts and 10 stories (content log). Recap dated Nov 3, 2026.",
+    challenge:
+      "BeatBox wanted to own an entire night in Austin during a big gameday weekend, from the bar to the booth, and see what that did to product sales.",
+    approach:
+      "On Friday, Oct 23, 2026, during the University of Mississippi vs. UT Austin weekend, BeatBox took over the Night School show at CAMP on West 6th. The bar ran a custom four-flavor BeatBox cocktail menu with iced carton displays, bar mats and branded cups. The screens carried BeatBox creative all night, and guests got BeatBox wearables and instant photo prints.",
+    results:
+      "CAMP on West's POS recorded 246 BeatBox items sold that night: 233 all-flavors units and 13 BeatBox cocktails. The two Instagram feed posts tied to the show earned 125 engagements (likes, comments and reposts), and the flyer alone drew 14 reposts.",
+    article: [
+      { type: "h2", text: "On-site activation" },
+      {
+        type: "ul",
+        items: [
+          "<strong>Bar:</strong> a custom Austin cocktail menu (Blue Razzberry, Fruit Punch, Pink Lemonade, Juicy Mango), iced carton displays, bar mats and branded cups.",
+          "<strong>Screens:</strong> \"The Party Starts Here\" and product creative on the bar and booth displays all night, co-branded with the venue.",
+          "<strong>Wearables and giveaways:</strong> tie-dye bucket hats, trucker caps, bandanas, koozies and beaded BeatBox bracelets.",
+          "<strong>Photo activation:</strong> BeatBox-framed instant prints guests kept.",
+        ],
+      },
+      { type: "h2", text: "Measured results" },
+      {
+        type: "table",
+        caption: "BeatBox Austin, Oct 23, 2026: measured results",
+        columns: ["Measure", "Result", "Source"],
+        rows: [
+          ["BeatBox items sold", "246", "CAMP on West POS"],
+          ["BeatBox all flavors", "233 (94.7%)", "CAMP on West POS"],
+          ["BeatBox Cocktail", "13 (5.3%)", "CAMP on West POS"],
+          ["Feed engagements (likes, comments, reposts), 2 posts", "125", "Instagram, pulled Nov 3, 2026"],
+          ["Pieces of content", "13 (3 feed posts + 10 stories)", "Content log"],
+        ],
+      },
+      {
+        type: "p",
+        html: "The POS export has no prices, revenue or per-flavor breakdown, and the venue didn't supply a door count, so this page reports units only. This was the first BeatBox Takeover of the <a href=\"/work/night-school-tour-fall-2026-nutrl-beatbox\">Fall 2026 Night School Tour</a>. Austin is also covered on <a href=\"/campus-marketing/austin\">college marketing in Austin</a>.",
+      },
+    ],
+  },
+  // Source: Polymarket partner dashboard exports; data through Oct 8, 2026.
+  // Shane Michelon approved the one volume/deposits sentence in results on Dec 13, 2026.
+  {
+    slug: "polymarket-night-school-promo-codes",
+    date: "2026-12-13",
+    dateModified: "2026-12-13",
+    metaTitle: "Polymarket Night School Tour Case Study",
+    metaDescription:
+      "Polymarket at Night School Tour shows: 449 new accounts through 5 promo codes, 75% of whom placed a trade (data through Oct 8, 2026).",
+    cover: "chart",
+    imageAlt: "Illustration of a rising bar chart",
+    brand: "Polymarket",
+    campuses: "University of Mississippi, Wisconsin, UT Austin, Syracuse, plus a tour-wide code",
+    type: "Events",
+    headline: "Polymarket at Night School shows: 449 new accounts from five promo codes",
+    stat: "449",
+    statLabel: "new Polymarket accounts",
+    metrics: [
+      { value: "75%", label: "signed up and placed a trade" },
+      { value: "4,911", label: "trades placed" },
+      { value: "5", label: "promo codes" },
+    ],
+    metricFootnote:
+      "Polymarket partner dashboard exports, data through Oct 8, 2026. Users deduplicated by user ID; a trader placed at least one trade. No personal user information included.",
+    challenge:
+      "Polymarket wanted college users who would actually trade, not just sign up, and it needed every signup traceable to the market that produced it.",
+    approach:
+      "Night School gave Polymarket a dedicated promo code for each tracked tour market (NSOLEMISS, NSWISCO, NSAUSTIN, NSCUSE) plus one tour-wide code, so every cohort could be attributed and followed after the show.",
+    results:
+      "Through Oct 8, 2026, the five codes delivered 449 new Polymarket accounts. 336 of them (75%) placed at least one trade, for 4,911 trades in total. Trade rate held between 72% and 79% in every market. Wisconsin (NSWISCO) was the most engaged: 117 signups, a 77% trade rate, and 62% of traders still active a week or more after signup. Those users generated $402K in trading volume on $21.6K of deposits.",
+    article: [
+      { type: "h2", text: "Acquisition funnel" },
+      {
+        type: "table",
+        caption: "Polymarket signups through Night School codes (data through Oct 8, 2026)",
+        columns: ["Stage", "Users", "% of signups"],
+        rows: [
+          ["Signed up with a Night School code", "449", "100%"],
+          ["Completed identity verification", "379", "84%"],
+          ["Made a deposit", "345", "77%"],
+          ["Placed at least one trade", "336", "75%"],
+        ],
+      },
+      { type: "h2", text: "By market" },
+      {
+        type: "table",
+        caption: "Signups and traders by promo code",
+        columns: ["Code", "Signups", "Traders", "Trade rate"],
+        rows: [
+          ["nightschool (tour-wide)", "126", "92", "73%"],
+          ["NSOLEMISS", "120", "90", "75%"],
+          ["NSWISCO", "117", "90", "77%"],
+          ["NSAUSTIN", "54", "39", "72%"],
+          ["NSCUSE", "33", "26", "79%"],
+          ["Total (deduplicated)", "449", "336", "75%"],
+        ],
+      },
+      {
+        type: "p",
+        html: "One user appears under two codes and is counted once in the total. The NSAUSTIN and NSCUSE exports are from early September and reflect younger cohorts. NSWISCO data runs through Oct 8, 2026.",
+      },
+      { type: "h2", text: "Retention" },
+      {
+        type: "table",
+        caption: "Traders still active after signup",
+        columns: ["Signal", "All markets", "NSWISCO"],
+        rows: [
+          ["Active 24+ hours after signup", "65%", "74%"],
+          ["Active 7+ days after signup", "47%", "62%"],
+          ["Active 30+ days after signup", "21%", "25%"],
+        ],
+      },
+      {
+        type: "p",
+        html: "The same 38 University of Mississippi users, measured on Sep 1 and again on Sep 15, grew trades from 215 to 580 with no added acquisition. Brands that want attributable campus signups can see the <a href=\"/services/events\">campus events</a> page.",
+      },
+    ],
+  },
+];
+
+/** Every case study with a live URL. The homepage keeps `caseStudies`. */
+export const allCaseStudies: CaseStudy[] = [...caseStudies, ...featuredCaseStudies];
+
+export const WORK_FEATURED_SLUGS = [
+  "night-school-tour-fall-2026-nutrl-beatbox",
+  "beatbox-austin-takeover-camp-on-west",
+  "polymarket-night-school-promo-codes",
+] as const;
+
+export function workCaseStudies(): CaseStudy[] {
+  return WORK_FEATURED_SLUGS.map((slug) => {
+    const study = allCaseStudies.find((item) => item.slug === slug);
+    if (!study) throw new Error("Missing featured case study " + slug);
+    return study;
+  });
+}
+
 export function getCaseStudy(slug: string): CaseStudy | undefined {
-  return caseStudies.find((c) => c.slug === slug);
+  return allCaseStudies.find((c) => c.slug === slug);
 }
 
 /** Meta description for a case study. Matches the work detail document description. */

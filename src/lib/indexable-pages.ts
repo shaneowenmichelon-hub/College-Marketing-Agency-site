@@ -1,5 +1,5 @@
 import type { ArticleTableBlock, CaseStudy } from "@/lib/content";
-import { caseStudies } from "@/lib/content";
+import { workCaseStudies } from "@/lib/content";
 import type { ServiceFaq } from "@/lib/service-faqs";
 import { publishedRate } from "@/lib/pricing-page";
 import { getStat, siteConfig } from "@/site.config";
@@ -79,7 +79,7 @@ export function workIntro(): CopyBlock[] {
       { text: ", and " },
       { text: "product placement", href: "/services/product-placement" },
       {
-        text: ". The cards below are the published write-ups: client campaigns for those channels, plus one industry example that is not a verified client result.",
+        text: ". The case studies above are the published write-ups for three client campaigns: the Fall 2026 Night School Tour with NÜTRL and BeatBox, a BeatBox bar takeover in Austin, and Polymarket's Night School promo codes.",
       },
     ]),
     h2("What these campaigns cover"),
@@ -97,7 +97,7 @@ export function workIntro(): CopyBlock[] {
     h2("How to read a write-up"),
     p([
       {
-        text: "Each card adds the challenge already published on that case study, under the headline stored with it. Open the card for the approach and the results. A brand that wants a program in this shape can ",
+        text: "Each card above shows the challenge already published on that case study, under the headline stored with it. Open the card for the approach and the results. A brand that wants a program in this shape can ",
       },
       { text: "build a campaign", href: "/build-a-campaign" },
       { text: " or " },
@@ -188,12 +188,12 @@ export function workFaqs(): ServiceFaq[] {
     {
       question: "What campus campaigns do brands hire Collegiate Agency for?",
       answer:
-        "Brands hire Collegiate Agency for campus events, brand ambassador programs, and product placement that reach college students. The cards on this page are the published write-ups for those channels, plus one industry example that is not a verified client result.",
+        "Brands hire Collegiate Agency for campus events, brand ambassador programs, and product placement that reach college students. The cards on this page are the published write-ups for those channels.",
     },
     {
       question: "What does a Collegiate Agency case study cover?",
       answer:
-        "A Collegiate Agency case study covers the challenge, the approach, and the results already published on that card. One card is labeled an industry example and is not a verified client result.",
+        "A Collegiate Agency case study covers the challenge, the approach, and the results already published on that card.",
     },
     {
       question: "How does a brand start a similar campus campaign?",
@@ -362,7 +362,7 @@ export function countWords(text: string): number {
 }
 
 export function workIndexableText(): string {
-  const cards = caseStudies.map((study) => `${study.headline}\n${caseStudyBlurb(study)}`).join("\n");
+  const cards = workCaseStudies().map((study) => `${study.headline}\n${caseStudyBlurb(study)}`).join("\n");
   const faqs = workFaqs()
     .map((item) => `${item.question}\n${item.answer}`)
     .join("\n");

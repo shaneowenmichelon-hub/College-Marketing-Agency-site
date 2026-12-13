@@ -4,13 +4,13 @@ import { Section } from "@/components/ui/Section";
 import { Reveal } from "@/components/motion/Reveal";
 import { Badge } from "@/components/ui/Badge";
 import { SectionHeading } from "@/components/SectionHeading";
-import { EventImage } from "@/components/EventImage";
 import { CaseStudyCover } from "@/components/work/CaseStudyCover";
 import { CurrentCampaigns } from "@/components/work/CurrentCampaigns";
 import { CTASection } from "@/components/CTASection";
 import { BreadcrumbJsonLd } from "@/components/seo/JsonLd";
 import { FaqPageJsonLd, ServiceFaq } from "@/components/services/ServiceFaq";
-import { caseStudies } from "@/lib/content";
+import { WorkItemListJsonLd } from "@/components/seo/CaseStudyJsonLd";
+import { workCaseStudies } from "@/lib/content";
 import {
   caseStudyBlurb,
   WORK_DESCRIPTION,
@@ -31,6 +31,7 @@ export const metadata = pageMetadata({
 
 export default function WorkPage() {
   const faqs = workFaqs();
+  const caseStudies = workCaseStudies();
   return (
     <>
       <BreadcrumbJsonLd
@@ -40,9 +41,9 @@ export default function WorkPage() {
         ]}
       />
       <FaqPageJsonLd items={faqs} path="/work" />
+      <WorkItemListJsonLd studies={caseStudies} />
       <Section tone="light">
         <SectionHeading as="h1" eyebrow="Work" title={WORK_H1} />
-        <CopyBlocks blocks={workIntro()} className="mt-8 max-w-3xl" />
       </Section>
 
       <Section tone="muted" className="pt-0">
@@ -70,6 +71,9 @@ export default function WorkPage() {
                     )}
                   </div>
                   <p className="mono-label mt-3 text-[11px] font-bold text-ink">{c.brand}</p>
+                  {c.campuses ? (
+                    <p className="mono-label mt-1 text-[11px] font-bold text-ink">{c.campuses}</p>
+                  ) : null}
                   {c.stat && c.statLabel ? (
                     <div className="mt-4">
                       <div className="font-display text-4xl font-bold tracking-tight text-accent">
@@ -96,6 +100,7 @@ export default function WorkPage() {
             </Reveal>
           ))}
         </div>
+        <CopyBlocks blocks={workIntro()} className="mt-12 max-w-3xl" />
         <CurrentCampaigns />
       </Section>
 

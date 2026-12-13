@@ -1,6 +1,6 @@
 import { activationSummary, cityPath, HUB_PATH, publishedMarkets } from "@/lib/campus-markets";
 import { siteConfig, pricing } from "@/site.config";
-import { caseStudies, posts } from "@/lib/content";
+import { allCaseStudies, posts } from "@/lib/content";
 import { insightTopicPath, insightTopics, topicForPost } from "@/lib/insight-topics";
 import { currentCampaignsLlmsLine } from "@/lib/current-campaigns";
 import { resolveArticleAuthor } from "@/lib/seo";
@@ -37,7 +37,7 @@ export async function GET() {
     return L(s.label, path, `${s.blurb}${price}`);
   });
 
-  const work = caseStudies
+  const work = allCaseStudies
     .filter((c) => !c.sample)
     .map((c) => {
       const result = c.stat && c.statLabel ? ` Result: ${c.stat} ${c.statLabel}.` : "";

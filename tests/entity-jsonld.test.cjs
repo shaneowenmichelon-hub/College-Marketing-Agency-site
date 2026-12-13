@@ -152,12 +152,18 @@ test("homepage, about, and the money page keep one organization id and the new p
 test("real case studies emit Article JSON-LD and the sample study does not", () => {
   const { renderToStaticMarkup } = require("react-dom/server");
   const { createElement } = require("react");
-  const { caseStudies } = loadTs("lib/content.ts");
+  const { allCaseStudies } = loadTs("lib/content.ts");
   const { CaseStudyArticleJsonLd } = loadTs("components/seo/CaseStudyJsonLd.tsx");
-  const real = caseStudies.filter((study) => !study.sample);
+  const real = allCaseStudies.filter((study) => !study.sample);
   assert.deepEqual(
     real.map((study) => study.slug).sort(),
-    ["nutrl-night-school-tour-product-placement", "sos-consultants-nola-campus-leasing-ambassadors"],
+    [
+      "beatbox-austin-takeover-camp-on-west",
+      "night-school-tour-fall-2026-nutrl-beatbox",
+      "nutrl-night-school-tour-product-placement",
+      "polymarket-night-school-promo-codes",
+      "sos-consultants-nola-campus-leasing-ambassadors",
+    ],
   );
 
   for (const study of real) {
@@ -171,7 +177,9 @@ test("real case studies emit Article JSON-LD and the sample study does not", () 
     assert.equal(data.author["@id"], PERSON_ID);
     assert.equal(data.author.url, LINKEDIN);
     assert.deepEqual(data.publisher, { "@id": ORG_ID });
-    assert.deepEqual(data.about, { "@type": "Organization", name: study.brand });
+    const aboutNames = study.aboutBrands?.length ? study.aboutBrands : [study.brand];
+    const about = aboutNames.map((name) => ({ "@type": "Organization", name }));
+    assert.deepEqual(data.about, about.length === 1 ? about[0] : about);
     assert.equal("sameAs" in data.about, false);
     if (study.image) {
       assert.equal(data.image, `https://collegiateagency.com${study.image}`);
@@ -180,7 +188,7 @@ test("real case studies emit Article JSON-LD and the sample study does not", () 
     }
   }
 
-  const sample = caseStudies.find((study) => study.sample);
+  const sample = allCaseStudies.find((study) => study.sample);
   assert.equal(sample.slug, "celsius-campus-sampling");
   assert.equal(renderToStaticMarkup(createElement(CaseStudyArticleJsonLd, { study: sample })), "");
 
