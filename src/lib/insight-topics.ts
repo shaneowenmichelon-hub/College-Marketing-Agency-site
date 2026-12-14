@@ -1,4 +1,5 @@
 import { posts, type Post } from "@/lib/content";
+import { articleSchemaDateModified } from "@/lib/seo";
 
 /**
  * Insight topic hubs at /insights/topics/<slug>.
@@ -180,7 +181,7 @@ export function postsForInsightTopic(topicSlug: string): Post[] {
 
 /** Newest article revision in the hub, or the day the hubs shipped. */
 export function insightTopicLastModified(topicSlug: string): string {
-  const stamps = postsForInsightTopic(topicSlug).map((post) => post.dateModified ?? post.date);
+  const stamps = postsForInsightTopic(topicSlug).map((post) => articleSchemaDateModified(post));
   return stamps.reduce((latest, stamp) => (stamp > latest ? stamp : latest), INSIGHT_TOPICS_UPDATED);
 }
 

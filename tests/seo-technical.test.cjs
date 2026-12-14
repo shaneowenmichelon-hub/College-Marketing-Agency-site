@@ -309,7 +309,7 @@ test("second CTR pass snippets name the brand buyer and move lastmod", () => {
   assert.match(insightsPage, /title: INSIGHTS_TITLE_LEAD/);
   assert.match(insightsPage, /description: INSIGHTS_DESCRIPTION/);
 
-  const { default: sitemap } = loadTs("app/sitemap.ts");
+  const { default: sitemap } = loadTs("lib/sitemap.ts");
   const byLoc = new Map(sitemap().map((entry) => [entry.url, entry]));
   for (const slug of Object.keys(expected)) {
     assert.equal(
@@ -497,7 +497,7 @@ test("page-one CTR snippets name the brand buyer and move lastmod", () => {
   assert.equal(sos.dateModified, "2026-11-18");
   assert.equal(sos.metaTitle, undefined);
 
-  const { default: sitemap } = loadTs("app/sitemap.ts");
+  const { default: sitemap } = loadTs("lib/sitemap.ts");
   const byLoc = new Map(sitemap().map((entry) => [entry.url, entry]));
   for (const slug of Object.keys(expected)) {
     assert.equal(
@@ -597,7 +597,7 @@ test("organization JSON-LD is one node with a real address, logo, and website", 
 });
 
 test("sitemap uses real dates and omits samples and duplicate insight URLs", () => {
-  const { default: sitemap } = loadTs("app/sitemap.ts");
+  const { default: sitemap } = loadTs("lib/sitemap.ts");
   const { posts, caseStudies, getPost } = loadTs("lib/content.ts");
   const urls = sitemap();
   const byLoc = new Map(urls.map((entry) => [entry.url, entry]));
@@ -804,7 +804,7 @@ test("service FAQs are quotable, sourced, and match FAQPage JSON-LD", () => {
   assert.match(servicePage, /<FaqPageJsonLd items=\{pageSeo\.faqs\}/);
   assert.match(servicePage, /<ServiceFaq items=\{pageSeo\.faqs\} \/>/);
 
-  const { default: sitemap } = loadTs("app/sitemap.ts");
+  const { default: sitemap } = loadTs("lib/sitemap.ts");
   const byLoc = new Map(sitemap().map((entry) => [entry.url, entry]));
   const { STATIC_ROUTE_UPDATED: serviceUpdated } = loadTs("lib/route-updated.ts");
   assert.equal(
@@ -874,7 +874,7 @@ test("services metadata is brand-only and unsourced sampling stats are absent", 
   assert.equal(llms.includes("45K"), false);
   assert.equal(llms.includes("cans sampled"), false);
 
-  const { default: sitemap } = loadTs("app/sitemap.ts");
+  const { default: sitemap } = loadTs("lib/sitemap.ts");
   const services = sitemap().find((entry) => entry.url === "https://collegiateagency.com/services");
   const { STATIC_ROUTE_UPDATED: servicesUpdated } = loadTs("lib/route-updated.ts");
   assert.equal(services.lastModified.toISOString(), `${servicesUpdated["/services"]}T00:00:00.000Z`);

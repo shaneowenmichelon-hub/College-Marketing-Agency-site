@@ -11,7 +11,7 @@ import { ArticleFigure } from "@/components/article/ArticleFigure";
 import { ArticleFaq, FaqPageJsonLd } from "@/components/services/ServiceFaq";
 import { ArticleJsonLd, BreadcrumbJsonLd } from "@/components/seo/JsonLd";
 import { articleFaqSchemaItems } from "@/lib/article-faq";
-import { articleSocialImage, insightTitleLead, pageMetadata, resolveArticleAuthor } from "@/lib/seo";
+import { articleSchemaDateModified, articleSocialImage, insightTitleLead, pageMetadata, resolveArticleAuthor } from "@/lib/seo";
 import { getPost, posts, type ArticleBlock, type Post } from "@/lib/content";
 import { articleBreadcrumbItems, insightTopicPath, topicForPost } from "@/lib/insight-topics";
 import { ArticleArt } from "@/components/insights/ArticleArt";
@@ -110,7 +110,7 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
     path: `/insights/${slug}`,
     type: "article",
     publishedTime: post.date,
-    modifiedTime: post.dateModified ?? post.date,
+    modifiedTime: articleSchemaDateModified(post),
     authors: [resolveArticleAuthor(post.author).name],
     images: [image],
   });

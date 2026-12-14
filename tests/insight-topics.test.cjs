@@ -241,7 +241,7 @@ test("topic hubs have unique titles, brand copy, and a safe unmapped fallback", 
 });
 
 test("sitemap, llms.txt, and llms-full.txt list every topic hub", async () => {
-  const { default: sitemap } = loadTs("app/sitemap.ts");
+  const { default: sitemap } = loadTs("lib/sitemap.ts");
   const { insightTopics, insightTopicPath, insightTopicSitemapLastModified } = loadTs("lib/insight-topics.ts");
   const byLoc = new Map(sitemap().map((entry) => [entry.url, entry]));
 

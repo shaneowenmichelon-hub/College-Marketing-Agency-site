@@ -150,7 +150,7 @@ test("homepage FAQ is visible, matches FAQPage JSON-LD, and stays on published f
   assert.doesNotMatch(h1, /opacity/);
   assert.doesNotMatch(hero, /motion\.h1/);
 
-  const { default: sitemap } = loadTs("app/sitemap.ts");
+  const { default: sitemap } = loadTs("lib/sitemap.ts");
   const { STATIC_ROUTE_UPDATED } = loadTs("lib/route-updated.ts");
   const urls = sitemap();
   const home = urls.find((entry) => entry.url === "https://collegiateagency.com");

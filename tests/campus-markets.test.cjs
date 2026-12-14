@@ -66,7 +66,7 @@ test("campus markets publish only cities with at least one activation", async ()
   const { pageMetadata, resolveDocumentTitle, TITLE_LIMIT, organizationStructuredData } = loadTs("lib/seo.ts");
   const { siteConfig } = loadTs("site.config.ts");
   const { getCaseStudy, getPost } = loadTs("lib/content.ts");
-  const { default: sitemap } = loadTs("app/sitemap.ts");
+  const { default: sitemap } = loadTs("lib/sitemap.ts");
   const cityPage = loadTs("app/campus-marketing/[slug]/page.tsx");
   const hubPage = loadTs("app/campus-marketing/page.tsx");
   const { GET: llmsGet } = loadTs("app/llms.txt/route.ts");

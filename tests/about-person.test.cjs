@@ -208,7 +208,7 @@ test("the about page links the brand routes and keeps Shane's bio free of other 
   assert.equal(JSON.stringify(shane).includes("ZMM"), false);
   assert.equal(JSON.stringify(shane).includes("SOS"), false);
 
-  const { default: sitemap } = loadTs("app/sitemap.ts");
+  const { default: sitemap } = loadTs("lib/sitemap.ts");
   const { STATIC_ROUTE_UPDATED } = loadTs("lib/route-updated.ts");
   const about = sitemap().find((entry) => entry.url === "https://collegiateagency.com/about");
   assert.equal(about.lastModified.toISOString(), `${STATIC_ROUTE_UPDATED["/about"]}T00:00:00.000Z`);

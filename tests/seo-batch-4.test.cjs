@@ -54,7 +54,7 @@ test("logo png is at least 112px and schema points at it", () => {
 test("/rss.xml permanently redirects to /feed.xml and the homepage lastmod is this pass", () => {
   const config = fs.readFileSync(path.join(__dirname, "../next.config.mjs"), "utf8");
   assert.match(config, /source:\s*"\/rss\.xml",\s*destination:\s*"\/feed\.xml",\s*permanent:\s*true/);
-  const { default: sitemap } = loadTs("app/sitemap.ts");
+  const { default: sitemap } = loadTs("lib/sitemap.ts");
   const { STATIC_ROUTE_UPDATED } = loadTs("lib/route-updated.ts");
   const home = sitemap().find((entry) => entry.url === "https://collegiateagency.com");
   assert.equal(home.lastModified.toISOString(), `${STATIC_ROUTE_UPDATED["/"]}T00:00:00.000Z`);

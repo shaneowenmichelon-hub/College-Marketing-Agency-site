@@ -91,7 +91,7 @@ test("the hero image uses intrinsic dimensions and the sitemap lists it", () => 
   assert.match(html, /height="750"/);
   assert.doesNotMatch(html, /width="1600"/);
 
-  const { default: sitemap } = load(path.join(__dirname, "../src/app/sitemap.ts"));
+  const { default: sitemap } = load(path.join(__dirname, "../src/lib/sitemap.ts"));
   const articles = sitemap().filter(
     (entry) =>
       entry.url.includes("/insights/") &&

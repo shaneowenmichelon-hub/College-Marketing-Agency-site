@@ -222,7 +222,7 @@ test("new case-study figures stay on the approved list and out of the banned phr
 });
 
 test("the three new studies are in the sitemap and Celsius is not redirected", () => {
-  const { default: sitemap } = loadTs("app/sitemap.ts");
+  const { default: sitemap } = loadTs("lib/sitemap.ts");
   const urls = new Set(sitemap().map((entry) => entry.url));
   for (const slug of [
     "night-school-tour-fall-2026-nutrl-beatbox",

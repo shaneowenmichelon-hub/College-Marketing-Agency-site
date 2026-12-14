@@ -276,6 +276,15 @@ export function absoluteUrl(path: string): string {
   return `${siteConfig.url}${path.startsWith("/") ? path : `/${path}`}`;
 }
 
+/**
+ * Article JSON-LD `dateModified`, and the sitemap `<lastmod>` for that article.
+ * The revision date when the article has one, otherwise the publish date.
+ * Never the build clock.
+ */
+export function articleSchemaDateModified(post: { date: string; dateModified?: string }): string {
+  return post.dateModified ?? post.date;
+}
+
 type OgImage = { url: string; width?: number; height?: number; alt?: string };
 
 /**

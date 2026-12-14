@@ -389,7 +389,7 @@ test("striking-distance articles render one FAQPage whose Q&A matches the visibl
   const { articleFaqSchemaItems } = loadTs("lib/article-faq.ts");
   const { insightTopicLastModified } = loadTs("lib/insight-topics.ts");
   const { ArticleFaq, FaqPageJsonLd } = loadTs("components/services/ServiceFaq.tsx");
-  const { default: sitemap } = loadTs("app/sitemap.ts");
+  const { default: sitemap } = loadTs("lib/sitemap.ts");
   const React = require("react");
   const { renderToStaticMarkup } = require("react-dom/server");
   const page = fs.readFileSync(path.join(__dirname, "../src/app/insights/[slug]/page.tsx"), "utf8");
@@ -487,7 +487,7 @@ test("next striking-distance articles render one FAQPage from the rewritten FAQ"
   const { articleFaqSchemaItems } = loadTs("lib/article-faq.ts");
   const { insightTopicLastModified } = loadTs("lib/insight-topics.ts");
   const { ArticleFaq, FaqPageJsonLd } = loadTs("components/services/ServiceFaq.tsx");
-  const { default: sitemap } = loadTs("app/sitemap.ts");
+  const { default: sitemap } = loadTs("lib/sitemap.ts");
   const React = require("react");
   const { renderToStaticMarkup } = require("react-dom/server");
   const page = fs.readFileSync(path.join(__dirname, "../src/app/insights/[slug]/page.tsx"), "utf8");
@@ -619,7 +619,7 @@ test("third striking-distance batch renders one FAQPage from the rewritten FAQ",
   const { insightTopicLastModified } = loadTs("lib/insight-topics.ts");
   const { servicePageSeo } = loadTs("lib/service-faqs.ts");
   const { ArticleFaq, FaqPageJsonLd } = loadTs("components/services/ServiceFaq.tsx");
-  const { default: sitemap } = loadTs("app/sitemap.ts");
+  const { default: sitemap } = loadTs("lib/sitemap.ts");
   const React = require("react");
   const { renderToStaticMarkup } = require("react-dom/server");
   const page = fs.readFileSync(path.join(__dirname, "../src/app/insights/[slug]/page.tsx"), "utf8");

@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import sitemap from "@/app/sitemap";
+import sitemap from "@/lib/sitemap";
 import { pingIndexNow } from "@/lib/indexnow";
 
 export const dynamic = "force-dynamic";
