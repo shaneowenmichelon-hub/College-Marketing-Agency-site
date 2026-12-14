@@ -278,7 +278,7 @@ test("the three pages render the copy in server components and keep the forms", 
   assert.equal(/<h1 /.test(builder), false);
   assert.match(form, /trackEvent\("generate_lead", \{ form: "contact"/);
 
-  const { default: sitemap } = loadTs("app/sitemap.ts");
+  const { default: sitemap } = loadTs("lib/sitemap.ts");
   const { STATIC_ROUTE_UPDATED } = loadTs("lib/route-updated.ts");
   const byLoc = new Map(sitemap().map((entry) => [entry.url, entry]));
   assert.equal(

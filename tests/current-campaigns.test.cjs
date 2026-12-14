@@ -129,7 +129,7 @@ test("the money page keeps one FAQPage, the same title and H1, and links the liv
   const { FaqPageJsonLd } = loadTs("components/services/ServiceFaq.tsx");
   const { articleFaqSchemaItems } = loadTs("lib/article-faq.ts");
   const { resolveDocumentTitle } = loadTs("lib/seo.ts");
-  const { default: sitemap } = loadTs("app/sitemap.ts");
+  const { default: sitemap } = loadTs("lib/sitemap.ts");
   const { STATIC_ROUTE_UPDATED } = loadTs("lib/route-updated.ts");
 
   const post = getPost("college-marketing-agency");

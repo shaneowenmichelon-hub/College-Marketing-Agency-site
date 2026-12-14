@@ -196,7 +196,7 @@ test("services hub FAQ is visible, matches FAQPage JSON-LD, and stays on publish
   assert.ok(main.indexOf("<BrandsPanel") < main.indexOf('id="for-students"'));
   assert.equal(main.includes("<ServiceFaq"), false);
 
-  const { default: sitemap } = loadTs("app/sitemap.ts");
+  const { default: sitemap } = loadTs("lib/sitemap.ts");
   const { STATIC_ROUTE_UPDATED } = loadTs("lib/route-updated.ts");
   const urls = sitemap();
   const services = urls.find((entry) => entry.url === "https://collegiateagency.com/services");

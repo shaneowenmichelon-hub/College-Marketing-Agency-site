@@ -191,7 +191,7 @@ test("product placement is a real service page and the old redirect is gone", ()
 });
 
 test("sitemap, llms.txt, and the insights feed include the new URLs", async () => {
-  const { default: sitemap } = loadTs("app/sitemap.ts");
+  const { default: sitemap } = loadTs("lib/sitemap.ts");
   const byLoc = new Map(sitemap().map((entry) => [entry.url, entry]));
   const { STATIC_ROUTE_UPDATED } = loadTs("lib/route-updated.ts");
   assert.equal(

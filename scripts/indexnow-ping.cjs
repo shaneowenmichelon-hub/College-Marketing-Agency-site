@@ -44,7 +44,7 @@ async function main() {
   }
 
   const { pingIndexNow } = load(path.join(__dirname, "../src/lib/indexnow.ts"));
-  const { default: sitemap } = load(path.join(__dirname, "../src/app/sitemap.ts"));
+  const { default: sitemap } = load(path.join(__dirname, "../src/lib/sitemap.ts"));
   const result = await pingIndexNow(sitemap());
   console.log(
     `indexnow: status=${result.status} urls=${result.count} body=${String(result.body).slice(0, 180)}`,

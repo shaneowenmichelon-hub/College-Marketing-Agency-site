@@ -1,5 +1,9 @@
 # SEO changelog
 
+## 2026-12-14 — Restore sitemap lastmod for articles (64 of 90 URLs had none; observed in live sitemap Dec 14, 2026 10:33 AM ET)
+
+Cause: Next.js writes `<image:image>` before `<lastmod>`, which the sitemap schema rejects, so those 64 image articles were read as having no lastmod. Article lastmod is still `dateModified`, falling back to `date`, the same value as Article JSON-LD. Case studies use `dateModified` or `date` (every published study has one; the `/work` route date is only a fallback). City pages use `dateModified`. No date was set to the build time.
+
 ## 2026-12-14 — 30-day Search Console checks for eight article briefs
 
 Google Search Console query_search_analytics, page filter on https://collegiateagency.com/insights/<slug>, pulled Dec 14, 2026 ~8:47 AM ET. Filled only the 30-day check tables: campus-pop-up-activation (2026-11-03–2026-12-02) 7 clicks, 192 impressions, position 5.9; college-event-marketing-agency (2026-11-02–2026-12-01) 1 click, 50 impressions, position 18.0; college-creator-marketing-agency (2026-11-09–2026-12-08) 4 clicks, 136 impressions, position 22.6; multi-campus-brand-activation (2026-11-07–2026-12-06) 1 click, 18 impressions, position 63.5; hbcu-marketing-agency (2026-11-10–2026-12-09) 1 click, 182 impressions, position 9.2; campus-product-sampling-agency (2026-11-05–2026-12-04) 0 clicks, 28 impressions, position 11.4; finals-week-marketing (2026-11-12–2026-12-11) 2 clicks, 76 impressions, position 7.3; college-app-marketing-agency (2026-11-13–2026-12-12, Dec 12 data not yet final) 2 clicks, 127 impressions, position 20.1. Each primary query returned no rows for that page in the window. GA4 rows stay unpulled. No article, page, or site code was edited.

@@ -6,6 +6,7 @@ import {
   aboutStructuredData,
   absoluteUrl,
   articleAuthorStructuredData,
+  articleSchemaDateModified,
   organizationStructuredData,
   serviceStructuredData,
 } from "@/lib/seo";
@@ -173,7 +174,7 @@ export function ArticleJsonLd({
         datePublished: date,
         // Freshness is a ranking and citation signal; without dateModified a
         // crawler can only assume the article is as old as its publish date.
-        dateModified: dateModified ?? date,
+        dateModified: articleSchemaDateModified({ date, dateModified }),
         image: [imageUrl],
         url: `${siteConfig.url}/insights/${slug}`,
         mainEntityOfPage: {
