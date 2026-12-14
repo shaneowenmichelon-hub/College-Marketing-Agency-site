@@ -36,13 +36,13 @@ Table: 30-day check for this article. Leave the result cells blank.
 
 | Signal | Result |
 | --- | --- |
-| GA4 sessions | |
-| cta_click events (`?article=college-creator-marketing-agency`) | |
-| generate_lead events (`?article=college-creator-marketing-agency`) | |
-| Search Console clicks | |
-| Search Console impressions | |
+| GA4 sessions | Not pulled: no GA4 access on Dec 14, 2026 |
+| cta_click events (`?article=college-creator-marketing-agency`) | Not pulled: no GA4 access on Dec 14, 2026 |
+| generate_lead events (`?article=college-creator-marketing-agency`) | Not pulled: no GA4 access on Dec 14, 2026 |
+| Search Console clicks | 4 (GSC, 2026-11-09–2026-12-08, pulled Dec 14, 2026 ~8:47 AM ET) |
+| Search Console impressions | 136 (avg position 22.6; primary query "college creator marketing agency": no rows returned by GSC for this page in the window) (GSC, 2026-11-09–2026-12-08, pulled Dec 14, 2026 ~8:47 AM ET) |
 
-Search Console clicks and impressions stay blank until Search Console is connected.
+Search Console connected; GA4 rows still to fill.
 
 ## 60-day check
 

@@ -35,13 +35,13 @@ Table: 30-day check for this article. Leave the result cells blank.
 
 | Signal | Result |
 | --- | --- |
-| GA4 sessions | |
-| cta_click events (`?article=finals-week-marketing`) | |
-| generate_lead events (`?article=finals-week-marketing`) | |
-| Search Console clicks | |
-| Search Console impressions | |
+| GA4 sessions | Not pulled: no GA4 access on Dec 14, 2026 |
+| cta_click events (`?article=finals-week-marketing`) | Not pulled: no GA4 access on Dec 14, 2026 |
+| generate_lead events (`?article=finals-week-marketing`) | Not pulled: no GA4 access on Dec 14, 2026 |
+| Search Console clicks | 2 (GSC, 2026-11-12–2026-12-11, pulled Dec 14, 2026 ~8:47 AM ET) |
+| Search Console impressions | 76 (avg position 7.3; primary query "finals week marketing": no rows returned by GSC for this page in the window) (GSC, 2026-11-12–2026-12-11, pulled Dec 14, 2026 ~8:47 AM ET) |
 
-Search Console clicks and impressions stay blank until Search Console is connected.
+Search Console connected; GA4 rows still to fill.
 
 ## 60-day check
 
