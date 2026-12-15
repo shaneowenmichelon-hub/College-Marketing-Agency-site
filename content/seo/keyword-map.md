@@ -111,7 +111,7 @@ The term is outside the 60-day lockout, not on the reserved pillar list, and not
 
 The money-page link uses the anchor `college digital marketing agency`. That anchor had not been used on a published article. `college marketing agency` was used on run 64. `student marketing agency` was used on run 63. `college advertising agency` was used on run 62. The phrase `campus marketing agency` links to `/services`. The ambassador-hiring link uses `college brand ambassador agency` and points at `/services/brand-ambassadors`. `/insights/campus-recruiting-marketing` already carries the anchor `campus recruiting marketing` on `/insights/college-campus-advertising`, so this article does not repeat it.
 
-`next_run_at` was 2026-12-15T03:03:24-06:00. This is an owner-directed publication on that calendar day, logged at 02:50 CST, before that slot. A provisional clock of 36 hours plus 1658 seconds runs from 2026-12-15T02:50:00-06:00 so the 03:03 slot does not publish a second article. The live check replaces that anchor.
+`next_run_at` was 2026-12-15T03:03:24-06:00. This is an owner-directed publication on that calendar day, logged at 02:50 CST, before that slot. The live check passed at 2026-12-15T03:01:10-06:00. The clock advanced 36 hours plus 1658 seconds from that check so the 03:03 slot does not publish a second article.
 
 The article does not copy competitor performance figures. Youth Marketing Connection's ACHA page, Agency MABU's anti-cigar page, and Propaganda Creative's WCPH x WSU page were opened on 2026-12-15. None shows a publication date, so none is cited. Result figures on those pages were not copied.
 
