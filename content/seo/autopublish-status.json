@@ -1,17 +1,20 @@
 {
-  "status": "ok",
-  "reason": "low-photo-supply",
-  "next_run_at": "2026-12-15T03:03:24-06:00",
-  "updated_at": "2026-12-13T14:54:45-06:00",
-  "run_no": 64,
-  "slug": "college-marketing-for-micromobility-brands",
-  "keyword": "college marketing for micromobility brands",
+  "keyword": "college marketing for public health campaigns",
+  "next_run_at": "2026-12-16T15:17:38-06:00",
   "photo_supply": {
-    "owned": 15,
-    "eligible": 3,
     "chosen": 3,
-    "window": 4,
+    "detail": "3 owned photos are free under a 4-article rotation (low-photo-supply warning). Publishing continues. Preferred hero /images/blog/beatbox-trio-venue-activation.jpg.",
+    "eligible": 3,
+    "owned": 15,
     "warning": true,
-    "detail": "3 owned photos are free under a 4-article rotation (low-photo-supply warning). Publishing continues. Preferred hero /images/blog/dazed-branded-hats-activation.jpg."
-  }
+    "window": 4
+  },
+  "reason": "low-photo-supply",
+  "retry_at": null,
+  "run_no": 65,
+  "schedule_repair": "Provisional clock until the live check. Last verified article is still run 64.",
+  "skipped_keywords": [],
+  "slug": "college-marketing-for-public-health-campaigns",
+  "status": "prepared",
+  "updated_at": "2026-12-15T02:50:00-06:00"
 }

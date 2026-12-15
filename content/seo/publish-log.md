@@ -68,3 +68,4 @@
 | 62 | 2026-12-10 | 14:38 CST | college-campus-advertising | college campus advertising | 1701 | prepared; live receipt in publisher state |
 | 63 | 2026-12-12 | 02:42 CST | college-marketing-for-telehealth-brands | college marketing for telehealth brands | 1689 | prepared; live receipt in publisher state |
 | 64 | 2026-12-13 | 14:42 CST | college-marketing-for-micromobility-brands | college marketing for micromobility brands | 1696 | prepared; live receipt in publisher state |
+| 65 | 2026-12-15 | 02:50 CST | college-marketing-for-public-health-campaigns | college marketing for public health campaigns | 1698 | prepared; live receipt in publisher state |

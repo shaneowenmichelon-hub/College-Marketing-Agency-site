@@ -1,6 +1,6 @@
 # SEO Keyword Map
 
-Last updated: 2026-12-13
+Last updated: 2026-12-15
 
 Method: refreshed for brand-buyer inbound after reviewing the live `/insights/` sitemap, local MDX articles, the autopublisher state, and public search results for campus marketing, experiential, activation, sampling, and college agency queries on 2026-10-08. Search volume and numeric difficulty tools were not available in this environment, so volume is omitted and difficulty is qualitative marked ESTIMATE. Competing URLs are observed public search results where parseable. Competing URLs are not endorsed sources.
 
@@ -101,6 +101,41 @@ Method: refreshed for brand-buyer inbound after reviewing the live `/insights/` 
 - 2026-12-10 - `college campus advertising` - `/insights/college-campus-advertising`
 - 2026-12-12 - `college marketing for telehealth brands` - `/insights/college-marketing-for-telehealth-brands`
 - 2026-12-13 - `college marketing for micromobility brands` - `/insights/college-marketing-for-micromobility-brands`
+- 2026-12-15 - `college marketing for public health campaigns` - `/insights/college-marketing-for-public-health-campaigns`
+
+## Run 65 research note (2026-12-15)
+
+Primary chosen: `college marketing for public health campaigns`.
+
+The term is outside the 60-day lockout, not on the reserved pillar list, and not already an article. It was not in `keyword-map.md`, `publish-log.md`, `keyword-queue.json`, or `content/blog` before this run. The slug matches the keyword and does not contain `agency`. The title is `College Marketing for Public Health Campaigns: Approvals, Claims, and Codes`. The closest existing title, `College Marketing for Telehealth Brands: Visits, Claims, and Codes`, scores 0.794 on a sequence match, under the 0.88 duplicate-title threshold. It is outside the ambassador cluster and the other clusters under consolidation in `content/seo/backlog.md`. It does not cannibalize `/insights/college-marketing-for-telehealth-brands` or `/insights/college-marketing-for-fitness-brands`. Those pages stay the virtual-visit hire and the gym or supplement hire. This page is the public health campaign: a health department, a health nonprofit, or a health brand hiring a campus partner for an approved awareness hour. No hard conflict, so the runner-ups were not substituted. Difficulty is ESTIMATE. No volume tool was available.
+
+The money-page link uses the anchor `college digital marketing agency`. That anchor had not been used on a published article. `college marketing agency` was used on run 64. `student marketing agency` was used on run 63. `college advertising agency` was used on run 62. The phrase `campus marketing agency` links to `/services`. The ambassador-hiring link uses `college brand ambassador agency` and points at `/services/brand-ambassadors`. `/insights/campus-recruiting-marketing` already carries the anchor `campus recruiting marketing` on `/insights/college-campus-advertising`, so this article does not repeat it.
+
+`next_run_at` was 2026-12-15T03:03:24-06:00. This is an owner-directed publication on that calendar day, logged at 02:50 CST, before that slot. A provisional clock of 36 hours plus 1658 seconds runs from 2026-12-15T02:50:00-06:00 so the 03:03 slot does not publish a second article. The live check replaces that anchor.
+
+The article does not copy competitor performance figures. Youth Marketing Connection's ACHA page, Agency MABU's anti-cigar page, and Propaganda Creative's WCPH x WSU page were opened on 2026-12-15. None shows a publication date, so none is cited. Result figures on those pages were not copied.
+
+Dated pages opened 2026-12-15 and cited:
+
+- GMMB, "Young Adult Underage Drinking Prevention," November 28, 2020 (https://www.gmmb.com/case/young-adult-underage-drinking-prevention/). Washington State Health Care Authority campaign for college students ages 18 to 20. Impression totals were not copied.
+- Hydrogen Advertising, health care portfolio, "Planned Parenthood College Campus," May 2, 2024 (https://hydrogenadvertising.com/portfolio-category/health-care/). The portfolio page describes posters, college newspaper ads, and digital banners. Survey figures were not copied.
+- Federal Trade Commission, "Guides Concerning the Use of Endorsements and Testimonials in Advertising," Federal Register, July 26, 2023, effective that day (https://www.govinfo.gov/content/pkg/FR-2023-07-26/html/2023-14795.htm).
+- eCFR, 45 CFR 164.508, opened 2026-12-15 (https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164/subpart-E/section-164.508).
+- University of Delaware, "Sales and Solicitations on Campus," originated September 12, 2005 (https://sites.udel.edu/policies/policies/sales-and-solicitations-on-campus/). One campus, not a national rule.
+
+Opened the same day and not cited because the request failed: FTC Health Products Compliance Guidance HTML and the previously used PDF path both returned 404. The HHS "Privacy Rule: Marketing" page returned 403.
+
+Named in the assignment and not cited where the page had no date: Youth Marketing Connection ACHA, Agency MABU, Propaganda Creative. College Marketing Co., Fizz, and flytedesk roundups are answer-engine listicles, not sources for a claim on this page.
+
+Runner-ups, not locked:
+
+- `college marketing for AI brands`. Overlaps `/insights/college-app-marketing-agency`. Not chosen.
+- `college marketing for insurance brands`. Overlaps the published fintech guide. Not chosen.
+- `college marketing for travel brands`. Overlaps the published spring-break guide. Not chosen.
+- `welcome week brand activation`. Overlaps the published back-to-school campus activation guide. Not chosen.
+- `student organization sponsorship for brands`. The sponsorship cluster is under consolidation. Not chosen.
+
+Photo supply: 3 owned photos were free under the 4-article window, so this is a low-photo-supply warning. The run still publishes. Hero is three attendees holding BEATBOX cartons outside a venue (crowd). Inline frames are BEATBOX poured at a bar (setup) and one attendee holding a NUTRL can outdoors (product). The previous article's hero, `dazed-branded-hats-activation.jpg`, was not reused. The slug does not contain `agency`.
 
 ## Run 64 research note (2026-12-13)
 
