@@ -211,7 +211,9 @@ test("second CTR pass snippets name the brand buyer and move lastmod", () => {
     assert.equal(post.metaTitle, lead);
     assert.equal(
       post.dateModified,
-      slug === "university-activations" || slug === "campus-product-sampling-ideas"
+      slug === "college-tour-marketing"
+        ? "2026-12-16"
+        : slug === "university-activations" || slug === "campus-product-sampling-ideas"
         ? "2026-12-10"
         : slug === "on-campus-product-sampling"
         ? "2026-11-28"
@@ -314,7 +316,9 @@ test("second CTR pass snippets name the brand buyer and move lastmod", () => {
   for (const slug of Object.keys(expected)) {
     assert.equal(
       byLoc.get(`https://collegiateagency.com/insights/${slug}`).lastModified.toISOString(),
-      slug === "university-activations" || slug === "campus-product-sampling-ideas"
+      slug === "college-tour-marketing"
+        ? "2026-12-16T00:00:00.000Z"
+        : slug === "university-activations" || slug === "campus-product-sampling-ideas"
         ? "2026-12-10T00:00:00.000Z"
         : slug === "on-campus-product-sampling"
         ? "2026-11-28T00:00:00.000Z"
@@ -610,11 +614,11 @@ test("sitemap uses real dates and omits samples and duplicate insight URLs", () 
   assert.equal(byLoc.has("https://collegiateagency.com/work/nutrl-night-school-tour-product-placement"), true);
 
   const article = byLoc.get("https://collegiateagency.com/insights/college-marketing-agency");
-  assert.equal(article.lastModified.toISOString(), "2026-12-13T00:00:00.000Z");
+  assert.equal(article.lastModified.toISOString(), "2026-12-16T00:00:00.000Z");
   for (const slug of ["campus-influencers", "college-event-sponsorship"]) {
     assert.equal(
       byLoc.get(`https://collegiateagency.com/insights/${slug}`).lastModified.toISOString(),
-      "2026-11-18T00:00:00.000Z",
+      "2026-12-16T00:00:00.000Z",
       slug,
     );
   }

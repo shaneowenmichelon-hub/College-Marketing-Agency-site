@@ -75,6 +75,12 @@ export const STATIC_ROUTE_SOURCES: Record<string, readonly string[]> = {
   ],
   "/become-an-ambassador": ["src/app/become-an-ambassador/page.tsx", "src/components/forms/ApplyForm.tsx"],
   "/campus-marketing": ["src/app/campus-marketing/page.tsx", "src/lib/campus-markets.ts"],
+  "/llm-info": [
+    "src/app/llm-info/page.tsx",
+    "src/lib/llm-info.ts",
+    "src/site.config.ts",
+    "src/lib/content.ts",
+  ],
 };
 
 /** Newest `git log -1 --format=%cs` date of {@link STATIC_ROUTE_SOURCES}. */
@@ -92,4 +98,5 @@ export const STATIC_ROUTE_UPDATED: Record<string, string> = {
   "/contact": "2026-12-13",
   "/become-an-ambassador": "2026-10-20",
   "/campus-marketing": CAMPUS_MARKETING_UPDATED,
+  "/llm-info": "2026-12-16",
 };
