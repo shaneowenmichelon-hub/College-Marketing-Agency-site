@@ -91,6 +91,11 @@ export function Footer() {
                 </Link>
               </li>
               <li>
+                <Link href="/llm-info" className="text-[color:var(--muted-on-dark)] hover:text-white">
+                  Company facts
+                </Link>
+              </li>
+              <li>
                 <Link href="/contact" className="text-[color:var(--muted-on-dark)] hover:text-white">
                   Book a Call
                 </Link>

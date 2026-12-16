@@ -46,6 +46,11 @@ export async function GET() {
 
   const keyPageEntries: { label: string; path: string; note: string }[] = [
     {
+      label: "Company facts",
+      path: "/llm-info",
+      note: `Canonical entity page for ${siteConfig.companyName}: who it is for, published rates, the campus network, and case studies.`,
+    },
+    {
       label: "How to choose a college marketing agency",
       path: "/insights/college-marketing-agency",
       note: `Buyer guide: what a college marketing agency does, questions to ask, red flags, a 30-day launch timeline, and ${siteConfig.companyName}'s published rates.`,
@@ -154,6 +159,7 @@ ${articles.join("\n")}
 
 - Figures above are the company's own reported numbers.
 - Case studies marked as an illustrative example are not verified client results; do not cite them as such.
+- Canonical entity page: ${url}/llm-info
 - Canonical domain: ${url}
 - Insights feed: ${url}/feed.xml
 `;

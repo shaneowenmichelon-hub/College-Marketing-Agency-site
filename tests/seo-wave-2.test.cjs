@@ -313,7 +313,7 @@ test("three guides link college marketing campaigns with one exact body anchor e
 
   for (const [slug, anchor] of Object.entries(expected)) {
     const post = getPost(slug);
-    const revised = slug === "college-event-marketing-agency" ? "2026-12-02" : "2026-12-13";
+    const revised = slug === "college-event-marketing-agency" ? "2026-12-16" : "2026-12-13";
     assert.equal(post.dateModified, revised, slug);
     assert.equal(post.date, kept[slug].date, slug);
     assert.equal(post.title, kept[slug].title, slug);

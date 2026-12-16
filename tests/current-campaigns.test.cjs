@@ -138,7 +138,7 @@ test("the money page keeps one FAQPage, the same title and H1, and links the liv
   assert.equal(post.metaDescription, MONEY_META_DESCRIPTION);
   assert.equal(post.slug, "college-marketing-agency");
   assert.equal(post.date, "2026-07-29");
-  assert.equal(post.dateModified, "2026-12-13");
+  assert.equal(post.dateModified, "2026-12-16");
   assert.equal(post.author, "Shane Michelon");
   assert.deepEqual(
     post.faq.map((item) => item.question),
@@ -182,7 +182,7 @@ test("the money page keeps one FAQPage, the same title and H1, and links the liv
   assert.equal(STATIC_ROUTE_UPDATED["/work"], "2026-12-13");
   assert.equal(
     byLoc.get("https://collegiateagency.com/insights/college-marketing-agency").lastModified.toISOString(),
-    "2026-12-13T00:00:00.000Z",
+    "2026-12-16T00:00:00.000Z",
   );
   assert.equal(byLoc.has("https://collegiateagency.com/insights/topics/campus-marketing-strategy"), false);
   assert.equal(
