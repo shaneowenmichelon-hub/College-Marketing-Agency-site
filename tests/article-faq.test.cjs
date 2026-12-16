@@ -179,6 +179,7 @@ test("commercial articles render one FAQPage whose text matches the visible FAQ"
       "student-brand-reps",
       "college-brand-ambassador-program",
     ]);
+    const run66 = new Set(["college-nightlife-marketing"]);
     const run65 = new Set(["college-marketing-for-public-health-campaigns"]);
     const run64 = new Set(["college-marketing-for-micromobility-brands"]);
     const run63 = new Set(["college-marketing-for-telehealth-brands"]);
@@ -265,7 +266,7 @@ test("commercial articles render one FAQPage whose text matches the visible FAQ"
       "college-experiential-marketing-agency",
       "back-to-school-campus-activation",
     ]);
-    const revisedOn = slug === "college-sports-marketing-agency"
+    const revisedOn = slug === "college-sports-marketing-agency" || run66.has(slug)
       ? "2026-12-16"
       : run65.has(slug)
       ? "2026-12-15"

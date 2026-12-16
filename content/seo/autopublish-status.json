@@ -1,9 +1,9 @@
 {
-  "keyword": "college marketing for public health campaigns",
-  "next_run_at": "2026-12-16T15:28:48-06:00",
+  "keyword": "college nightlife marketing",
+  "next_run_at": "2026-12-18T02:59:36-06:00",
   "photo_supply": {
     "chosen": 3,
-    "detail": "3 owned photos are free under a 4-article rotation (low-photo-supply warning). Publishing continues. Preferred hero /images/blog/beatbox-trio-venue-activation.jpg.",
+    "detail": "3 owned photos are free under a 4-article rotation (low-photo-supply warning). Publishing continues. Preferred hero /images/blog/nutrl-bar-takeover.jpg.",
     "eligible": 3,
     "owned": 15,
     "warning": true,
@@ -11,10 +11,10 @@
   },
   "reason": "low-photo-supply",
   "retry_at": null,
-  "run_no": 65,
-  "schedule_repair": "Run 65 advanced the clock 36 hours plus 1658 seconds from the live check so a resumed routine does not burst a second article.",
+  "run_no": 66,
+  "schedule_repair": "Provisional clock until the live check. Last verified article is still run 65.",
   "skipped_keywords": [],
-  "slug": "college-marketing-for-public-health-campaigns",
-  "status": "ok",
-  "updated_at": "2026-12-15T03:01:10-06:00"
+  "slug": "college-nightlife-marketing",
+  "status": "prepared",
+  "updated_at": "2026-12-16T14:38:00-06:00"
 }

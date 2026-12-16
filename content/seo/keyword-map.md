@@ -1,6 +1,6 @@
 # SEO Keyword Map
 
-Last updated: 2026-12-15
+Last updated: 2026-12-16
 
 Method: refreshed for brand-buyer inbound after reviewing the live `/insights/` sitemap, local MDX articles, the autopublisher state, and public search results for campus marketing, experiential, activation, sampling, and college agency queries on 2026-10-08. Search volume and numeric difficulty tools were not available in this environment, so volume is omitted and difficulty is qualitative marked ESTIMATE. Competing URLs are observed public search results where parseable. Competing URLs are not endorsed sources.
 
@@ -102,6 +102,42 @@ Method: refreshed for brand-buyer inbound after reviewing the live `/insights/` 
 - 2026-12-12 - `college marketing for telehealth brands` - `/insights/college-marketing-for-telehealth-brands`
 - 2026-12-13 - `college marketing for micromobility brands` - `/insights/college-marketing-for-micromobility-brands`
 - 2026-12-15 - `college marketing for public health campaigns` - `/insights/college-marketing-for-public-health-campaigns`
+- 2026-12-16 - `college nightlife marketing` - `/insights/college-nightlife-marketing`
+
+## Run 66 research note (2026-12-16)
+
+Primary chosen: `college nightlife marketing`.
+
+The term is outside the 60-day lockout, not on the reserved pillar list, and not already an article. It was not in `keyword-map.md`, `publish-log.md`, `keyword-queue.json`, or `content/blog` before this run. The slug matches the keyword and does not contain `agency`. The title is `College Nightlife Marketing: Bars, Venues, and a 21+ Brief`. The closest existing title, `College Tailgate Marketing Agency: A Hiring Guide`, scores 0.561 on a sequence match, under the 0.88 duplicate-title threshold. It is outside the ambassador cluster and the other clusters under consolidation in `content/seo/backlog.md`. It does not cannibalize `/insights/college-marketing-for-beverage-brands`, `/insights/college-tour-marketing`, or `/insights/college-event-marketing-agency`. Those pages stay the can-count hire, the tour hire, and the staffed campus-hour hire. This page is the 21+ bar, venue, and nightlife-event hire. No hard conflict, so the runner-ups were not substituted. Difficulty is ESTIMATE. No volume tool was available.
+
+The money-page link uses the anchor `college advertising agency`. `college digital marketing agency` was used on run 65. `college marketing agency` was used on run 64. `student marketing agency` was used on run 63. `college advertising agency` was used on run 62, so this run returns to that anchor. The phrase `campus marketing agency` links to `/services`. The ambassador-hiring link uses `college brand ambassador agency` and points at `/services/brand-ambassadors`. `/insights/campus-recruiting-marketing` already carries the anchor `campus recruiting marketing` on `/insights/college-campus-advertising`, so this article does not repeat it.
+
+`next_run_at` was 2026-12-16T15:28:48-06:00. This is an owner-directed publication on that calendar day, logged at 14:38 CST, before that slot. A provisional clock of 36 hours plus 1296 seconds runs from 2026-12-16T14:38:00-06:00 so the 15:28 slot does not publish a second article. The live check replaces that anchor.
+
+The article does not copy competitor performance figures. The Fall 2026 Night School Tour case study was opened on 2026-12-16 and linked. Figures in the article are copied only as that page shows them: 13 shows from Aug 17 to Oct 10, 2026, 12 campus markets in 10 states, both brands stocked at the bar, 3,232,103 organic views across 91 Instagram posts and 16 TikTok videos, and 137 BeatBox units sold to 332 guests (0.41 per person) at Tree Haus in Dallas. The product-placement, Austin takeover, and Polymarket Night School pages were opened the same day and not cited, so their figures are not mixed into this page.
+
+Dated pages opened 2026-12-16 and cited:
+
+- The HYPE Agency, "Building Brand Connections: Highlights from the LDA (Legal Drinking Age) College Ambassador Program," December 12, 2024 (https://thehypeagency.com/12/12/building-brand-connections-highlights-from-the-lda-legal-drinking-age-college-ambassador-program/). Bar sampling for a legal-drinking-age program. Result totals were not copied.
+- GovInfo, 23 U.S.C. 158, National Minimum Drinking Age, U.S. Code 2023 edition (https://www.govinfo.gov/content/pkg/USCODE-2023-title23/html/USCODE-2023-title23-chap1-sec158.htm). Highway-fund rule on purchase and public possession under 21. It is not cited as an advertising permit or an identification-check statute.
+- eCFR, 27 CFR 7.233, malt beverage advertising mandatory statements, displayed as of December 14, 2026 (https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-7/subpart-N/section-7.233). Cited as a malt beverage rule only.
+- Federal Trade Commission, "Guides Concerning the Use of Endorsements and Testimonials in Advertising," Federal Register, July 26, 2023, effective that day (https://www.govinfo.gov/content/pkg/FR-2023-07-26/html/2023-14795.htm).
+- Collegiate Agency, "Night School Tour, Fall 2026: NÜTRL and BeatBox across 13 college-market shows," dated December 13, 2026 (https://collegiateagency.com/work/night-school-tour-fall-2026-nutrl-beatbox).
+
+Opened the same day and not cited because the page shows no publication date. Result figures were not copied:
+
+- Mainline, brands page (https://mainline.vip/brands).
+- Rockstarr Media, bar and nightlife promotions (https://rockstarrmedia.com/marketing/bar-nightlife-promotions).
+- The Campus Agency, Sazerac marketing case study (https://thecampusagency.com/sazerac-marketing-case-study/). The page describes a Fall 2024 program and does not show a publication date.
+
+Runner-ups, not locked:
+
+- `college marketing for dating app brands`. Overlaps `/insights/college-app-marketing-agency`. Not chosen.
+- `college marketing for eyewear brands`. Thin demand, and it overlaps the published fashion guide. Not chosen.
+- `college promo code marketing`. Overlaps `/insights/college-marketing-roi`. Not chosen.
+- `college marketing for prediction market brands`. State-by-state legal and age risk. Not chosen.
+
+Photo supply: 3 owned photos were free under the 4-article window, so this is a low-photo-supply warning. The run still publishes. Hero is a NUTRL bar setup with a bartender (setup). Inline frames are a BEATBOX carton held toward a stage and crowd (product) and one attendee holding a Bloom can at a nightlife event (crowd). The previous article's hero, `beatbox-trio-venue-activation.jpg`, was not reused. The slug does not contain `agency`.
 
 ## Run 65 research note (2026-12-15)
 

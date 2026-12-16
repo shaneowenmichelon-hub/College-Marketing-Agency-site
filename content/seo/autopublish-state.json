@@ -6,14 +6,14 @@
     "url": "https://collegiateagency.com/insights/college-marketing-for-public-health-campaigns",
     "word_count": 1698,
     "verified_at": "2026-12-15T03:01:10-06:00",
-    "note": "Run 65 public health campaigns guide. verified_at is the live check. The clock advanced 36 hours plus 1658 seconds from that check so a resumed routine does not burst a second article."
+    "note": "Run 65 remains the last verified article until the run 66 live check. The clock below is provisional so the 15:28 slot does not publish a second article."
   },
-  "next_run_at": "2026-12-16T15:28:48-06:00",
+  "next_run_at": "2026-12-18T02:59:36-06:00",
   "retry_at": null,
   "retry_count": 0,
   "retry_run_no": null,
-  "schedule_anchor": "2026-12-15T03:01:10-06:00",
-  "schedule_jitter_seconds": 1658,
+  "schedule_anchor": "2026-12-16T14:38:00-06:00",
+  "schedule_jitter_seconds": 1296,
   "schedule_policy": "36 elapsed hours + uniform integer 0..1800 seconds; first watchdog tick at/after eligibility",
-  "schedule_repair": "Run 65 advanced the clock 36 hours plus 1658 seconds from the live check so a resumed routine does not burst a second article."
+  "schedule_repair": "Run 66 provisional clock is 36 hours plus 1296 seconds from 2026-12-16T14:38:00-06:00, before the 15:28 slot, so a resumed routine does not burst a second article. The live check replaces this anchor."
 }
