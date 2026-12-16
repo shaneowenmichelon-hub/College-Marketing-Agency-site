@@ -6,7 +6,7 @@ Google Search Console, sc-domain:collegiateagency.com, web, final data Nov 16–
 
 The article gains one H2, "College sports event marketing: what brands actually buy", after the first section, plus a table of event types and two FAQs: "What is college sports event marketing?" and "How does university athletic marketing work for brands?". The visible FAQ and the single FAQPage JSON-LD use that same list. Title, meta title, meta description, H1, and slug are unchanged. `date` stays 2026-10-30. `dateModified` is 2026-12-16, so the article sitemap `lastmod` and Article JSON-LD `dateModified` are 2026-12-16. `/insights` follows the newest article revision to 2026-12-16. The article is not on a topic hub, so hub dates do not move. The article FAQ gate allows 6 questions on this slug only; other articles stay at 3 to 5. Static sitemap dates for `/`, `/services/events`, `/about`, and `/insights` move to 2026-12-14 because `src/lib/seo.ts` was committed that day and those routes list it as a source. The published `/insights` lastmod stays 2026-12-16, the newer article revision. No new statistic, client name, result, review, or price. The byline stays Shane Michelon, Founder. Inquiry stays the form. `content/seo/publish-log.md`, `content/seo/autopublish-state.json`, `content/seo/keyword-map.md`, and `scripts/collegiate_seo_autopublish.py` were not edited.
 
-Pull request: pending.
+Pull request: https://github.com/shaneowenmichelon-hub/College-Marketing-Agency-site/pull/123
 
 ## 2026-12-15 — Public health article live check
 
