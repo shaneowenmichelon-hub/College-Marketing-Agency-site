@@ -1,19 +1,19 @@
 {
   "last_success": {
-    "primary_keyword": "college marketing for public health campaigns",
-    "run_no": 65,
-    "slug": "college-marketing-for-public-health-campaigns",
-    "url": "https://collegiateagency.com/insights/college-marketing-for-public-health-campaigns",
-    "word_count": 1698,
-    "verified_at": "2026-12-15T03:01:10-06:00",
-    "note": "Run 65 remains the last verified article until the run 66 live check. The clock below is provisional so the 15:28 slot does not publish a second article."
+    "primary_keyword": "college nightlife marketing",
+    "run_no": 66,
+    "slug": "college-nightlife-marketing",
+    "url": "https://collegiateagency.com/insights/college-nightlife-marketing",
+    "word_count": 1691,
+    "verified_at": "2026-12-16T14:53:13-06:00",
+    "note": "Run 66 college nightlife marketing guide. verified_at is the live check. The clock advanced 36 hours plus 1296 seconds from that check so a resumed routine does not burst a second article."
   },
-  "next_run_at": "2026-12-18T02:59:36-06:00",
+  "next_run_at": "2026-12-18T03:14:49-06:00",
   "retry_at": null,
   "retry_count": 0,
   "retry_run_no": null,
-  "schedule_anchor": "2026-12-16T14:38:00-06:00",
+  "schedule_anchor": "2026-12-16T14:53:13-06:00",
   "schedule_jitter_seconds": 1296,
   "schedule_policy": "36 elapsed hours + uniform integer 0..1800 seconds; first watchdog tick at/after eligibility",
-  "schedule_repair": "Run 66 provisional clock is 36 hours plus 1296 seconds from 2026-12-16T14:38:00-06:00, before the 15:28 slot, so a resumed routine does not burst a second article. The live check replaces this anchor."
+  "schedule_repair": "Run 66 advanced the clock 36 hours plus 1296 seconds from the live check so a resumed routine does not burst a second article."
 }
