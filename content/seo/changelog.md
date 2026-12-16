@@ -1,5 +1,13 @@
 # SEO changelog
 
+## 2026-12-16 — College sports event marketing section
+
+Google Search Console, sc-domain:collegiateagency.com, web, final data Nov 16–Dec 13, 2026, pulled Dec 16, 2026 10:33 AM ET. `/insights/college-sports-marketing-agency` received impressions for "college sports event marketing" (56 impressions, average position 34.0, 0 clicks) and the page did not use the phrase "sports event" (0 occurrences). Related queries on that page, all 0 clicks: "university athletic marketing" 13 impressions, position 10.0; "collegiate sports marketing" 8 impressions, position 14.1; "college football marketing" 5 impressions, position 17.0; "college sports event management" 7 impressions, position 76. The last Google crawl of the URL before this edit was Nov 12, 2026.
+
+The article gains one H2, "College sports event marketing: what brands actually buy", after the first section, plus a table of event types and two FAQs: "What is college sports event marketing?" and "How does university athletic marketing work for brands?". The visible FAQ and the single FAQPage JSON-LD use that same list. Title, meta title, meta description, H1, and slug are unchanged. `date` stays 2026-10-30. `dateModified` is 2026-12-16, so the article sitemap `lastmod` and Article JSON-LD `dateModified` are 2026-12-16. `/insights` follows the newest article revision to 2026-12-16. The article is not on a topic hub, so hub dates do not move. The article FAQ gate allows 6 questions on this slug only; other articles stay at 3 to 5. Static sitemap dates for `/`, `/services/events`, `/about`, and `/insights` move to 2026-12-14 because `src/lib/seo.ts` was committed that day and those routes list it as a source. The published `/insights` lastmod stays 2026-12-16, the newer article revision. No new statistic, client name, result, review, or price. The byline stays Shane Michelon, Founder. Inquiry stays the form. `content/seo/publish-log.md`, `content/seo/autopublish-state.json`, `content/seo/keyword-map.md`, and `scripts/collegiate_seo_autopublish.py` were not edited.
+
+Pull request: https://github.com/shaneowenmichelon-hub/College-Marketing-Agency-site/pull/123
+
 ## 2026-12-15 — Public health article live check
 
 The live check for `/insights/college-marketing-for-public-health-campaigns` passed at 2026-12-15T03:01:10-06:00. Production deployment `dpl_AE4oXcEHmPZ7nrrNkpDF8oFawhXF` was ready on project college-marketing-agency-site. The article, sitemap URL, table, 21 body links, hero, and both inline images returned HTTP 200. `verified_at` is that live check. `next_run_at` is 2026-12-16T15:28:48-06:00, 36 hours plus 1658 seconds later. No article copy, photo, or price changed.

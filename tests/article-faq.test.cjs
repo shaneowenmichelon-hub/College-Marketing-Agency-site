@@ -105,7 +105,8 @@ test("commercial articles render one FAQPage whose text matches the visible FAQ"
   for (const slug of FAQ_SLUGS) {
     const post = getPost(slug);
     assert.ok(post?.faq, slug);
-    assert.ok(post.faq.length >= 3 && post.faq.length <= 5, slug);
+    const maxFaq = slug === "college-sports-marketing-agency" ? 6 : 5;
+    assert.ok(post.faq.length >= 3 && post.faq.length <= maxFaq, `${slug} ${post.faq.length}`);
     const buyerFaq = new Set([
       "college-marketing-agency",
       "campus-brand-activation-agency",
@@ -264,7 +265,9 @@ test("commercial articles render one FAQPage whose text matches the visible FAQ"
       "college-experiential-marketing-agency",
       "back-to-school-campus-activation",
     ]);
-    const revisedOn = run65.has(slug)
+    const revisedOn = slug === "college-sports-marketing-agency"
+      ? "2026-12-16"
+      : run65.has(slug)
       ? "2026-12-15"
       : run64.has(slug)
       ? "2026-12-13"
@@ -422,7 +425,7 @@ test("striking-distance articles render one FAQPage whose Q&A matches the visibl
   };
 
   const byLoc = new Map(sitemap().map((entry) => [entry.url, entry]));
-  assert.equal(byLoc.get("https://collegiateagency.com/insights").lastModified.toISOString(), "2026-12-15T00:00:00.000Z");
+  assert.equal(byLoc.get("https://collegiateagency.com/insights").lastModified.toISOString(), "2026-12-16T00:00:00.000Z");
   for (const [topic, stamp] of Object.entries(hubs)) {
     assert.equal(insightTopicLastModified(topic), stamp, topic);
     assert.equal(
@@ -542,7 +545,7 @@ test("next striking-distance articles render one FAQPage from the rewritten FAQ"
   };
 
   const byLoc = new Map(sitemap().map((entry) => [entry.url, entry]));
-  assert.equal(byLoc.get("https://collegiateagency.com/insights").lastModified.toISOString(), "2026-12-15T00:00:00.000Z");
+  assert.equal(byLoc.get("https://collegiateagency.com/insights").lastModified.toISOString(), "2026-12-16T00:00:00.000Z");
   for (const [topic, stamp] of Object.entries(hubs)) {
     assert.equal(insightTopicLastModified(topic), stamp, topic);
     assert.equal(
@@ -684,7 +687,7 @@ test("third striking-distance batch renders one FAQPage from the rewritten FAQ",
   };
 
   const byLoc = new Map(sitemap().map((entry) => [entry.url, entry]));
-  assert.equal(byLoc.get("https://collegiateagency.com/insights").lastModified.toISOString(), "2026-12-15T00:00:00.000Z");
+  assert.equal(byLoc.get("https://collegiateagency.com/insights").lastModified.toISOString(), "2026-12-16T00:00:00.000Z");
   assert.equal(
     byLoc.get("https://collegiateagency.com/services/events").lastModified.toISOString(),
     `${loadTs("lib/route-updated.ts").STATIC_ROUTE_UPDATED["/services/events"]}T00:00:00.000Z`,
