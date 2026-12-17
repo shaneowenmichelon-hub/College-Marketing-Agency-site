@@ -168,11 +168,16 @@ test("campus markets publish only cities with at least one activation", async ()
   assert.equal(urls.includes("https://collegiateagency.com/campus-marketing/tampa"), false);
   assert.equal(markets.CAMPUS_MARKETING_UPDATED, "2026-11-30");
   const byLoc = new Map(sitemap().map((entry) => [entry.url, entry]));
-  for (const url of [
-    "https://collegiateagency.com/campus-marketing",
-    ...PUBLISHED.map((slug) => `https://collegiateagency.com/campus-marketing/${slug}`),
-  ]) {
-    assert.equal(byLoc.get(url).lastModified.toISOString(), `${markets.CAMPUS_MARKETING_UPDATED}T00:00:00.000Z`, url);
+  assert.equal(
+    byLoc.get("https://collegiateagency.com/campus-marketing").lastModified.toISOString(),
+    "2026-12-17T00:00:00.000Z",
+  );
+  for (const slug of PUBLISHED) {
+    assert.equal(
+      byLoc.get(`https://collegiateagency.com/campus-marketing/${slug}`).lastModified.toISOString(),
+      `${markets.CAMPUS_MARKETING_UPDATED}T00:00:00.000Z`,
+      slug,
+    );
   }
 
   const money = getPost("college-marketing-agency");
@@ -310,6 +315,9 @@ test("campus markets publish only cities with at least one activation", async ()
   assert.equal(hubHtml.includes("/campus-marketing/tampa"), false);
   assert.equal(/campus network|Tulane|Ole Miss|UT Austin|Ohio State|Murda|Emo's/i.test(hubVisible), false);
   assert.match(hubHtml, /href="\/contact"/);
+  assert.match(hubHtml, /href="\/insights\/college-marketing-agency"/);
+  assert.match(hubHtml, />\s*college marketing agency\s*</);
+  assert.equal(/Tulane|\$/.test(hubVisible), false);
   const hubNodes = jsonLd(hubHtml);
   const hubTypes = hubNodes.flatMap((node) => (Array.isArray(node["@type"]) ? node["@type"] : [node["@type"]]));
   assert.ok(hubTypes.includes("CollectionPage"));

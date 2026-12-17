@@ -1,5 +1,3 @@
-import { CAMPUS_MARKETING_UPDATED } from "@/lib/campus-markets";
-
 /**
  * Last content-change date for each static sitemap route.
  *
@@ -91,12 +89,12 @@ export const STATIC_ROUTE_UPDATED: Record<string, string> = {
   "/services/brand-ambassadors": "2026-12-13",
   "/services/product-placement": "2026-12-12",
   "/pricing": "2026-12-12",
-  "/build-a-campaign": "2026-12-13",
-  "/work": "2026-12-13",
+  "/build-a-campaign": "2026-12-17",
+  "/work": "2026-12-17",
   "/about": "2026-12-14",
   "/insights": "2026-12-14",
-  "/contact": "2026-12-13",
+  "/contact": "2026-12-17",
   "/become-an-ambassador": "2026-10-20",
-  "/campus-marketing": CAMPUS_MARKETING_UPDATED,
+  "/campus-marketing": "2026-12-17",
   "/llm-info": "2026-12-16",
 };

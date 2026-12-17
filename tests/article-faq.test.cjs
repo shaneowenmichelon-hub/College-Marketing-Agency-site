@@ -271,6 +271,8 @@ test("commercial articles render one FAQPage whose text matches the visible FAQ"
       "campus-influencers",
       "university-activations",
       "college-marketing-strategy",
+      "hbcu-marketing-agency",
+      "greek-life-marketing-agency",
     ]);
     const aeoAudit = new Set([
       "college-marketing-agency",
@@ -728,7 +730,8 @@ test("third striking-distance batch renders one FAQPage from the rewritten FAQ",
   }
   assert.equal(getPost("gen-z-marketing").dateModified, "2026-11-28");
   assert.equal(getPost("gen-z-experiential-marketing").dateModified, "2026-11-18");
-  assert.equal(getPost("hbcu-marketing-agency").dateModified, "2026-11-25");
+  assert.equal(getPost("hbcu-marketing-agency").dateModified, "2026-12-17");
+  assert.equal(getPost("greek-life-marketing-agency").dateModified, "2026-12-17");
   assert.equal(getPost("campus-product-sampling-agency").dateModified, "2026-11-11");
 
   for (const [slug, patterns] of Object.entries(slugs)) {

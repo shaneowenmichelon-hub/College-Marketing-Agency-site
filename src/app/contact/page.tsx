@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import dynamic from "next/dynamic";
 import { Mail, MapPin } from "lucide-react";
 import { clients, formatOfficeAddress, siteConfig, sitePhotos } from "@/site.config";
@@ -157,6 +158,13 @@ export default function ContactPage() {
 
     <Section tone="light">
       <CopyBlocks blocks={contactBody()} />
+      <p className="mt-6 max-w-3xl text-base leading-relaxed text-[color:var(--muted-on-light)]">
+        A brand still comparing partners can read the{" "}
+        <Link href="/insights/college-marketing-agency" className="font-semibold text-accent underline decoration-accent/30 underline-offset-2">
+          college marketing agency
+        </Link>{" "}
+        guide, then send the schools and the goal on this form.
+      </p>
     </Section>
 
     <Section id="faq" tone="muted" className="scroll-mt-24">
