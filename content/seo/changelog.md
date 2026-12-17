@@ -1,5 +1,41 @@
 # SEO changelog
 
+## 2026-12-17 — Head-term links and two mid-tier articles
+
+Google Search Console, sc-domain:collegiateagency.com, web, final data Dec 9–15 2026. `/work` had 55 impressions for "college marketing agency" at average position 49.5. `/campus-marketing` was position 93 on 8 impressions, and `/contact` was position 94.4 on 5 impressions.
+
+`/insights/college-marketing-agency` was position 14.4 on 16 impressions for the same query.
+
+`/work` already linked that guide once, with the anchor "college marketing agency". That sentence now sits in the opening copy, before the service blurbs, and it is still the only link from `/work` to that page. Titles, the H1, the meta description, and the case-study figures are unchanged.
+
+`/contact` gains one sentence after the body copy, with the same anchor. The form stays the only inquiry path. No calendar link was added.
+
+`/campus-marketing` gains one sentence under the hub intro with that anchor. City page titles, H1s, copy, and dates stay 2026-11-30. No results, dollar figures, or Tulane were added.
+
+## 2026-12-17 — Sitemap dates for the shared copy file
+
+`/work`, `/contact`, and `/build-a-campaign` sitemap dates move to 2026-12-17 because `src/lib/indexable-pages.ts` changed. `/build-a-campaign` copy did not change. The hub sitemap date moves to 2026-12-17 because `src/app/campus-marketing/page.tsx` changed.
+
+City `dateModified` stays `CAMPUS_MARKETING_UPDATED`, 2026-11-30.
+
+## 2026-12-17 — HBCU and Greek life article structure
+
+Page totals, same property, web, final data. `/insights/hbcu-marketing-agency` moved from position 11.5 on Dec 2–8 (58 impressions, 1 click) to 17.2 on Dec 9–15 (114 impressions, 0 clicks). `/insights/greek-life-marketing-agency` moved from position 10.0 on Dec 2–8 (91 impressions, 2 clicks) to 14.6 on Dec 9–15 (82 impressions, 3 clicks).
+
+Dylan audit_article the same day scored HBCU 93 and Greek life 83. Both failed paragraphs over 3 sentences. Greek life also had 5 paragraphs after "What alcohol and sponsorship rules apply?".
+
+The Greek life meta description stayed at 135 characters. Titles, meta titles, meta descriptions, H1s, and FAQs were not edited.
+
+Each article now opens with a direct answer of 40 words or fewer. Paragraphs over 3 sentences were split. New headings keep runs at 4 paragraphs or fewer.
+
+`date` is unchanged. `dateModified` is 2026-12-17. Neither article is on a topic hub.
+
+HBCU links the guide with "college marketing agency" in the second paragraph. It also links the Fall 2026 Night School Tour, and the only tour figure used is the Oct 13 recap line already on that page: 13 shows from Aug 17 to Oct 10, 2026, across 12 campus markets in 10 states. The sentence says that write-up is not an HBCU date.
+
+Greek life links the guide with "campus marketing agency" in the second paragraph. The NÜTRL Night School Tour product-placement link stays. The new sentence uses only figures already on that page: 350 venue case buys, 75 additional cases through local organization partners, roughly 5M social insights, and an estimated $175,000 in paid media value on a $50,000 sponsorship.
+
+No new statistic, client, or price. Canonical rates stay $150 per ambassador per month, including 2 dedicated social posts, $1,500 per sorority (chapter), and event packages from $500 to $500,000. `content/seo/publish-log.md`, `content/seo/autopublish-state.json`, `content/seo/keyword-map.md`, and `scripts/collegiate_seo_autopublish.py` were not edited.
+
 ## 2026-12-17 — Answer-first openings on four insight articles
 
 Google Search Console, sc-domain:collegiateagency.com, web, Nov 17–Dec 16 2026, pulled Dec 17, 2026 9:07 AM ET. Dylan audit_article the same morning scored four articles and failed each one for paragraphs over 3 sentences and for runs of more than 4 paragraphs without a heading.

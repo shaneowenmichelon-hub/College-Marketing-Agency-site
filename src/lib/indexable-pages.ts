@@ -82,13 +82,21 @@ export function workIntro(): CopyBlock[] {
         text: ". The case studies above are the published write-ups for three client campaigns: the Fall 2026 Night School Tour with NÜTRL and BeatBox, a BeatBox bar takeover in Austin, and Polymarket's Night School promo codes.",
       },
     ]),
+    p([
+      { text: "A brand still deciding who to hire can read how to choose a " },
+      { text: "college marketing agency", href: "/insights/college-marketing-agency" },
+      { text: "." },
+    ]),
     h2("What these campaigns cover"),
     p([
       { text: `${siteConfig.services.find((item) => item.slug === "events")?.label ?? "Events"}: ${serviceBlurb("events")} ` },
       { text: "Brand ambassadors", href: "/services/brand-ambassadors" },
       { text: `: ${serviceBlurb("brand-ambassadors")} ` },
       { text: "Product placement", href: "/services/product-placement" },
-      { text: `: ${serviceBlurb("product-placement")} Published rates are on the ` },
+      { text: `: ${serviceBlurb("product-placement")}` },
+    ]),
+    p([
+      { text: "Published rates are on the " },
       { text: "pricing page", href: "/pricing" },
       { text: ". The " },
       { text: "about page", href: "/about" },
@@ -102,8 +110,6 @@ export function workIntro(): CopyBlock[] {
       { text: "build a campaign", href: "/build-a-campaign" },
       { text: " or " },
       { text: "contact Collegiate Agency", href: "/contact" },
-      { text: ". A brand still deciding who to hire can read how to choose a " },
-      { text: "college marketing agency", href: "/insights/college-marketing-agency" },
       { text: "." },
     ]),
   ];

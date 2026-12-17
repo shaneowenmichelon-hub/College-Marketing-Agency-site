@@ -37,6 +37,16 @@ export default function CampusMarketingPage() {
         <p className="mt-8 max-w-3xl text-base leading-relaxed text-[color:var(--muted-on-light)] sm:text-lg">
           {hubIntro()}
         </p>
+        <p className="mt-4 max-w-3xl text-base leading-relaxed text-[color:var(--muted-on-light)] sm:text-lg">
+          A brand comparing partners can start with the{" "}
+          <Link
+            href="/insights/college-marketing-agency"
+            className="font-semibold text-accent underline decoration-accent/30 underline-offset-2"
+          >
+            college marketing agency
+          </Link>{" "}
+          guide, then open a city for the activations already run there.
+        </p>
         <ul className="mt-10 grid gap-4 sm:grid-cols-2">
           {markets.map((market) => (
             <li key={market.slug}>

@@ -256,6 +256,8 @@ test("the three pages render the copy in server components and keep the forms", 
   assert.match(contact, /description: CONTACT_DESCRIPTION/);
   assert.match(contact, /<CopyBlocks blocks=\{\[contactLead\(\)\]\}/);
   assert.match(contact, /<CopyBlocks blocks=\{contactBody\(\)\}/);
+  assert.match(contact, /href="\/insights\/college-marketing-agency"/);
+  assert.match(contact, /college marketing agency/);
   assert.match(contact, /<FaqPageJsonLd items=\{faqs\} path="\/contact" \/>/);
   assert.match(contact, /<ServiceFaq items=\{faqs\} \/>/);
   assert.match(contact, /<BreadcrumbJsonLd/);
