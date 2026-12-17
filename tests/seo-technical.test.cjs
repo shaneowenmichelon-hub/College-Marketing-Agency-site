@@ -222,7 +222,7 @@ test("second CTR pass snippets name the brand buyer and move lastmod", () => {
         : slug === "on-campus-product-sampling"
         ? "2026-11-28"
         : slug === "campus-field-marketing-agency"
-        ? "2026-11-25"
+        ? "2026-12-17"
         : slug === "student-housing-marketing-agency"
         ? "2026-11-23"
         : campusInfluencerAnchors.has(slug)
@@ -331,7 +331,7 @@ test("second CTR pass snippets name the brand buyer and move lastmod", () => {
         : slug === "on-campus-product-sampling"
         ? "2026-11-28T00:00:00.000Z"
         : slug === "campus-field-marketing-agency"
-        ? "2026-11-25T00:00:00.000Z"
+        ? "2026-12-17T00:00:00.000Z"
         : slug === "student-housing-marketing-agency"
         ? "2026-11-23T00:00:00.000Z"
         : campusInfluencerAnchors.has(slug)
