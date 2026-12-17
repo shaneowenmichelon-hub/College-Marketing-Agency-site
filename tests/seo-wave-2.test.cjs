@@ -316,7 +316,7 @@ test("three guides link college marketing campaigns with one exact body anchor e
     const revised =
       slug === "college-event-marketing-agency"
         ? "2026-12-16"
-        : slug === "college-marketing-strategy"
+        : slug === "college-marketing-strategy" || slug === "how-to-market-to-college-students"
           ? "2026-12-17"
           : "2026-12-13";
     assert.equal(post.dateModified, revised, slug);

@@ -275,6 +275,8 @@ test("commercial articles render one FAQPage whose text matches the visible FAQ"
       "hbcu-marketing-agency",
       "greek-life-marketing-agency",
       "college-brand-ambassador-program",
+      "campus-field-marketing-agency",
+      "how-to-market-to-college-students",
     ]);
     const aeoAudit = new Set([
       "college-marketing-agency",
@@ -597,7 +599,7 @@ test("next striking-distance articles render one FAQPage from the rewritten FAQ"
     const revised = slug === "college-experiential-marketing-agency"
       ? "2026-12-13"
       : slug === "campus-field-marketing-agency"
-      ? "2026-11-25"
+      ? "2026-12-17"
       : slug === "campus-brand-activation-agency"
       ? "2026-12-17"
       : slug === "student-housing-marketing-agency"
