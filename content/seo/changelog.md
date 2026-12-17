@@ -1,5 +1,27 @@
 # SEO changelog
 
+## 2026-12-17 — Answer-first openings on four insight articles
+
+Google Search Console, sc-domain:collegiateagency.com, web, Nov 17–Dec 16 2026, pulled Dec 17, 2026 9:07 AM ET. Dylan audit_article the same morning scored four articles and failed each one for paragraphs over 3 sentences and for runs of more than 4 paragraphs without a heading.
+
+`/insights/campus-brand-activation-agency` scored 83. 10 of 36 paragraphs were over 3 sentences, and 10 paragraphs ran after the H1. The page had 159 impressions, 0 clicks, average position 12.9. Top queries: "campus activations", "on-campus activation", "campus activation", "campus brand activation", and "where to hire a brand activation agency that specializes in universities and colleges?".
+
+`/insights/campus-influencers` scored 87. 5 of 43 paragraphs were over 3 sentences, with 6 long runs, including 11 paragraphs after the H1. Top queries: "campus influencer", "campus influencers", "campus brand influencer", and "campus creators".
+
+`/insights/university-activations` scored 87. 7 of 40 paragraphs were over 3 sentences, with 4 long runs. Top queries: "campus activations", "student activations", and "who offers experiential brand activation for universities?".
+
+`/insights/college-marketing-strategy` scored 80. 11 of 36 paragraphs were over 3 sentences, with 4 long runs. Top queries: "college marketing strategies", "campus marketing", and "college student marketing".
+
+Each article now opens with a direct answer in the first body paragraph, 40 words or fewer, and the excerpt under the H1 is answer-first too. Titles, meta titles, meta descriptions, H1s, slugs, short answers, and FAQ entries are unchanged. `date` is unchanged. `dateModified` is 2026-12-17, so those four sitemap `lastmod` values and Article JSON-LD `dateModified` values are 2026-12-17.
+
+Paragraphs over 3 sentences were split on sentence boundaries. New question headings break runs so no more than 4 paragraphs sit between headings. Campus brand activation had 10 paragraphs split and 6 headings added. Campus influencers had 5 paragraphs split and 7 headings added. University activations had 7 paragraphs split and 6 headings added. College marketing strategy had 11 paragraphs split and 7 headings added.
+
+Case-study links, with no new figures: campus brand activation links the BeatBox Austin takeover at CAMP on West. University activations links the Fall 2026 Night School Tour. College marketing strategy links the Polymarket Night School promo codes. Campus influencers already linked the NÜTRL Night School Tour product placement, and that link stays. Existing internal links stay.
+
+The byline, the short-answer label, and the photo credit render as divs so a paragraph-run check does not count them as prose. `/insights` follows the newest article revision to 2026-12-17. `/insights/topics/campus-events-and-activations` and `/insights/topics/student-influencers` follow the same rule to 2026-12-17. Their titles, copy, and FAQs were not edited. College marketing strategy is not on a topic hub.
+
+No new statistic, client, result, review, or price. The byline stays Shane Michelon, Founder. Inquiry stays the form. `content/seo/publish-log.md`, `content/seo/autopublish-state.json`, `content/seo/keyword-map.md`, and `scripts/collegiate_seo_autopublish.py` were not edited.
+
 ## 2026-12-16 — Canonical entity page and case-study links
 
 `/llm-info` is the canonical entity page. Rates, the office address, the campus list, the network figures, and the four case-study counts are read from `src/site.config.ts` and `src/lib/content.ts`, the same sources as `/pricing` and `/work`. The published rates on that page are $150 per ambassador per month with 2 dedicated social posts, $1,500 per sorority (chapter), and event packages from $500 to $500,000. Anything else is quoted per campaign. The page names founder Shane Michelon, the New York office, and `shane@zmmevents.com`. It does not publish a phone number or a calendar link. Inquiry stays the form at `/contact`. The footer links the page. The sitemap lists it. `llms.txt` links it as the canonical entity page.
