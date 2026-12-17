@@ -207,6 +207,13 @@ test("field marketing yields the head term and the how-to guide answers its quer
   }
 
   const fieldEarly = field.body.slice(0, field.body.findIndex((block) => block.type === "h2"));
+  const introParagraphs = [];
+  for (const block of fieldEarly) {
+    if (block.type === "h2" || block.type === "h3") break;
+    if (block.type === "p") introParagraphs.push(block);
+  }
+  assert.ok(introParagraphs.length <= 3, `field intro body paragraphs ${introParagraphs.length}`);
+  assert.ok(fieldEarly.some((block) => block.type === "h3" && block.text === "When the brief is bigger than a field pilot"));
   const fieldEarlyHtml = fieldEarly.filter((block) => block.type === "p").map((block) => block.html).join("\n");
   assert.match(fieldEarlyHtml, /<a href="\/insights\/college-marketing-agency">campus marketing agency<\/a>/);
   const fieldBody = fieldParagraphs.map((block) => block.html).join("\n");

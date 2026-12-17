@@ -18,6 +18,8 @@ The field-marketing article links the BeatBox Austin takeover at CAMP on West. T
 
 No new statistic, client, result, review, or price. The byline stays Shane Michelon, Founder. Inquiry stays the form. `content/seo/publish-log.md`, `content/seo/autopublish-state.json`, `content/seo/keyword-map.md`, and `scripts/collegiate_seo_autopublish.py` were not edited.
 
+Follow-up the same day: an H3, "When the brief is bigger than a field pilot", breaks the five-paragraph run after the H1 on `/insights/campus-field-marketing-agency`. Title, H1, meta, slug, and `dateModified` stay unchanged.
+
 ## 2026-12-17 — College brand ambassador program ranking defense
 
 Google Search Console, sc-domain:collegiateagency.com, web, pulled Dec 17, 2026 11:51 AM ET. `/insights/college-brand-ambassador-program` slipped from average position 7.3 (Oct 21-Nov 17) to 34.3 (Nov 18-Dec 15). `/insights/topics/brand-ambassador-programs` already 308-redirects to this article. Google still ranks the hub for "college ambassador programs" (163 impressions, position 14.9) and "brand ambassador program agency" (39 impressions, position 15.3). On the article, "brand ambassador program agency" was position 36.6, and "college brand ambassador programs" and "college ambassador programs" were about positions 39-62.
