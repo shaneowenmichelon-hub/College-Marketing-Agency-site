@@ -9,6 +9,9 @@ import { siteConfig } from "@/site.config";
  *
  * When `dateModified` is later than `date`, the updated line uses that same
  * ISO value as Article JSON-LD `dateModified`.
+ *
+ * Name, title, and date are divs. A paragraph-run check treats every `<p>`
+ * between headings as prose, and the byline is not a paragraph of the article.
  */
 export function ArticleByline({
   author,
@@ -37,7 +40,7 @@ export function ArticleByline({
     <div className="mt-4 text-sm">
       {showAuthor ? (
         <>
-          <p className={`font-medium ${nameClass}`}>
+          <div className={`font-medium ${nameClass}`}>
             By{" "}
             {resolved.linkedIn ? (
               <a href={resolved.linkedIn} rel="author noopener" target="_blank" className={linkClass}>
@@ -46,16 +49,16 @@ export function ArticleByline({
             ) : (
               resolved.name
             )}
-          </p>
+          </div>
           {resolved.jobTitle ? (
-            <p className={`mt-1 font-normal ${mutedClass}`}>
+            <div className={`mt-1 font-normal ${mutedClass}`}>
               {resolved.jobTitle}, {siteConfig.companyName}
-            </p>
+            </div>
           ) : null}
         </>
       ) : null}
       {date ? (
-        <p className={`${showAuthor ? "mt-2" : ""} font-normal ${mutedClass}`}>
+        <div className={`${showAuthor ? "mt-2" : ""} font-normal ${mutedClass}`}>
           <time dateTime={date}>{formatDate(date)}</time>
           {showUpdated ? (
             <>
@@ -63,7 +66,7 @@ export function ArticleByline({
               <time dateTime={dateModified}>{`Updated ${formatDate(dateModified!)}`}</time>
             </>
           ) : null}
-        </p>
+        </div>
       ) : null}
     </div>
   );
