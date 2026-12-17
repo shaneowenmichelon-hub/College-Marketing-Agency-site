@@ -1,5 +1,23 @@
 # SEO changelog
 
+## 2026-12-17 — College brand ambassador program ranking defense
+
+Google Search Console, sc-domain:collegiateagency.com, web, pulled Dec 17, 2026 11:51 AM ET. `/insights/college-brand-ambassador-program` slipped from average position 7.3 (Oct 21-Nov 17) to 34.3 (Nov 18-Dec 15). `/insights/topics/brand-ambassador-programs` already 308-redirects to this article. Google still ranks the hub for "college ambassador programs" (163 impressions, position 14.9) and "brand ambassador program agency" (39 impressions, position 15.3). On the article, "brand ambassador program agency" was position 36.6, and "college brand ambassador programs" and "college ambassador programs" were about positions 39-62.
+
+Dylan audit_article on Dec 17, 2026, about 1:10 PM ET, scored the article 93. The only fail was paragraph_length: 11 of 26 paragraphs were longer than 3 sentences.
+
+The first body paragraph is now a direct answer of 40 words or fewer. It uses "college brand ambassador program" and "college ambassador programs". The next sentence says this guide also covers the former brand ambassador programs hub. Paragraphs longer than 3 sentences were split on sentence boundaries, and the original sentences stay. H3 subheads keep every run at 4 paragraphs or fewer. Title, meta title, meta description, H1, and slug are unchanged. `date` stays 2026-08-24. `dateModified` is 2026-12-17, so the article sitemap `lastmod` and Article JSON-LD `dateModified` are 2026-12-17. `/insights` was already 2026-12-17. The article is not on a remaining topic hub.
+
+A new H2, "When to hire a brand ambassador program agency", says what an agency handles (recruiting, roster management, proof-of-work, payouts, and reporting) and what stays in-house. Rates are the published ones: $150 / ambassador / month, including 2 dedicated social posts (flyers or videos) with links and brand tags, with localized paid media and product placement as add-ons, and product placement at $1,500 per sorority (chapter). The section links "campus marketing agency" to `/insights/college-marketing-agency` and links `/services/brand-ambassadors` with the anchor "brand ambassador recruiting and roster management". It also links `/work/nutrl-night-school-tour-product-placement`. The only figures in that sentence are the ones on that case study: venues purchased 350 cases, another 75 cases went to local organizations that partnered on the tour, and the campaign received roughly 5 million social insights across tour socials and ambassador posts.
+
+Two FAQ questions were added: "What does a brand ambassador program agency do?" and "What are college ambassador programs for brands?". "What are paid college ambassador programs?" stays. The visible FAQ and the single FAQPage JSON-LD use that same list of 7 questions. The article FAQ cap for this slug is 7. Other articles stay at their existing caps.
+
+`/insights/student-ambassador-marketing` already linked this article with the anchor "college brand ambassador program", so that sentence was left as written. `/insights/college-brand-ambassadors` now uses the anchor "college ambassador programs" in the existing campus-comparison sentence. No other copy on those two pages changed, and their `dateModified` stays 2026-11-22.
+
+Article bodies can now include an H3. `src/lib/content.ts` is a source for `/llm-info`, so that route's sitemap `lastmod` is 2026-12-17. The `/llm-info` copy is unchanged. `/work` was already 2026-12-17.
+
+No new statistic, client, result, review, or price. The byline stays Shane Michelon, Founder. Inquiry stays the form. `content/seo/publish-log.md`, `content/seo/autopublish-state.json`, `content/seo/keyword-map.md`, and `scripts/collegiate_seo_autopublish.py` were not edited.
+
 ## 2026-12-17 — Head-term links and two mid-tier articles
 
 Google Search Console, sc-domain:collegiateagency.com, web, final data Dec 9–15 2026. `/work` had 55 impressions for "college marketing agency" at average position 49.5. `/campus-marketing` was position 93 on 8 impressions, and `/contact` was position 94.4 on 5 impressions.

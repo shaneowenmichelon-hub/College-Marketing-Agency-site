@@ -159,6 +159,13 @@ export default async function CaseStudyPage({ params }: { params: Params }) {
                       </h2>
                     );
                   }
+                  if (block.type === "h3") {
+                    return (
+                      <h3 key={i} className="pt-2 font-display text-xl font-bold leading-tight text-ink">
+                        {block.text}
+                      </h3>
+                    );
+                  }
                   if (block.type === "p") {
                     return (
                       <p
