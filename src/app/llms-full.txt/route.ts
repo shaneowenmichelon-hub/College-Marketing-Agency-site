@@ -28,6 +28,7 @@ function plainHtml(html: string): string {
 
 function blockText(block: ArticleBlock): string {
   if (block.type === "h2") return `## ${block.text}`;
+  if (block.type === "h3") return `### ${block.text}`;
   if (block.type === "p") return plainHtml(block.html);
   if (block.type === "ul" || block.type === "ol") {
     return block.items.map((item) => `- ${plainHtml(item)}`).join("\n");

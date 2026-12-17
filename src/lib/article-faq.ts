@@ -32,7 +32,8 @@ export function articleFaqSchemaItems(faqs: ArticleFaq[]): ArticleFaq[] {
 /** Fail the build if a published article FAQ drifts out of the quotable range. */
 export function assertArticleFaqs(slug: string, faqs: ArticleFaq[] | undefined): void {
   if (!faqs?.length) return;
-  const maxQuestions = slug === "college-sports-marketing-agency" ? 6 : 5;
+  const maxQuestions =
+    slug === "college-brand-ambassador-program" ? 7 : slug === "college-sports-marketing-agency" ? 6 : 5;
   if (faqs.length < 3 || faqs.length > maxQuestions) {
     throw new Error(`${slug} FAQ must include 3 to ${maxQuestions} questions`);
   }

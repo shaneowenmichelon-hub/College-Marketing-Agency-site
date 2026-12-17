@@ -211,7 +211,9 @@ test("second CTR pass snippets name the brand buyer and move lastmod", () => {
     assert.equal(post.metaTitle, lead);
     assert.equal(
       post.dateModified,
-      slug === "college-tour-marketing"
+      slug === "college-brand-ambassador-program"
+        ? "2026-12-17"
+        : slug === "college-tour-marketing"
         ? "2026-12-16"
         : slug === "university-activations"
         ? "2026-12-17"
@@ -318,7 +320,9 @@ test("second CTR pass snippets name the brand buyer and move lastmod", () => {
   for (const slug of Object.keys(expected)) {
     assert.equal(
       byLoc.get(`https://collegiateagency.com/insights/${slug}`).lastModified.toISOString(),
-      slug === "college-tour-marketing"
+      slug === "college-brand-ambassador-program"
+        ? "2026-12-17T00:00:00.000Z"
+        : slug === "college-tour-marketing"
         ? "2026-12-16T00:00:00.000Z"
         : slug === "university-activations"
         ? "2026-12-17T00:00:00.000Z"

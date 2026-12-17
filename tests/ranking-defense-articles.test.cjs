@@ -109,3 +109,68 @@ test("slipped mid-tier articles stay answer-first and point at the guide and a c
     assert.equal(body.includes("Tulane"), false, slug);
   }
 });
+
+test("college brand ambassador program owns the query family", () => {
+  const { getPost } = load(resolveSrc(path.join(__dirname, "../src/lib/content")));
+  const post = getPost("college-brand-ambassador-program");
+  assert.equal(post.title, "How to Build a College Brand Ambassador Program That Delivers");
+  assert.equal(post.metaTitle, "College Brand Ambassador Program");
+  assert.equal(
+    post.metaDescription,
+    "Build a college brand ambassador program brands hire for: clear roles, recruiting, training, proof of work, pay, and reporting they can trust.",
+  );
+  assert.equal(post.date, "2026-08-24");
+  assert.equal(post.dateModified, "2026-12-17");
+
+  const paragraphs = post.body.filter((block) => block.type === "p");
+  const opening = plain(paragraphs[0].html);
+  assert.ok(words(opening).length <= 40, `opening has ${words(opening).length} words`);
+  assert.match(opening, /college brand ambassador program/);
+  assert.match(opening, /college ambassador programs/);
+  assert.match(plain(paragraphs[1].html), /former brand ambassador programs hub/);
+
+  let run = 0;
+  for (const block of post.body) {
+    if (block.type === "h2" || block.type === "h3") {
+      run = 0;
+      continue;
+    }
+    if (block.type !== "p") continue;
+    run += 1;
+    const count = sentenceCount(plain(block.html));
+    assert.ok(count <= 3, `paragraph has ${count} sentences: ${plain(block.html).slice(0, 90)}`);
+    assert.ok(run <= 4, `run of ${run} paragraphs`);
+  }
+
+  const h2s = post.body.filter((block) => block.type === "h2").map((block) => block.text);
+  assert.ok(h2s.includes("When to hire a brand ambassador program agency"));
+
+  const body = paragraphs.map((block) => block.html).join("\n");
+  assert.match(body, /<a href="\/insights\/college-marketing-agency">campus marketing agency<\/a>/);
+  assert.match(body, /<a href="\/services\/brand-ambassadors">brand ambassador recruiting and roster management<\/a>/);
+  assert.match(body, /<a href="\/work\/nutrl-night-school-tour-product-placement">/);
+  assert.match(body, /350 cases/);
+  assert.match(body, /75 cases/);
+  assert.match(body, /roughly 5 million social insights/);
+  assert.match(body, /\$150 \/ ambassador \/ month/);
+  assert.match(body, /\$1,500 per sorority \(chapter\)/);
+  assert.equal(body.includes("$2,500"), false);
+
+  const questions = post.faq.map((item) => item.question);
+  assert.equal(questions.length, 7);
+  assert.ok(questions.includes("What does a brand ambassador program agency do?"));
+  assert.ok(questions.includes("What are college ambassador programs for brands?"));
+  assert.ok(questions.includes("What are paid college ambassador programs?"));
+
+  function anchors(slug) {
+    return getPost(slug)
+      .body.filter((block) => block.type === "p")
+      .flatMap((block) => [...block.html.matchAll(/<a href="([^"]+)">([^<]+)<\/a>/g)])
+      .filter((match) => match[1] === "/insights/college-brand-ambassador-program")
+      .map((match) => match[2]);
+  }
+  assert.deepEqual(anchors("college-brand-ambassadors"), ["college ambassador programs"]);
+  assert.deepEqual(anchors("student-ambassador-marketing"), ["college brand ambassador program"]);
+  assert.equal(getPost("college-brand-ambassadors").dateModified, "2026-11-22");
+  assert.equal(getPost("student-ambassador-marketing").dateModified, "2026-11-22");
+});

@@ -121,6 +121,8 @@ function Block({ block }: { block: ArticleBlock }) {
   switch (block.type) {
     case "h2":
       return <h2 className="font-display text-2xl font-bold text-ink">{block.text}</h2>;
+    case "h3":
+      return <h3 className="font-display text-xl font-bold text-ink">{block.text}</h3>;
     case "p":
       return <p dangerouslySetInnerHTML={{ __html: block.html }} />;
     case "ul":

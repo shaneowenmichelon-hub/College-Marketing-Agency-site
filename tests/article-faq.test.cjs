@@ -105,7 +105,8 @@ test("commercial articles render one FAQPage whose text matches the visible FAQ"
   for (const slug of FAQ_SLUGS) {
     const post = getPost(slug);
     assert.ok(post?.faq, slug);
-    const maxFaq = slug === "college-sports-marketing-agency" ? 6 : 5;
+    const maxFaq =
+      slug === "college-brand-ambassador-program" ? 7 : slug === "college-sports-marketing-agency" ? 6 : 5;
     assert.ok(post.faq.length >= 3 && post.faq.length <= maxFaq, `${slug} ${post.faq.length}`);
     const buyerFaq = new Set([
       "college-marketing-agency",
@@ -273,6 +274,7 @@ test("commercial articles render one FAQPage whose text matches the visible FAQ"
       "college-marketing-strategy",
       "hbcu-marketing-agency",
       "greek-life-marketing-agency",
+      "college-brand-ambassador-program",
     ]);
     const aeoAudit = new Set([
       "college-marketing-agency",
@@ -737,8 +739,13 @@ test("third striking-distance batch renders one FAQPage from the rewritten FAQ",
   for (const [slug, patterns] of Object.entries(slugs)) {
     const post = getPost(slug);
     assert.ok(post?.faq, slug);
-    assert.equal(post.faq.length, 5, slug);
-    const revised = slug === "campus-product-sampling-ideas" ? "2026-12-10" : "2026-11-22";
+    assert.equal(post.faq.length, slug === "college-brand-ambassador-program" ? 7 : 5, slug);
+    const revised =
+      slug === "college-brand-ambassador-program"
+        ? "2026-12-17"
+        : slug === "campus-product-sampling-ideas"
+          ? "2026-12-10"
+          : "2026-11-22";
     assert.equal(post.dateModified, revised, slug);
     assert.equal(post.date, published[slug], slug);
     assert.equal(post.author, "Shane Michelon", slug);

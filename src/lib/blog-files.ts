@@ -291,10 +291,17 @@ function parseMarkdownBody(markdown: string): ArticleBlock[] {
       continue;
     }
 
-    if (line.startsWith("## ") || line.startsWith("### ")) {
+    if (line.startsWith("### ")) {
       flushParagraph();
       flushList();
-      blocks.push({ type: "h2", text: line.replace(/^#{2,3}\s+/, "") });
+      blocks.push({ type: "h3", text: line.replace(/^###\s+/, "") });
+      continue;
+    }
+
+    if (line.startsWith("## ")) {
+      flushParagraph();
+      flushList();
+      blocks.push({ type: "h2", text: line.replace(/^##\s+/, "") });
       continue;
     }
 

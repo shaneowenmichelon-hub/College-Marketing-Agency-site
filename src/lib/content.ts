@@ -23,6 +23,7 @@ type ServiceSlug = "events" | "brand-ambassadors" | "product-placement";
 export type ArticleBlock =
   | { type: "p"; html: string }
   | { type: "h2"; text: string }
+  | { type: "h3"; text: string }
   | { type: "ul"; items: string[] }
   | { type: "ol"; items: string[] }
   | ArticleTableBlock
@@ -133,7 +134,7 @@ export function estimateReadingTime(body: ArticleBlock[]): string {
   const text = body
     .map((b) => {
       if (b.type === "p") return b.html;
-      if (b.type === "h2") return b.text;
+      if (b.type === "h2" || b.type === "h3") return b.text;
       // Tables count toward reading time too — a dense comparison table is
       // often the slowest part of an article to actually read.
       if (b.type === "table") {
