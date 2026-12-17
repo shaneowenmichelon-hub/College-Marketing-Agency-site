@@ -18,6 +18,8 @@ Article bodies can now include an H3. `src/lib/content.ts` is a source for `/llm
 
 No new statistic, client, result, review, or price. The byline stays Shane Michelon, Founder. Inquiry stays the form. `content/seo/publish-log.md`, `content/seo/autopublish-state.json`, `content/seo/keyword-map.md`, and `scripts/collegiate_seo_autopublish.py` were not edited.
 
+Follow-up the same day: an H3 after the second intro paragraph breaks the five-paragraph run after the H1, and about 150 words of repeated sentences were removed so the article is under 2,500 words. `dateModified` stays 2026-12-17. Title, H1, and meta are unchanged.
+
 ## 2026-12-17 — Head-term links and two mid-tier articles
 
 Google Search Console, sc-domain:collegiateagency.com, web, final data Dec 9–15 2026. `/work` had 55 impressions for "college marketing agency" at average position 49.5. `/campus-marketing` was position 93 on 8 impressions, and `/contact` was position 94.4 on 5 impressions.
