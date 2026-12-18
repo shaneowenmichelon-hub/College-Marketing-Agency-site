@@ -1,6 +1,6 @@
 # SEO Keyword Map
 
-Last updated: 2026-12-16
+Last updated: 2026-12-18
 
 Method: refreshed for brand-buyer inbound after reviewing the live `/insights/` sitemap, local MDX articles, the autopublisher state, and public search results for campus marketing, experiential, activation, sampling, and college agency queries on 2026-10-08. Search volume and numeric difficulty tools were not available in this environment, so volume is omitted and difficulty is qualitative marked ESTIMATE. Competing URLs are observed public search results where parseable. Competing URLs are not endorsed sources.
 
@@ -103,6 +103,42 @@ Method: refreshed for brand-buyer inbound after reviewing the live `/insights/` 
 - 2026-12-13 - `college marketing for micromobility brands` - `/insights/college-marketing-for-micromobility-brands`
 - 2026-12-15 - `college marketing for public health campaigns` - `/insights/college-marketing-for-public-health-campaigns`
 - 2026-12-16 - `college nightlife marketing` - `/insights/college-nightlife-marketing`
+- 2026-12-18 - `college marketing for edtech brands` - `/insights/college-marketing-for-edtech-brands`
+
+## Run 67 research note (2026-12-18)
+
+Primary chosen: `college marketing for edtech brands`.
+
+The term is outside the 60-day lockout, not on the reserved pillar list, and not already an article. It was not in `keyword-map.md`, `publish-log.md`, `keyword-queue.json`, or `content/blog` before this run. The slug matches the keyword and does not contain `agency`. The title is `College Marketing for EdTech Brands: Syllabus Week and Codes`. The closest existing title, `College Marketing for Fintech Brands: Claims, Codes, and Counsel`, scores 0.774 on a sequence match, under the 0.88 duplicate-title threshold. It is outside the ambassador cluster and the other clusters under consolidation in `content/seo/backlog.md`. It does not cannibalize `/insights/college-app-marketing-agency` or `/insights/spring-semester-campus-marketing`. Those pages stay the general mobile-app install hire and the January return hire. This page is the study app, AI tutor, note-taking tool, test prep, tutoring, and career-prep hire for syllabus week. No hard conflict with the published verticals (beauty, beverage, fintech, restaurant, fashion, fitness, gaming, telecom, streaming, consumer electronics, automotive, cpg, telehealth, micromobility, public health). Difficulty is ESTIMATE. No volume tool was available.
+
+The money-page link uses the anchor `college digital marketing agency`. Run 66 used `college advertising agency`. The phrase `campus marketing agency` is not used as a link anchor. The ambassador-hiring link uses `college brand ambassador agency` and points at `/services/brand-ambassadors`. This article adds the one body link to `/insights/campus-recruiting-marketing` with the anchor `campus recruiting marketing`.
+
+`next_run_at` was 2026-12-18T03:14:49-06:00. This is an owner-directed publication on that calendar day, logged at 02:39 CST, before that slot. A provisional clock of 36 hours plus 1117 seconds runs from 2026-12-18T02:39:00-06:00 so the 03:14 slot does not publish a second article. The live check replaces that anchor.
+
+The article does not copy competitor performance figures. The Polymarket Night School promo-code case study was opened on 2026-12-18 and linked. The only figures in the article are the results sentence on that page: through Oct 8, 2026, the five codes delivered 449 new Polymarket accounts; 336 of them (75%) placed at least one trade, for 4,911 trades in total. That page is not described as an EdTech result.
+
+Dated pages opened 2026-12-18 and cited:
+
+- Federal Trade Commission, "Guides Concerning the Use of Endorsements and Testimonials in Advertising," Federal Register, July 26, 2023, effective that day (https://www.govinfo.gov/content/pkg/FR-2023-07-26/html/2023-14795.htm).
+- University of Delaware, "Sales and Solicitations on Campus," originated September 12, 2005 (https://sites.udel.edu/policies/policies/sales-and-solicitations-on-campus/). One campus, not a national rule.
+- eCFR, 34 CFR 99.30, displayed as of December 16, 2026 (https://www.ecfr.gov/current/title-34/subtitle-A/part-99/subpart-D/section-99.30).
+- Collegiate Agency, "Polymarket at Night School shows: 449 new accounts from five promo codes," dated December 13, 2026 (https://collegiateagency.com/work/polymarket-night-school-promo-codes).
+
+Opened the same day and not cited. Result figures were not copied:
+
+- The Campus Agency spring case-study roundup (https://thecampusagency.com/college-marketing-case-studies-how-tca-helped-brands-reached-gen-z-on-campus-this-spring/). Page metadata datePublished is 2026-06-11T11:46:10+00:00. The visible article does not show a dateline. It names programs for Microsoft Copilot, Adobe Creative Cloud, and Replit, among other brands.
+- Home From College, Gauth case study (https://homefromcollege.com/resources/case-studies/gauth). No publication date on the page.
+
+Search results the same day included Youthfluence, "Campus Marketing for Edtech" (https://www.youthfluence.in/youth-intelligence/campus-marketing-for-edtech/), an India-based page. Its calendar was not copied. The assignment noted that apps such as Knowt, Finta, and Opennote recruit campus reps directly. Those hiring pages were not opened for a publication date, so they are not cited.
+
+Runner-ups, not locked:
+
+- `college marketing for travel brands`. Strong Q1 Spring Break and study-abroad demand, and slightly closer to `/insights/spring-break-marketing-agency`. Not chosen.
+- `college marketing for retail brands`. Strong competitor vertical for dorm, e-commerce, and pop-ups. Peak buying window is Q2 and Q3, ahead of fall move-in. Not chosen.
+- `college orientation marketing`. High buyer intent for new-student orientation sponsorships. Planning peaks in Q1 and Q2. Not chosen.
+- `college marketing for insurance brands`. Uncovered renters, auto, and health student vertical. Lower immediate search demand than EdTech ahead of spring syllabus week. Not chosen.
+
+Photo supply: 3 owned photos were free under the 4-article window, so this is a low-photo-supply warning. The run still publishes. Hero is a Dazed merchandise table (setup). Inline frames are two attendees toasting NUTRL cans under a tent (product) and a performer on stage holding a BEATBOX carton (crowd). The previous article's hero, `nutrl-bar-takeover.jpg`, was not reused. The slug does not contain `agency`.
 
 ## Run 66 research note (2026-12-16)
 

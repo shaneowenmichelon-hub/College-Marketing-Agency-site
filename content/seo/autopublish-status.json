@@ -1,9 +1,9 @@
 {
-  "keyword": "college nightlife marketing",
-  "next_run_at": "2026-12-18T03:14:49-06:00",
+  "keyword": "college marketing for edtech brands",
+  "next_run_at": "2026-12-19T14:57:37-06:00",
   "photo_supply": {
     "chosen": 3,
-    "detail": "3 owned photos are free under a 4-article rotation (low-photo-supply warning). Publishing continues. Preferred hero /images/blog/nutrl-bar-takeover.jpg.",
+    "detail": "3 owned photos are free under a 4-article rotation (low-photo-supply warning). Publishing continues. Preferred hero /images/blog/dazed-merch-table-activation.jpg.",
     "eligible": 3,
     "owned": 15,
     "warning": true,
@@ -11,10 +11,10 @@
   },
   "reason": "low-photo-supply",
   "retry_at": null,
-  "run_no": 66,
-  "schedule_repair": "Run 66 advanced the clock 36 hours plus 1296 seconds from the live check so a resumed routine does not burst a second article.",
+  "run_no": 67,
+  "schedule_repair": "Run 67 provisional clock, 36 hours plus 1117 seconds from 2026-12-18T02:39:00-06:00, so the 03:14 slot does not publish a second article. The live check replaces this anchor.",
   "skipped_keywords": [],
-  "slug": "college-nightlife-marketing",
+  "slug": "college-marketing-for-edtech-brands",
   "status": "ok",
-  "updated_at": "2026-12-16T14:53:13-06:00"
+  "updated_at": "2026-12-18T02:39:00-06:00"
 }
