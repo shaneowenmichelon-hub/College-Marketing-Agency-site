@@ -152,8 +152,7 @@ test("college brand ambassador program owns the query family", () => {
   assert.match(body, /350 cases/);
   assert.match(body, /75 cases/);
   assert.match(body, /roughly 5 million social insights/);
-  assert.match(body, /\$150 \/ ambassador \/ month/);
-  assert.match(body, /\$1,500 per sorority \(chapter\)/);
+  assert.match(body, /custom quote based on campuses and scope/);
   assert.equal(body.includes("$2,500"), false);
 
   const questions = post.faq.map((item) => item.question);
@@ -348,9 +347,9 @@ test("December 18 ranking defense consolidates the head term and fixes paragraph
   assert.match(creatorBody, /roughly 5M social insights/);
   assert.match(creatorBody, /estimated \$175,000 in paid media value on a \$50,000 sponsorship/);
   assert.equal(creatorBody.includes("$35"), false);
-  assert.match(creatorBody, /\$150 per ambassador per month/);
+  assert.match(creatorBody, /custom quote based on campuses and scope/);
   assert.match(creatorBody, /2 dedicated social posts/);
-  assert.match(creatorBody, /\$500 to \$500,000/);
+  assert.match(creatorBody, /\$1,000 to \$150,000/);
   assert.equal(/calendly|calendar\.com/i.test(creatorBody), false);
   assert.ok(creator.faq.some((item) => item.question === "How do brands hire campus creators for a product campaign?"));
   assert.ok(
@@ -405,9 +404,8 @@ test("December 18 ranking defense consolidates the head term and fixes paragraph
   assert.equal(launchBody.includes("$402"), false);
   assert.equal(launchBody.includes("$21.6"), false);
   assert.equal(/calendly|calendar\.com/i.test(launchBody), false);
-  assert.match(launch.faq.map((item) => `${item.question} ${item.answer}`).join(" "), /\$150/);
-  assert.match(launch.faq.map((item) => item.answer).join(" "), /\$1,500 per sorority \(chapter\)/);
-  assert.match(launch.faq.map((item) => item.answer).join(" "), /\$500 to \$500,000/);
+  assert.match(launch.faq.map((item) => `${item.question} ${item.answer}`).join(" "), /custom quote based on campuses and scope/i);
+  assert.match(launch.faq.map((item) => item.answer).join(" "), /\$1,000 to \$150,000/);
   assert.ok(launch.faq.some((item) => item.question === "What are the best product launch ideas for college students?"));
   assert.ok(
     launch.body.some(

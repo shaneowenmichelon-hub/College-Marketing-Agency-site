@@ -85,14 +85,14 @@ test("pricing page uses only published rates and a visible FAQ", () => {
     "Campus Marketing Campaign Cost and Pricing | Collegiate Agency",
   );
   assert.ok(PRICING_DOCUMENT_TITLE.length <= 65, PRICING_DOCUMENT_TITLE);
-  assert.match(PRICING_H1, /campus marketing pricing/i);
+  assert.equal(PRICING_H1, "How we scope campus campaigns.");
   assert.doesNotMatch(`${PRICING_DOCUMENT_TITLE}\n${PRICING_H1}\n${PRICING_DESCRIPTION}`, /college marketing agency/i);
   assert.equal(PRICING_COST_QUESTION, "How much does a campus marketing campaign cost?");
   const answerWords = pricingCostAnswer().trim().split(/\s+/).filter(Boolean);
   assert.ok(answerWords.length >= 40 && answerWords.length <= 70, String(answerWords.length));
   assert.equal(
     pricingCostExample(),
-    "Example math: 10 ambassadors for 3 months at the published rate is 10 x 3 x $150 = $4,500 before add-ons.",
+    "Send the campuses, the crew, and the dates. Collegiate Agency replies with firm pricing within one business day.",
   );
   assert.deepEqual(
     faqs.map((item) => item.question),

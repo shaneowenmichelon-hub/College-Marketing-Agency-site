@@ -75,7 +75,7 @@ export function llmInfoPricingRows(): LlmInfoPricingRow[] {
       service: "Anything else",
       href: "/contact",
       rate: "Quoted per campaign",
-      includes: "Any brief that is not the ambassador rate, the product-placement rate, or an event package.",
+      includes: "Any brief that is not event sponsorship, an ambassador program, or product placement.",
     },
   ];
 }

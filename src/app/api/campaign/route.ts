@@ -4,7 +4,7 @@ import { sendEmail, AGENCY_INBOX } from "@/lib/email";
 import { rateLimit, clientIp } from "@/lib/rate-limit";
 import { classifySource, clientIp as analyticsClientIp, hashIp, recordAdminEvent } from "@/lib/admin-analytics";
 import { captureDeal } from "@/lib/crm/capture";
-import { formatUSD } from "@/lib/campaign-inventory";
+import { EVENT_SPONSORSHIP_RANGE } from "@/site.config";
 import { ATTRIBUTION_KEYS, type Attribution } from "@/lib/leads";
 
 // Email SDK needs the Node runtime (not edge).
@@ -78,17 +78,10 @@ export async function POST(request: Request) {
   }
   if (events.length) {
     lines.push("", "Events & trips:");
-    for (const e of events) lines.push(`  • ${e.name} (${e.group}) — from ${formatUSD(e.minFee)}`);
+    for (const e of events) lines.push(`  • ${e.name} (${e.group}) — event sponsorship ${EVENT_SPONSORSHIP_RANGE}`);
   }
-  lines.push(
-    "",
-    "Estimated starting cost:",
-    `  Ambassadors: ${formatUSD(totals.ambassadors ?? 0)}`,
-    `  Product placement: ${formatUSD(totals.productPlacement ?? 0)}`,
-    `  Events: ${formatUSD(totals.events ?? 0)}`,
-    `  Estimate total: ${formatUSD(totals.estimate ?? 0)}`,
-    `  Client's target budget: ${budget || "—"}`,
-  );
+  lines.push("", "Quote: custom, based on campuses and scope.");
+  if (budget && budget !== "Custom quote") lines.push(`Client note: ${budget}`);
   if (notes) lines.push("", "Notes:", notes);
   if (attribution.article) lines.push("", `Referring article: /insights/${attribution.article}`);
   const summaryText = lines.join("\n");
@@ -122,7 +115,7 @@ export async function POST(request: Request) {
     payload: { services, months, schools, events, totals, budget, notes, attribution },
   });
 
-  const internalSubject = `New campaign build — ${who}${company ? ` @ ${company}` : ""} (${budget || formatUSD(totals.estimate ?? 0)})`;
+  const internalSubject = `New campaign build — ${who}${company ? ` @ ${company}` : ""}`;
   const contactText = [
     `Name: ${who}`,
     company ? `Company: ${company}` : "",

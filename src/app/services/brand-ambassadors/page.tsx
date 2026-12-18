@@ -6,7 +6,7 @@ import { pageMetadata } from "@/lib/seo";
 export const metadata = pageMetadata({
   title: "College Brand Ambassador Agency",
   description:
-    "A college brand ambassador agency for brands: Collegiate Agency recruits, trains and manages campus ambassador programs at $150 per ambassador per month.",
+    "A college brand ambassador agency for brands. Collegiate Agency recruits, trains, and manages the program. Custom quotes based on campuses and scope.",
   path: "/services/brand-ambassadors",
 });
 

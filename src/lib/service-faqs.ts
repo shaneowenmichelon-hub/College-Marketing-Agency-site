@@ -41,11 +41,6 @@ function sentences(answer: string): string[] {
     .filter(Boolean);
 }
 
-function ambassadorRate(): string {
-  const price = pricing["brand-ambassadors"];
-  return `${price.range} ${price.unit}`.replace(/\s+/g, " ").trim();
-}
-
 function eventPackageBounds(): { min: string; max: string } {
   const amounts = pricing.events.range.match(/\$[\d,]+/g);
   if (!amounts || amounts.length < 2) {
@@ -70,7 +65,6 @@ function publishedApproach(slug: string): string {
 
 function brandAmbassadorFaqs(): ServiceFaq[] {
   const campuses = getStat("campuses");
-  const rate = ambassadorRate();
   return [
     {
       question: "What does a college brand ambassador agency run for brands?",
@@ -93,12 +87,12 @@ function brandAmbassadorFaqs(): ServiceFaq[] {
     },
     {
       question: "How much does a college ambassador program cost?",
-      answer: `Collegiate Agency prices the ambassador program at ${rate}. That rate includes 2 dedicated social posts (flyers or videos) with links and brand tags, and localized paid media and product placement are add-ons. Collegiate Agency confirms final pricing after a brand sends a campaign.`,
+      answer: `The ambassador program is a custom quote based on campuses and scope. It includes 2 dedicated social posts (flyers or videos) with links and brand tags, and localized paid media and product placement are add-ons. Collegiate Agency confirms final pricing after a brand sends a campaign.`,
     },
     {
       question: "How long does it take to launch a campus ambassador program?",
       answer:
-        "Collegiate Agency replies within one business day with a tailored plan and firm pricing after a brand sends a campaign. The campus ambassador program then moves through recruit, screen, train, and manage, and Collegiate Agency prices that work per ambassador per month for the length the brand sets in the campaign builder.",
+        "Collegiate Agency replies within one business day with a tailored plan and firm pricing after a brand sends a campaign. The campus ambassador program then moves through recruit, screen, train, and manage for the length the brand sets in the campaign builder.",
     },
   ];
 }
@@ -123,7 +117,7 @@ function eventFaqs(): ServiceFaq[] {
     },
     {
       question: "Who offers sponsorship for college events?",
-      answer: `Brands hire Collegiate Agency for sponsorship for college events, from single activations to full presenting sponsorships. Collegiate Agency prices campus events as packages from ${min} to ${max}. The events page includes a menu of campus events, festivals, and venue partnerships so a brand can compare audience, pricing, and value, and Collegiate Agency confirms final pricing.`,
+      answer: `Brands hire Collegiate Agency for sponsorship for college events, from single activations to full presenting sponsorships. Event sponsorship runs from ${min} to ${max}. The events page lists campus events, festivals, and venue partnerships, and Collegiate Agency confirms final pricing.`,
     },
     {
       question: "Who offers end-to-end brand activation programs for higher education institutions?",
@@ -157,7 +151,7 @@ function brandAmbassadorReading(): ServiceReading {
       },
       {
         parts: [
-          { text: `The published rate is ${ambassadorRate()}. The ` },
+          { text: "The ambassador program is a custom quote based on campuses and scope. The " },
           {
             text: "SOS Consultants Nola case study",
             href: "/work/sos-consultants-nola-campus-leasing-ambassadors",
@@ -197,7 +191,7 @@ function eventReading(): ServiceReading {
       {
         parts: [
           {
-            text: `Collegiate Agency prices events as packages from ${min} to ${max}, from single activations to full presenting sponsorships. The sponsorship inventory on this page is a menu of campus events, festivals, and venue partnerships a brand can compare on audience, pricing, and value. The `,
+            text: `Event sponsorship runs from ${min} to ${max}, from single activations to full presenting sponsorships. The sponsorship inventory on this page is a menu of campus events, festivals, and venue partnerships. The `,
           },
           {
             text: "NÜTRL Night School Tour case study",
@@ -226,10 +220,6 @@ function eventReading(): ServiceReading {
 
 function productPlacementFaqs(): ServiceFaq[] {
   const campuses = getStat("campuses");
-  const rate = `${pricing["product-placement"].range} ${pricing["product-placement"].unit}`
-    .replace(/\s+/g, " ")
-    .trim();
-  const ambassador = ambassadorRate();
   return [
     {
       question: "What does Collegiate Agency Greek life product placement include?",
@@ -238,7 +228,7 @@ function productPlacementFaqs(): ServiceFaq[] {
     },
     {
       question: "How much does Collegiate Agency product placement cost?",
-      answer: `Collegiate Agency prices product placement at ${rate}. The campaign builder adds that rate for each sorority (chapter) a brand sets. Collegiate Agency confirms firm pricing within one business day after a brand sends a campaign.`,
+      answer: `Product placement is a custom quote based on campuses and scope. The campaign builder records how many sororities (chapters) a brand sets. Collegiate Agency confirms firm pricing within one business day after a brand sends a campaign.`,
     },
     {
       question: "How does Collegiate Agency choose campuses for product placement?",
@@ -246,7 +236,7 @@ function productPlacementFaqs(): ServiceFaq[] {
     },
     {
       question: "How is Collegiate Agency product placement different from the ambassador program?",
-      answer: `Collegiate Agency product placement delivers product to Greek-life organizations and campus social leaders, with media deliverables for each organization. The ambassador program is a separate vetted student network priced at ${ambassador}. Product placement is listed as an add-on to that ambassador rate, and a brand can include either or both.`,
+      answer: `Collegiate Agency product placement delivers product to Greek-life organizations and campus social leaders, with media deliverables for each organization. The ambassador program is a separate vetted student network, and both are custom quotes based on campuses and scope. A brand can include either or both.`,
     },
     {
       question: "Where can a brand read a Collegiate Agency product placement example?",
@@ -262,22 +252,19 @@ function productPlacementFaqs(): ServiceFaq[] {
 
 function productPlacementReading(): ServiceReading {
   const approach = publishedApproach("nutrl-night-school-tour-product-placement");
-  const rate = `${pricing["product-placement"].range} ${pricing["product-placement"].unit}`
-    .replace(/\s+/g, " ")
-    .trim();
   return {
     title: "Greek life product placement, run by Collegiate Agency.",
     blocks: [
       {
         parts: [
           {
-            text: `${siteConfig.definition} Product placement puts product directly with campus social leaders and a sorority (chapter), with dedicated media deliverables for each sorority (chapter). The published rate is ${rate}.`,
+            text: `${siteConfig.definition} Product placement puts product directly with campus social leaders and a sorority (chapter), with dedicated media deliverables for each sorority (chapter). The quote is custom, based on campuses and scope.`,
           },
         ],
       },
       {
         parts: [
-          { text: `The published rate is ${rate}. The ` },
+          { text: "The quote is custom, based on campuses and scope. The " },
           {
             text: "NÜTRL Night School Tour case study",
             href: "/work/nutrl-night-school-tour-product-placement",

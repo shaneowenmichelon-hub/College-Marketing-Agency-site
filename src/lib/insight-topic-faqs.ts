@@ -105,7 +105,6 @@ const FAQ_TITLES: Record<string, string> = {
 
 function faqsFor(slug: string): ServiceFaq[] {
   const campuses = campusCount();
-  const ambassadorRate = publishedRate("brand-ambassadors");
   const noFixedWeeks =
     "Collegiate Agency does not publish a fixed number of weeks from that reply to event day.";
 
@@ -125,7 +124,7 @@ function faqsFor(slug: string): ServiceFaq[] {
       },
       {
         question: "How much does a campus activation cost?",
-        answer: `${siteConfig.companyName} prices campus events as ${eventPackagePhrase()}, from single activations to full presenting sponsorships. A package the [events](/services/events) page does not list is quoted per campaign.`,
+        answer: `${siteConfig.companyName} prices event sponsorship from ${eventPackagePhrase().replace(/^event packages from /, "")}, from single activations to full presenting sponsorships. A package inside that range is a custom quote based on campuses and scope.`,
       },
       {
         question: "How does a brand start a campus activation?",
@@ -146,7 +145,7 @@ function faqsFor(slug: string): ServiceFaq[] {
       },
       {
         question: "How much does a student creator program cost?",
-        answer: `${siteConfig.companyName} does not publish a separate rate for student influencer marketing. A creator job the published rates do not cover is quoted per campaign, and the ambassador program is ${ambassadorRate} when that is the job.`,
+        answer: `${siteConfig.companyName} does not publish a separate rate for student influencer marketing. A creator job is a custom quote based on campuses and scope, including when the job is an ambassador program.`,
       },
       {
         question: "Where does Collegiate Agency run student creator programs?",

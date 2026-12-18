@@ -3,7 +3,7 @@ import Image from "next/image";
 import { ArrowRight, Check } from "lucide-react";
 import { Section } from "@/components/ui/Section";
 import { SectionHeading } from "@/components/SectionHeading";
-import { eventSponsorships, siteConfig, type SponsorshipGroup, type SponsorshipItem } from "@/site.config";
+import { EVENT_SPONSORSHIP_RANGE, eventSponsorships, siteConfig, type SponsorshipGroup, type SponsorshipItem } from "@/site.config";
 
 function inquireHref(groupId: string, tier: string, item?: string, msg?: string) {
   const p = new URLSearchParams({
@@ -33,7 +33,7 @@ function premiumPrice(item: SponsorshipItem) {
 
 function packageLabel(item: SponsorshipItem) {
   if (item.tiers?.length) {
-    return item.tiers.map((tier) => `${tier.name.replace(" Sponsor", "")}: ${tier.price}`).join(" · ");
+    return `Event sponsorship runs from ${EVENT_SPONSORSHIP_RANGE}. The quote is custom, based on campuses and scope.`;
   }
   if (item.presentingDetail) return item.presentingDetail;
   if (item.baseDetail) return item.baseDetail;
@@ -161,7 +161,7 @@ export function EventSponsorships() {
       <SectionHeading
         eyebrow="Sponsorships"
         title="Sponsor the moments students already care about."
-        intro="A tighter menu of campus events, festivals, and venue partnerships - formatted so a brand can quickly compare audience, pricing, and value."
+        intro="A menu of campus events, festivals, and venue partnerships. Event sponsorship runs from $1,000 to $150,000. The quote is custom, based on campuses and scope."
       />
       <div className="mt-12 space-y-14">
         {eventSponsorships.groups.map((group, index) => (

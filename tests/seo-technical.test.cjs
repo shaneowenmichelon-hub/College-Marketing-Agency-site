@@ -594,15 +594,9 @@ test("organization JSON-LD is one node with a real address, logo, and website", 
     serviceStructuredData("product-placement").url,
     "https://collegiateagency.com/services/product-placement",
   );
-  assert.equal(serviceStructuredData("product-placement").offers.price, 1500);
-  assert.equal(
-    serviceStructuredData("product-placement").offers.priceSpecification.unitText,
-    "per sorority (chapter)",
-  );
-  assert.equal(serviceStructuredData("brand-ambassadors").offers.price, 150);
-  assert.equal(serviceStructuredData("events").offers.price, undefined);
-  assert.equal(serviceStructuredData("events").offers.priceSpecification.minPrice, 500);
-  assert.equal(serviceStructuredData("events").offers.priceSpecification.maxPrice, 500000);
+  assert.equal(serviceStructuredData("product-placement").offers, undefined);
+  assert.equal(serviceStructuredData("brand-ambassadors").offers, undefined);
+  assert.equal(serviceStructuredData("events").offers, undefined);
 
   const crumbs = serviceBreadcrumbItems("events", "Events");
   assert.deepEqual(crumbs.map((item) => item.name), ["Home", "Services", "Events"]);
@@ -753,15 +747,12 @@ test("service FAQs are quotable, sourced, and match FAQPage JSON-LD", () => {
   const events = pages.events;
   const ambassadorText = ambassadors.faqs.map((item) => item.answer).join(" ");
   const eventText = events.faqs.map((item) => item.answer).join(" ");
-  const rate = `${pricing["brand-ambassadors"].range} ${pricing["brand-ambassadors"].unit}`
-    .replace(/\s+/g, " ")
-    .trim();
-  assert.ok(ambassadorText.includes(rate), rate);
+  assert.match(ambassadorText, /custom quote based on campuses and scope/i);
   assert.ok(ambassadorText.includes("2 dedicated social posts"));
   assert.ok(ambassadorText.includes(getStat("campuses")));
   assert.ok(ambassadorText.includes("within one business day"));
   const money = (text) => text.match(/\$\d{1,3}(?:,\d{3})*/g);
-  assert.deepEqual(money(ambassadorText), [pricing["brand-ambassadors"].range]);
+  assert.equal(money(ambassadorText), null);
 
   const eventAmounts = pricing.events.range.match(/\$\d{1,3}(?:,\d{3})*/g);
   assert.deepEqual(money(eventText), eventAmounts);

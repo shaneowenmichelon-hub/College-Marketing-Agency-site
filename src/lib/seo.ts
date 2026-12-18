@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { pricing, siteConfig, team, type TeamMember } from "@/site.config";
+import { siteConfig, team, type TeamMember } from "@/site.config";
 
 /**
  * Bump when /public/share-card.png changes, to force every unfurler to
@@ -386,48 +386,12 @@ export function serviceCanonicalPath(slug: string): string {
   return "/services";
 }
 
-/** Dollar amounts already written in a pricing range. No number is inferred. */
-function servicePriceAmounts(slug: string): number[] {
-  const range = pricing[slug]?.range ?? "";
-  return [...range.matchAll(/\$([\d,]+)/g)]
-    .map((match) => Number(match[1].replace(/,/g, "")))
-    .filter((value) => Number.isFinite(value));
-}
-
 /**
- * Offer schema only when `pricing` states a number.
- * One amount is a unit price. Two amounts are a min/max range, with no single price.
+ * Public pages do not publish Offer/price schema. Event sponsorship states a
+ * range in visible copy. Ambassador programs and product placement are custom quotes.
  */
-function serviceOffer(slug: string, url: string): Record<string, unknown> | undefined {
-  const amounts = servicePriceAmounts(slug);
-  if (amounts.length === 0) return undefined;
-  const unit = pricing[slug]?.unit?.replace(/^\//, "").trim();
-  if (amounts.length === 1) {
-    return {
-      "@type": "Offer",
-      priceCurrency: "USD",
-      price: amounts[0],
-      url,
-      priceSpecification: {
-        "@type": "UnitPriceSpecification",
-        price: amounts[0],
-        priceCurrency: "USD",
-        ...(unit ? { unitText: unit } : {}),
-      },
-    };
-  }
-  return {
-    "@type": "Offer",
-    priceCurrency: "USD",
-    url,
-    priceSpecification: {
-      "@type": "PriceSpecification",
-      minPrice: Math.min(...amounts),
-      maxPrice: Math.max(...amounts),
-      priceCurrency: "USD",
-      ...(unit ? { unitText: unit } : {}),
-    },
-  };
+function serviceOffer(_slug: string, _url: string): Record<string, unknown> | undefined {
+  return undefined;
 }
 
 /** Offers already published for the three priced channels. City pages reuse these. */

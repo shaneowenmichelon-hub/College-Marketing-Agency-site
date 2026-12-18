@@ -157,8 +157,12 @@ export function ServicePage({
         <div className="grid items-center gap-10 lg:grid-cols-2">
           <SectionHeading
             eyebrow="Pricing"
-            title="Simple, flexible pricing."
-            intro="Straightforward rates to start from - we scope the exact package around your goals."
+            title={slug === "events" ? "Event sponsorship range." : "Custom quote."}
+            intro={
+              slug === "events"
+                ? `Event sponsorship runs from ${price.range}. The quote is based on campuses and scope.`
+                : "Custom quotes based on campuses and scope. Contact us."
+            }
           />
           <Reveal delay={0.1}>
             <div className="rounded-3xl border border-[color:var(--border-on-light)] bg-surface p-8 shadow-soft">

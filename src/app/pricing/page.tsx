@@ -42,12 +42,12 @@ export const metadata: Metadata = {
 
 const steps = [
   {
-    title: "Start from the table",
-    body: "Ambassador months, product-placement chapters, and listed event packages use the published rates.",
+    title: "Name the scope",
+    body: "Campuses, dates, ambassador counts, sorority chapters, and the events in the brief.",
   },
   {
-    title: "Build a starting estimate",
-    body: "The campaign builder multiplies those rates by the chapters, ambassadors, months, and events a brand selects.",
+    title: "Build the campaign",
+    body: "The campaign builder records that scope. It does not publish a calculated price.",
   },
   {
     title: "Get firm pricing",
@@ -89,8 +89,8 @@ export default function PricingPage() {
           <ArticleTable
             block={{
               type: "table",
-              caption: "Published Collegiate Agency rates",
-              columns: ["Service", "Published rate", "What that rate includes"],
+              caption: "How Collegiate Agency scopes a campaign",
+              columns: ["Service", "How it is scoped", "What to send"],
               rows: rows.map((row) => [
                 `<a href="${row.href}">${row.service}</a>`,
                 row.rate,
@@ -101,20 +101,22 @@ export default function PricingPage() {
         </div>
         <p className="mt-6 max-w-3xl text-base leading-relaxed text-[color:var(--muted-on-light)]">
           The <Link href="/services/events" className="font-semibold text-accent">events page</Link>{" "}
-          lists sponsorship inventory and the published package price for each item.{" "}
+          lists sponsorship inventory. Event sponsorship runs from $1,000 to $150,000.{" "}
           <Link href="/services/brand-ambassadors" className="font-semibold text-accent">Brand ambassadors</Link>
           {" "}and{" "}
           <Link href="/services/product-placement" className="font-semibold text-accent">product placement</Link>
-          {" "}use the rates in the table. Anything else is quoted per campaign. Brands still{" "}
+          {" "}are custom quotes based on campuses and scope.{" "}
+          <Link href="/contact" className="font-semibold text-accent">Contact us</Link>
+          . Brands still{" "}
           <Link href="/insights/college-marketing-agency" className="font-semibold text-accent">
             choosing a college marketing agency
           </Link>{" "}
-          can put these rates next to the questions in that guide.
+          can put this scope next to the questions in that guide.
         </p>
       </Section>
 
       <Section tone="muted">
-        <SectionHeading eyebrow="Estimate" title="How a number becomes a quote." />
+        <SectionHeading eyebrow="Scope" title="How a brief becomes a quote." />
         <div className="mt-12 grid gap-6 lg:grid-cols-3">
           {steps.map((step, index) => (
             <ProcessStep key={step.title} step={index + 1} title={step.title} body={step.body} index={index} />

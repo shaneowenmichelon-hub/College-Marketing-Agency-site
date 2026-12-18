@@ -1,5 +1,5 @@
 import { activationSummary, cityPath, HUB_PATH, publishedMarkets } from "@/lib/campus-markets";
-import { siteConfig, pricing } from "@/site.config";
+import { EVENT_SPONSORSHIP_RANGE, siteConfig } from "@/site.config";
 import { allCaseStudies, posts } from "@/lib/content";
 import { insightTopicPath, insightTopics, topicForPost } from "@/lib/insight-topics";
 import { currentCampaignsLlmsLine } from "@/lib/current-campaigns";
@@ -26,8 +26,10 @@ export async function GET() {
   const L = (label: string, path: string, note: string) => `- [${label}](${url}${path}): ${note}`;
 
   const services = siteConfig.services.map((s) => {
-    const p = pricing[s.slug];
-    const price = p ? ` Pricing: ${[p.range, p.unit].filter(Boolean).join(" ").trim()}.` : "";
+    const price =
+      s.slug === "events"
+        ? ` Event sponsorship: ${EVENT_SPONSORSHIP_RANGE}.`
+        : " Custom quotes based on campuses and scope.";
     const path =
       s.slug === "events"
         ? "/services/events"
@@ -53,7 +55,7 @@ export async function GET() {
     {
       label: "How to choose a college marketing agency",
       path: "/insights/college-marketing-agency",
-      note: `Buyer guide: what a college marketing agency does, questions to ask, red flags, a 30-day launch timeline, and ${siteConfig.companyName}'s published rates.`,
+      note: `Buyer guide: what a college marketing agency does, questions to ask, red flags, a 30-day launch timeline, and how ${siteConfig.companyName} scopes a campaign.`,
     },
     {
       label: "Services",
@@ -73,7 +75,7 @@ export async function GET() {
     {
       label: "Pricing",
       path: "/pricing",
-      note: "Published rates for ambassadors, product placement, and events. Anything else is quoted per campaign.",
+      note: `How campaigns are scoped. Event sponsorship runs from ${EVENT_SPONSORSHIP_RANGE}. Ambassador programs and product placement are custom quotes.`,
     },
   ];
   const keyPages = keyPageEntries.map((page) => L(page.label, page.path, page.note));

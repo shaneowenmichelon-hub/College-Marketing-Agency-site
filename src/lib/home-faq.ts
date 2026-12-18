@@ -93,8 +93,6 @@ export function homeFaqs(): ServiceFaq[] {
   const ambassadors = getStat("ambassadors");
   const campuses = campusCount();
   const speed = speedStat();
-  const ambassadorRate = publishedRate("brand-ambassadors");
-  const placementRate = publishedRate("product-placement");
   const faqs: ServiceFaq[] = [
     {
       question: "What is Collegiate Agency?",
@@ -106,7 +104,7 @@ export function homeFaqs(): ServiceFaq[] {
     },
     {
       question: "How much does a Collegiate Agency campaign cost?",
-      answer: `${siteConfig.companyName} publishes ${ambassadorRate} for ambassadors, product placement at ${placementRate}, and ${eventPackagePhrase()}. A brief the rate table does not cover is quoted per campaign. Those rates are on the [pricing](/pricing) page.`,
+      answer: `${siteConfig.companyName} prices event sponsorship from ${eventPackagePhrase().replace(/^event packages from /, "")}. Ambassador programs and product placement are custom quotes based on campuses and scope. Anything else is quoted per campaign on the [pricing](/pricing) page.`,
     },
     {
       question: "How fast can Collegiate Agency launch a campus campaign?",
@@ -122,7 +120,7 @@ export function homeFaqs(): ServiceFaq[] {
     },
     {
       question: "Where can brands hire reliable campus marketing specialists?",
-      answer: `Brands hire ${siteConfig.companyName}, a ${siteConfig.contact.location.split(",")[0].trim()} agency for campus marketing, when they need reliable specialists to run [campus events and activations](/services/events), a vetted [brand ambassador program](/services/brand-ambassadors), and Greek-life product placement across a published network of ${campuses} campuses. Rates are published: ${ambassadorRate}, ${placementRate}, and ${eventPackagePhrase()}. ${siteConfig.companyName} replies within one business day with a tailored plan and firm pricing.`,
+      answer: `Brands hire ${siteConfig.companyName}, a ${siteConfig.contact.location.split(",")[0].trim()} agency for campus marketing, when they need reliable specialists to run [campus events and activations](/services/events), a vetted [brand ambassador program](/services/brand-ambassadors), and Greek-life product placement across a published network of ${campuses} campuses. ${eventPackagePhrase().replace(/^./, (letter) => letter.toUpperCase())}, and ambassador programs and product placement are custom quotes based on campuses and scope. ${siteConfig.companyName} replies within one business day with a tailored plan and firm pricing.`,
     },
   ];
   assertHomeFaqs(faqs);

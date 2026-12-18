@@ -22,7 +22,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-REPO = Path("/Users/jamesmadison/Jus College/College-Marketing-Agency-site")
+REPO = Path(__file__).resolve().parents[1]
 BRANCH = "claude/campus-marketing-agency-site-kfznbi"
 LIVE_BASE = "https://collegiateagency.com"
 OPS = Path("/Users/jamesmadison/.hermes/profiles/nik/state/collegiate-seo")
@@ -988,6 +988,32 @@ def assert_new_article_gates(path: Path, worktree: Path, data: dict) -> None:
     checker.assert_brief(worktree / "content" / "seo" / "briefs" / f"{data['slug']}.md", data["slug"])
 
 
+_PRICE_ALLOW = re.compile(
+    r"\$1,000 to \$150,000"
+    r"|\$1,000–\$150,000"
+    r"|\$1,000-\$150,000"
+    r"|\$175,000 in paid media value"
+    r"|\$175,000 in estimated paid media value"
+    r"|on a \$50,000 sponsorship"
+    r"|package was \$2,500"
+    r"|\$2,500 package"
+    r"|\$2,500 campaign"
+    r"|\$2,500 figure"
+    r"|\$100,000 grant"
+)
+_PRICE_TOKEN = re.compile(r"\$\d[\d,]*(?:\.\d+)?[kK]?")
+_JUS_COLLEGE = re.compile(r"jus[\s_-]?college", re.I)
+
+
+def validate_public_price_copy(text: str) -> None:
+    """Fail on Jus College and on dollar prices other than the sponsorship range and campaign results."""
+    if _JUS_COLLEGE.search(text):
+        raise ValueError("jus-college")
+    leftover = _PRICE_TOKEN.findall(_PRICE_ALLOW.sub("", text))
+    if leftover:
+        raise ValueError("public-price:" + ",".join(leftover[:8]))
+
+
 def validate_article(path: Path, worktree: Path) -> dict:
     data, body = frontmatter(path)
     required = "slug title metaTitle metaDescription primaryKeyword category services excerpt date ctaService image imageAlt imageCredit".split()
@@ -1015,6 +1041,7 @@ def validate_article(path: Path, worktree: Path) -> dict:
         raise ValueError("editorial-length")
     if re.search(r"\b(leverage|synergy)\b|in today's fast-paced world|/services/influencers", body, re.I):
         raise ValueError("banned-copy")
+    validate_public_price_copy(path.read_text(encoding="utf-8"))
     validate_brand_intent(data)
     table_count = validate_tables(body)
     body_links = validate_contextual_links(body)
