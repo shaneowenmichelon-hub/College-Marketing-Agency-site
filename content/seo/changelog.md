@@ -1,5 +1,45 @@
 # SEO changelog
 
+## 2026-12-18 — Ranking-drop internal links for campus creators, college marketing company, and college ad agency
+
+Google Search Console, sc-domain:collegiateagency.com, pulled Dec 18, 2026 5:13 PM ET. "campus creators" moved from position 9.7 on 3 impressions (Dec 3-9) to 38.8 on 4 impressions (Dec 10-16). "college marketing company" moved from 13.3 on 3 impressions to 38.0 on 10 impressions.
+
+"college ad agency" moved from 10.3 on 6 impressions to 32.6 on 14 impressions. `/insights/college-marketing-for-streaming-brands` split 1 impression at position 74.0 on that query. The three winning URLs stay unedited inside their 14-day windows.
+
+`/insights/college-creator-marketing-agency` (edited Dec 18) and `/insights/campus-influencers` (edited Dec 17) stay the owners for "campus creators". `/insights/college-marketing-agency` (edited Dec 16) stays the owner for "college marketing company" and "college ad agency".
+
+28-day page baselines: `/insights/student-influencer-marketing` was 0 clicks, 15 impressions, position 16.7. `/insights/student-brand-reps` was 0 clicks, 44 impressions, position 33.7. `/insights/college-marketing-for-streaming-brands` was 1 click, 47 impressions, position 34.6.
+
+### What the article audit found
+
+Dylan audit_article on Dec 18, 2026 scored `/insights/student-influencer-marketing` 93. It failed paragraph length: 15 of 28 paragraphs were over 3 sentences. Paragraph runs already passed, and the longest run was 4.
+
+`/insights/student-brand-reps` scored 83. It failed paragraph length (6 of 36 paragraphs over 3 sentences) and five paragraph runs, including after "Define the job before you recruit", "Recruit for campus fit, not only follower count", and "Give reps a field brief they can actually use". The meta description length was a warning only, and that field stays.
+
+`/insights/college-marketing-for-streaming-brands` scored 83. It failed paragraph length (11 of 22 paragraphs over 3 sentences) and a 5-paragraph run after the H1, before the first H2. The meta description length was a warning only, and that field stays.
+
+### Which anchors and case studies were added
+
+`/insights/student-influencer-marketing` adds one exact anchor, "campus creators", to `/insights/college-creator-marketing-agency`, and one exact anchor, "college marketing company", to `/insights/college-marketing-agency`. It links `/work/polymarket-night-school-promo-codes`. The only figures are the results lines on that page: through Oct 8, 2026, the five codes delivered 449 new Polymarket accounts, and 336 of them (75%) placed at least one trade, for 4,911 trades in total.
+
+`/insights/student-brand-reps` adds one semantic anchor, "college creator marketing", to `/insights/college-creator-marketing-agency`, and one semantic anchor, "campus marketing company", to `/insights/college-marketing-agency`. It links `/work/beatbox-austin-takeover-camp-on-west`. The only sales figures are the ones on that page: CAMP on West's POS recorded 246 BeatBox items sold that night, 233 all-flavors units and 13 BeatBox cocktails.
+
+`/insights/college-marketing-for-streaming-brands` replaces the money-page anchor "college advertising agency" with the exact anchor "college ad agency", still pointing at `/insights/college-marketing-agency`. It adds one exact anchor, "campus creators", to `/insights/college-creator-marketing-agency`. It links `/work/night-school-tour-fall-2026-nutrl-beatbox`, and the only figures are the Oct 13 recap line (13 shows from Aug 17 to Oct 10, 2026, across 12 campus markets in 10 states) and 3,232,103 organic content views across 91 Instagram posts and 16 TikTok videos.
+
+### What stayed the same
+
+Paragraphs over 3 sentences were split. New H3s keep every run at 4 paragraphs or fewer, including the excerpt before the first heading. Titles, meta titles, meta descriptions, H1s, and slugs are unchanged.
+
+`date` stays 2026-08-28, 2026-08-03, and 2026-12-01. `dateModified` is 2026-12-18 on all three, so those sitemap `lastmod` values and Article JSON-LD `dateModified` values are 2026-12-18. `/insights` was already 2026-12-18.
+
+The student-influencers hub already follows the newest child revision, which is 2026-12-18 because `/insights/college-creator-marketing-agency` is on that hub. `/insights/student-influencer-marketing` is on the same hub, so the hub stays 2026-12-18. `/insights/student-brand-reps` and `/insights/college-marketing-for-streaming-brands` are not on a topic hub, and the retired campus-strategy hub has no lastmod to move.
+
+### What was not added
+
+No new statistic, client, result, review, or price. Event sponsorship stays $1,000 to $150,000. Ambassador programs and product placement stay a custom quote based on campuses and scope.
+
+The byline stays Shane Michelon, Founder. Inquiry stays the form. `content/seo/publish-log.md`, `content/seo/autopublish-state.json`, `content/seo/keyword-map.md`, and `scripts/collegiate_seo_autopublish.py` were not edited.
+
 ## 2026-12-18 — Consolidate college street teams and on-campus activation internal links
 
 Google Search Console, sc-domain:collegiateagency.com, pulled Dec 18, 2026 1:15 PM ET. "college street teams" moved from 5.0 (5 impressions) on Dec 3-9 to 55.2 (18 impressions) on Dec 10-16. `/insights/college-street-team-marketing` still holds position 1.7 (3 impressions). `/insights/spring-semester-campus-marketing` split 2 impressions at position 84.0. "on-campus activation" moved from 5.0 (5 impressions) on Dec 3-9 to 38.4 (13 impressions) on Dec 10-16. `/insights/campus-brand-activation-agency` holds position 7.7 (6 impressions). `/insights/campus-activation-ideas` split 2 impressions at position 81.0.
