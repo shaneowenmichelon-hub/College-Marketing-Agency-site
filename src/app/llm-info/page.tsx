@@ -16,7 +16,7 @@ import {
   llmInfoStatsTableRows,
 } from "@/lib/llm-info";
 import { pageMetadata, resolveDocumentTitle } from "@/lib/seo";
-import { siteConfig } from "@/site.config";
+import { pricing, siteConfig } from "@/site.config";
 
 const description = llmInfoDescription();
 
@@ -65,9 +65,9 @@ export default function LlmInfoPage() {
       </Section>
 
       <Section tone="muted">
-        <h2 className="text-balance font-display text-display-sm font-bold text-ink">Services and canonical pricing</h2>
+        <h2 className="text-balance font-display text-display-sm font-bold text-ink">Services and how campaigns are scoped</h2>
         <p className="mt-4 max-w-3xl text-base leading-relaxed text-[color:var(--muted-on-light)]">
-          These rates are the published rates on the{" "}
+          Event sponsorship runs from {pricing.events.range}, and everything else is a custom quote. The scope is on the{" "}
           <Link href="/pricing" className={linkClass}>
             pricing page
           </Link>
@@ -81,8 +81,8 @@ export default function LlmInfoPage() {
           <ArticleTable
             block={{
               type: "table",
-              caption: "Published Collegiate Agency rates",
-              columns: ["Service", "Published rate", "What that rate includes"],
+              caption: "How Collegiate Agency scopes a campaign",
+              columns: ["Service", "How it is scoped", "What that includes"],
               rows: llmInfoPricingTableRows(),
             }}
           />

@@ -116,7 +116,7 @@ export function servicesHubFaqs(): ServiceFaq[] {
     },
     {
       question: "What does Collegiate Agency offer as a campus marketing agency?",
-      answer: `${siteConfig.companyName} offers [campus events and activations](/services/events), a vetted [brand ambassador](/services/brand-ambassadors) network of ${ambassadors} student ambassadors, and [Greek-life product placement](/services/product-placement). A brand can run one channel or stack them. Published rates for each channel are on the [pricing](/pricing) page.`,
+      answer: `${siteConfig.companyName} offers [campus events and activations](/services/events), a vetted [brand ambassador](/services/brand-ambassadors) network of ${ambassadors} student ambassadors, and [Greek-life product placement](/services/product-placement). A brand can run one channel or stack them. Event sponsorship runs from $1,000 to $150,000, and everything else is a custom quote on the [pricing](/pricing) page.`,
     },
     {
       question: "How much does a Collegiate Agency campus campaign cost?",
@@ -124,7 +124,7 @@ export function servicesHubFaqs(): ServiceFaq[] {
     },
     {
       question: "How fast can Collegiate Agency launch campus marketing?",
-      answer: `${siteConfig.companyName} publishes ${speed.value} from a ${speed.label}. ${siteConfig.companyName} replies within one business day with a tailored plan and firm pricing after a brand [gets in touch](/contact) or [builds a campaign](/build-a-campaign).`,
+      answer: `${siteConfig.companyName} publishes ${speed.value} from a ${speed.label}. ${siteConfig.companyName} replies within one business day with a custom quote (events $1,000 to $150,000) after a brand [gets in touch](/contact) or [builds a campaign](/build-a-campaign).`,
     },
     {
       question: "Where does Collegiate Agency run campus marketing?",
@@ -172,7 +172,7 @@ export function servicesHubReading(): ServiceReading {
           { text: "brand ambassadors", href: "/services/brand-ambassadors" },
           { text: ", and " },
           { text: "product placement", href: "/services/product-placement" },
-          { text: ". Published rates are on the " },
+          { text: ". Event sponsorship runs from $1,000 to $150,000, and everything else is a custom quote. See the " },
           { text: "pricing", href: "/pricing" },
           { text: " page. Then " },
           { text: "build a campaign", href: "/build-a-campaign" },

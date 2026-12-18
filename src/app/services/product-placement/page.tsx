@@ -20,7 +20,7 @@ export default function ProductPlacementPage() {
       intro="Collegiate Agency places product with a sorority (chapter), with dedicated media deliverables for each sorority (chapter). The quote is custom, based on campuses and scope."
       overview={[
         "Product goes to campus social leaders and a sorority (chapter), instead of only appearing on a flyer after the fact. Each sorority (chapter) gets its own media deliverables.",
-        `A brand chooses campuses from the published network of ${getStat("campuses")} campuses, or names the campuses that matter, then sets how many sororities (chapters) to include. The quote is custom, based on campuses and scope, and Collegiate Agency confirms firm pricing within one business day.`,
+        `A brand chooses campuses from the published network of ${getStat("campuses")} campuses, or names the campuses that matter, then sets how many sororities (chapters) to include. The quote is custom, based on campuses and scope, and Collegiate Agency confirms a custom quote (events $1,000 to $150,000) within one business day.`,
       ]}
       tacticsHeading="What a sorority (chapter) placement includes."
       tactics={[
@@ -38,7 +38,7 @@ export default function ProductPlacementPage() {
         },
         {
           title: "Sorority count",
-          body: "A brand sets how many sororities (chapters) to include. Each one uses the same published rate.",
+          body: "A brand sets how many sororities (chapters) to include. Each one is a custom quote based on campuses and scope.",
         },
         {
           title: "Student organisations",
@@ -46,7 +46,7 @@ export default function ProductPlacementPage() {
         },
         {
           title: "Stack it with ambassadors",
-          body: "Product placement is an add-on on the ambassador rate, and the campaign builder can include both.",
+          body: "Product placement is an add-on on the ambassador quote, and the campaign builder can include both.",
         },
       ]}
       processHeading="How a placement gets scoped."
@@ -65,7 +65,7 @@ export default function ProductPlacementPage() {
         },
         {
           title: "Confirm the price",
-          body: "Collegiate Agency replies within one business day with a tailored plan and firm pricing.",
+          body: "Collegiate Agency replies within one business day with a custom quote (events $1,000 to $150,000).",
         },
       ]}
       proof={[

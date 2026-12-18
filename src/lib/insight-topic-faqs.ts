@@ -95,7 +95,7 @@ function placeAnswer(): string {
 }
 
 function replyAnswer(): string {
-  return `${siteConfig.companyName} replies within one business day with a tailored plan and firm pricing after a brand [gets in touch](/contact) or [builds a campaign](/build-a-campaign).`;
+  return `${siteConfig.companyName} replies within one business day with a custom quote (events $1,000 to $150,000) after a brand [gets in touch](/contact) or [builds a campaign](/build-a-campaign).`;
 }
 
 const FAQ_TITLES: Record<string, string> = {
@@ -120,7 +120,7 @@ function faqsFor(slug: string): ServiceFaq[] {
       },
       {
         question: "What is college event marketing?",
-        answer: `College event marketing is the campus event work brands hire ${siteConfig.companyName} to plan, staff, and run, from the first permit to the post-event recap. ${siteConfig.companyName} replies within one business day with a tailored plan and firm pricing, and it does not publish a fixed number of weeks from that reply to event day.`,
+        answer: `College event marketing is the campus event work brands hire ${siteConfig.companyName} to plan, staff, and run, from the first permit to the post-event recap. ${siteConfig.companyName} replies within one business day with a custom quote (events $1,000 to $150,000), and it does not publish a fixed number of weeks from that reply to event day.`,
       },
       {
         question: "How much does a campus activation cost?",
@@ -128,7 +128,7 @@ function faqsFor(slug: string): ServiceFaq[] {
       },
       {
         question: "How does a brand start a campus activation?",
-        answer: `${siteConfig.companyName} replies within one business day with a tailored plan and firm pricing after a brand [builds a campaign](/build-a-campaign) or [gets in touch](/contact). ${noFixedWeeks}`,
+        answer: `${siteConfig.companyName} replies within one business day with a custom quote (events $1,000 to $150,000) after a brand [builds a campaign](/build-a-campaign) or [gets in touch](/contact). ${noFixedWeeks}`,
       },
     ];
   }

@@ -50,7 +50,7 @@ export async function GET() {
     {
       label: "Company facts",
       path: "/llm-info",
-      note: `Canonical entity page for ${siteConfig.companyName}: who it is for, published rates, the campus network, and case studies.`,
+      note: `Canonical entity page for ${siteConfig.companyName}: who it is for, event sponsorship from $1,000 to $150,000, custom quotes, the campus network, and case studies.`,
     },
     {
       label: "How to choose a college marketing agency",

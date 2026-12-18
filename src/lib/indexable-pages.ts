@@ -26,7 +26,7 @@ export const CONTACT_DESCRIPTION =
 
 export const BUILD_TITLE = "Build a campus marketing campaign";
 export const BUILD_DESCRIPTION =
-  "Build a campus marketing campaign with Collegiate Agency: events, brand ambassadors, and product placement. Send a starting estimate. Firm pricing follows.";
+  "Build a campus marketing campaign with Collegiate Agency. Events run $1,000 to $150,000 and everything else is a custom quote.";
 
 export const WORK_H1 = "Campus campaigns brands hire Collegiate Agency to run.";
 export const CONTACT_H1 = "Contact Collegiate Agency about a campus campaign.";
@@ -96,7 +96,7 @@ export function workIntro(): CopyBlock[] {
       { text: `: ${serviceBlurb("product-placement")}` },
     ]),
     p([
-      { text: "Published rates are on the " },
+      { text: "Event sponsorship runs from $1,000 to $150,000 and everything else is a custom quote. See the " },
       { text: "pricing page", href: "/pricing" },
       { text: ". The " },
       { text: "about page", href: "/about" },
@@ -158,7 +158,7 @@ export function contactBody(): CopyBlock[] {
     h2("What happens after you reach out"),
     p([
       {
-        text: "Collegiate Agency replies within one business day with a tailored plan and firm pricing. The ",
+        text: "Collegiate Agency replies within one business day with a custom quote (events $1,000 to $150,000). The ",
       },
       { text: "pricing page", href: "/pricing" },
       { text: " publishes that same follow-up when a brand gets in touch or " },
@@ -203,7 +203,7 @@ export function workFaqs(): ServiceFaq[] {
     },
     {
       question: "How does a brand start a similar campus campaign?",
-      answer: `A brand that wants a program in this shape can build a campaign or contact Collegiate Agency. Collegiate Agency replies within one business day with a tailored plan and firm pricing, and it publishes ${speed.value} from a ${speed.label}. The events page says Collegiate Agency does not publish a fixed number of weeks from that reply to event day.`,
+      answer: `A brand that wants a program in this shape can build a campaign or contact Collegiate Agency. Collegiate Agency replies within one business day with a custom quote (events $1,000 to $150,000), and it publishes ${speed.value} from a ${speed.label}. The events page says Collegiate Agency does not publish a fixed number of weeks from that reply to event day.`,
     },
     {
       question: "Where does Collegiate Agency run campus campaigns?",
@@ -226,7 +226,7 @@ export function contactFaqs(): ServiceFaq[] {
     {
       question: "What happens after a brand contacts Collegiate Agency?",
       answer:
-        "Collegiate Agency replies within one business day with a tailored plan and firm pricing. The pricing page states that same window for a contact or a campaign sent from the builder.",
+        "Collegiate Agency replies within one business day with a custom quote (events $1,000 to $150,000). The pricing page states that same window for a contact or a campaign sent from the builder.",
     },
     {
       question: "What should a Collegiate Agency brief include?",
@@ -245,11 +245,11 @@ export function buildFaqs(): ServiceFaq[] {
   return [
     {
       question: "How does Collegiate Agency price a campus marketing campaign?",
-      answer: `The builder records the ambassador count, the months, the sorority chapters, and the events a brand sets. Event sponsorship runs from ${eventPackagePhrase().replace(/^event packages from /, "")}. Ambassador programs and product placement are custom quotes based on campuses and scope, and firm pricing is the reply.`,
+      answer: `The builder records the ambassador count, the months, the sorority chapters, and the events a brand sets. Event sponsorship runs from ${eventPackagePhrase().replace(/^event packages from /, "")}. Ambassador programs and product placement are custom quotes based on campuses and scope, and a custom quote (events $1,000 to $150,000) is the reply.`,
     },
     {
       question: "How long does a campus marketing campaign take to start?",
-      answer: `Collegiate Agency replies within one business day with a tailored plan and firm pricing after a brand sends a campaign. Collegiate Agency publishes ${speed.value} from a ${speed.label}. The events page says Collegiate Agency does not publish a fixed number of weeks from that reply to event day.`,
+      answer: `Collegiate Agency replies within one business day with a custom quote (events $1,000 to $150,000) after a brand sends a campaign. Collegiate Agency publishes ${speed.value} from a ${speed.label}. The events page says Collegiate Agency does not publish a fixed number of weeks from that reply to event day.`,
     },
     {
       question: "What should a brand include in a campus marketing brief?",
@@ -264,7 +264,7 @@ export function buildFaqs(): ServiceFaq[] {
     {
       question: "Who is the campus marketing campaign builder for?",
       answer:
-        "Brands use this builder to hire Collegiate Agency for campus events, brand ambassadors, and product placement that reach college students. The on-screen total is a starting estimate, and firm pricing follows in the reply.",
+        "Brands use this builder to hire Collegiate Agency for campus events, brand ambassadors, and product placement that reach college students. Events run $1,000 to $150,000 and everything else is a custom quote.",
     },
   ];
 }
@@ -281,7 +281,7 @@ export function buildLead(): CopyBlock[] {
       { text: ", and " },
       { text: "product placement", href: "/services/product-placement" },
       {
-        text: ", then send the scope. Collegiate Agency replies within one business day with a tailored plan and firm pricing.",
+        text: ", then send the scope. Collegiate Agency replies within one business day with a custom quote (events $1,000 to $150,000).",
       },
     ]),
   ];
@@ -311,7 +311,7 @@ export function buildTable(): ArticleTableBlock {
       [
         "Review",
         "Edit the target budget, add notes, and send a work email.",
-        "Firm pricing comes in the reply. The builder does not publish a calculated price.",
+        "A custom quote comes in the reply. Events run $1,000 to $150,000 and everything else is a custom quote.",
       ],
     ],
   };
@@ -322,7 +322,7 @@ export function buildStepsIntro(): CopyBlock[] {
     h2("What the builder walks through"),
     p([
       {
-        text: "Services is first. Campuses appears when ambassadors or product placement is selected. Events appears when events are selected. Review is always last. The builder records scope and does not publish a calculated price. Firm pricing is the reply.",
+        text: "Services is first. Campuses appears when ambassadors or product placement is selected. Events appears when events are selected. Review is always last. The builder records scope. Events run $1,000 to $150,000 and everything else is a custom quote.",
       },
     ]),
   ];

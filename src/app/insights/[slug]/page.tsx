@@ -54,7 +54,7 @@ const SERVICE_CTA: Record<
   "brand-ambassadors": {
     heading: "Want ambassadors on your campuses?",
     blurb:
-      "We screen, verify and manage campus ambassadors, so brands get reliable representation rather than a gamble. Price a program in about a minute.",
+      "We screen, verify and manage campus ambassadors, so brands get reliable representation rather than a gamble. Events run $1,000 to $150,000. Everything else is a custom quote.",
     interest: serviceInterest("brand-ambassadors"),
     primary: {
       label: "Build a campaign",
@@ -65,7 +65,7 @@ const SERVICE_CTA: Record<
   events: {
     heading: "Planning a campus activation?",
     blurb:
-      "Plug into the Night School Tour and our welcome-week network across campus markets. Tell us the goal and we will come back with a plan and firm pricing.",
+      "Plug into the Night School Tour and our welcome-week network across campus markets. Tell us the goal and we will come back with a plan and a custom quote (events $1,000 to $150,000).",
     interest: serviceInterest("events"),
     primary: {
       label: "Book a call",
@@ -76,7 +76,7 @@ const SERVICE_CTA: Record<
   "product-placement": {
     heading: "Want product in students' hands?",
     blurb:
-      "Place product directly into campus events, student organizations, venues and ambassador-led content. Price a run across the campuses you care about.",
+      "Place product directly into campus events, student organizations, venues and ambassador-led content. Events run $1,000 to $150,000. Everything else is a custom quote.",
     interest: serviceInterest("product-placement"),
     primary: {
       label: "Build a campaign",

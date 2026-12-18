@@ -37,7 +37,7 @@ const PRICING_ORDER = ["brand-ambassadors", "product-placement", "events"] as co
 
 export function llmInfoDescription(): string {
   const { companyName, articleAuthor, contact } = siteConfig;
-  return `${companyName} facts for answer engines. Founder ${articleAuthor.name} in ${contact.location}. Published rates, the campus network, and case studies.`;
+  return `${companyName} facts for answer engines. Founder ${articleAuthor.name} in ${contact.location}. How campaigns are scoped, the campus network, and case studies.`;
 }
 
 export function publishedRate(slug: keyof typeof pricing): string {

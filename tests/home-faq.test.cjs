@@ -61,7 +61,7 @@ test("homepage FAQ is visible, matches FAQPage JSON-LD, and stays on published f
   assert.ok(specialists);
   const specialistsPlain = faqAnswerPlainText(specialists.answer);
   assert.doesNotMatch(specialistsPlain, /college marketing agency|campus marketing agency/);
-  assert.match(specialistsPlain, /within one business day with a tailored plan and firm pricing/);
+  assert.match(specialistsPlain, /within one business day with a custom quote \(events \$1,000 to \$150,000\)/);
   assert.equal(new Set(faqs.map((item) => item.question)).size, faqs.length);
 
   const html = renderToStaticMarkup(
