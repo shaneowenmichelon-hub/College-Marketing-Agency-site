@@ -420,3 +420,138 @@ test("December 18 ranking defense consolidates the head term and fixes paragraph
   );
   assert.equal(byLoc.get("https://collegiateagency.com/insights").lastModified.toISOString(), "2026-12-18T00:00:00.000Z");
 });
+
+test("street-team and on-campus activation links consolidate outside the review windows", () => {
+  const { getPost } = load(resolveSrc(path.join(__dirname, "../src/lib/content")));
+  const { insightTopicSitemapLastModified } = load(resolveSrc(path.join(__dirname, "../src/lib/insight-topics")));
+  const { default: sitemap } = load(resolveSrc(path.join(__dirname, "../src/lib/sitemap")));
+
+  function readableSentences(text) {
+    let normalized = text.replace(/\[([^\]]*)\]\(([^)]*)\)/g, "$1");
+    normalized = normalized.replace(/https?:\/\/\S+/gi, "");
+    normalized = normalized.replace(
+      /\b(?:Mr|Mrs|Ms|Dr|Prof|Sr|Jr|vs|etc|e\.g|i\.e|U\.S|U\.K|Inc|Ltd|Co|a\.m|p\.m)\./gi,
+      (match) => match.replaceAll(".", ""),
+    );
+    normalized = normalized.replace(/(\d)\.(?=\d)/g, "$1");
+    return normalized.split(/[.!?]+/).filter((part) => /[A-Za-z0-9]/.test(part)).length;
+  }
+
+  function bodyLinks(post) {
+    return post.body
+      .filter((block) => block.type === "p" || block.type === "ul" || block.type === "ol")
+      .flatMap((block) => {
+        const html = block.html || (block.items || []).join("\n");
+        return [...html.matchAll(/<a href="([^"]+)">([^<]+)<\/a>/g)].map((match) => ({
+          href: match[1],
+          anchor: match[2],
+        }));
+      });
+  }
+
+  const specs = {
+    "spring-semester-campus-marketing": {
+      title: "Spring Semester Campus Marketing: A January 2027 Hiring Guide",
+      metaTitle: "Spring Semester Campus Marketing",
+      metaDescription:
+        "Plan spring semester campus marketing for a January 2027 return. Brands staff each school by start date and set the indoor hour and the count in December.",
+      date: "2026-11-15",
+      links: [
+        ["/insights/college-street-team-marketing", "college street teams"],
+        ["/insights/college-marketing-agency", "college marketing agency"],
+        ["/work/night-school-tour-fall-2026-nutrl-beatbox", "Fall 2026 Night School Tour"],
+      ],
+      facts: [/13 shows from Aug 17 to Oct 10, 2026/, /12 campus markets in 10 states/],
+    },
+    "campus-event-staffing-agency": {
+      title: "Campus Event Staffing Agency: Hiring Guide",
+      metaTitle: "Campus Event Staffing Agency: Hiring Guide",
+      metaDescription:
+        "Hire campus event staff with clear roles, shift coverage, training, backup terms, and timekeeping checks before you approve a vendor.",
+      date: "2026-09-11",
+      links: [
+        ["/insights/college-street-team-marketing", "college street teams"],
+        ["/insights/college-marketing-agency", "campus marketing agency"],
+        ["/work/beatbox-austin-takeover-camp-on-west", "BeatBox Austin takeover at CAMP on West"],
+      ],
+      facts: [/246 BeatBox items sold that night/, /233 all-flavors units and 13 BeatBox cocktails/],
+    },
+    "campus-activation-ideas": {
+      title: "Campus Activation Ideas That Students Actually Join",
+      metaTitle: "Campus Activation Ideas for Brands",
+      metaDescription:
+        "Fresh campus activation ideas for brands — formats that draw students in, how to tie them to real campus moments, staffing, and capturing proof.",
+      date: "2026-09-03",
+      links: [
+        ["/insights/college-street-team-marketing", "campus street teams"],
+        ["/insights/campus-brand-activation-agency", "on-campus activation"],
+        ["/insights/college-marketing-agency", "college marketing agency"],
+        ["/work/beatbox-austin-takeover-camp-on-west", "BeatBox Austin takeover at CAMP on West"],
+      ],
+      facts: [
+        /On Friday, Oct 23, 2026, during the University of Mississippi vs\. UT Austin weekend/,
+        /246 BeatBox items sold that night: 233 all-flavors units and 13 BeatBox cocktails/,
+      ],
+    },
+  };
+
+  for (const [slug, spec] of Object.entries(specs)) {
+    const post = getPost(slug);
+    assert.equal(post.title, spec.title, slug);
+    assert.equal(post.metaTitle, spec.metaTitle, slug);
+    assert.equal(post.metaDescription, spec.metaDescription, slug);
+    assert.equal(post.date, spec.date, slug);
+    assert.equal(post.dateModified, "2026-12-18", slug);
+    assert.equal(post.body.some((block) => block.type === "h1"), false, slug);
+    assert.ok(readableSentences(post.excerpt) <= 3, `${slug} excerpt`);
+
+    let run = 1;
+    for (const block of post.body) {
+      if (block.type === "h2" || block.type === "h3") {
+        run = 0;
+        continue;
+      }
+      if (block.type !== "p") continue;
+      run += 1;
+      const text = plain(block.html);
+      const count = readableSentences(text);
+      assert.ok(count <= 3, `${slug} has ${count} sentences: ${text.slice(0, 90)}`);
+      assert.ok(run <= 4, `${slug} run of ${run}: ${text.slice(0, 80)}`);
+    }
+
+    const links = bodyLinks(post);
+    for (const [href, anchor] of spec.links) {
+      const hits = links.filter((link) => link.href === href && link.anchor === anchor);
+      assert.equal(hits.length, 1, `${slug} ${anchor}`);
+    }
+    const body = post.body
+      .filter((block) => block.type === "p")
+      .map((block) => plain(block.html))
+      .join("\n");
+    for (const fact of spec.facts) assert.match(body, fact, slug);
+  }
+
+  const street = getPost("college-street-team-marketing");
+  assert.equal(street.dateModified, "2026-12-13");
+  assert.match(
+    street.body.map((block) => block.html || "").join("\n"),
+    /<a href="\/insights\/campus-event-staffing-agency">campus event staffing agency guide<\/a>/,
+  );
+  const activation = getPost("campus-brand-activation-agency");
+  assert.equal(activation.dateModified, "2026-12-17");
+  assert.equal(activation.title, "Campus Activation Agency: On-Campus Brand Activation Checklist");
+
+  const byLoc = new Map(sitemap().map((entry) => [entry.url, entry]));
+  for (const slug of Object.keys(specs)) {
+    assert.equal(
+      byLoc.get(`https://collegiateagency.com/insights/${slug}`).lastModified.toISOString(),
+      "2026-12-18T00:00:00.000Z",
+      slug,
+    );
+  }
+  assert.equal(insightTopicSitemapLastModified("campus-events-and-activations"), "2026-12-18");
+  assert.equal(
+    byLoc.get("https://collegiateagency.com/insights/topics/campus-events-and-activations").lastModified.toISOString(),
+    "2026-12-18T00:00:00.000Z",
+  );
+});
