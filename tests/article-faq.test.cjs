@@ -300,6 +300,9 @@ test("commercial articles render one FAQPage whose text matches the visible FAQ"
       "spring-semester-campus-marketing",
       "campus-event-staffing-agency",
       "campus-activation-ideas",
+      "student-influencer-marketing",
+      "student-brand-reps",
+      "college-marketing-for-streaming-brands",
     ]);
     const revisedOn = rankingDefenseDec18.has(slug)
       ? "2026-12-18"
@@ -765,7 +768,7 @@ test("third striking-distance batch renders one FAQPage from the rewritten FAQ",
         ? "2026-12-17"
         : slug === "campus-product-sampling-ideas"
           ? "2026-12-10"
-          : slug === "campus-activation-ideas"
+          : slug === "campus-activation-ideas" || slug === "student-brand-reps"
             ? "2026-12-18"
             : "2026-11-22";
     assert.equal(post.dateModified, revised, slug);
