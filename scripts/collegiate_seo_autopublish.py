@@ -994,7 +994,6 @@ _PRICE_ALLOW = re.compile(
     r"|\$1,000-\$150,000"
     r"|\$175,000 in paid media value"
     r"|\$175,000 in estimated paid media value"
-    r"|on a \$50,000 sponsorship"
     r"|package was \$2,500"
     r"|\$2,500 package"
     r"|\$2,500 campaign"
@@ -1003,12 +1002,16 @@ _PRICE_ALLOW = re.compile(
 )
 _PRICE_TOKEN = re.compile(r"\$\d[\d,]*(?:\.\d+)?[kK]?")
 _JUS_COLLEGE = re.compile(r"jus[\s_-]?college", re.I)
+_NUTRL_NAME = re.compile(r"N[ÜU]TRL|NUTRL", re.I)
+_NUTRL_FEE = re.compile(r"\$50,?000|\$50[kK]")
 
 
 def validate_public_price_copy(text: str) -> None:
     """Fail on Jus College and on dollar prices other than the sponsorship range and campaign results."""
     if _JUS_COLLEGE.search(text):
         raise ValueError("jus-college")
+    if _NUTRL_NAME.search(text) and _NUTRL_FEE.search(text):
+        raise ValueError("nutrl-sponsorship-fee")
     leftover = _PRICE_TOKEN.findall(_PRICE_ALLOW.sub("", text))
     if leftover:
         raise ValueError("public-price:" + ",".join(leftover[:8]))

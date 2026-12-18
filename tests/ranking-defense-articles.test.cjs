@@ -345,7 +345,9 @@ test("December 18 ranking defense consolidates the head term and fixes paragraph
   assert.match(creatorBody, /75 additional cases through local organization partners/);
   assert.match(creatorBody, /425 total cases moved/);
   assert.match(creatorBody, /roughly 5M social insights/);
-  assert.match(creatorBody, /estimated \$175,000 in paid media value on a \$50,000 sponsorship/);
+  assert.match(creatorBody, /estimated \$175,000 in paid media value/);
+  assert.equal(creatorBody.includes("$50,000"), false);
+  assert.equal(/\$50[kK]/.test(creatorBody), false);
   assert.equal(creatorBody.includes("$35"), false);
   assert.match(creatorBody, /custom quote based on campuses and scope/);
   assert.match(creatorBody, /2 dedicated social posts/);

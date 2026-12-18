@@ -37,7 +37,7 @@ function BrandsPanel({
       </p>
       <p className="mt-4 text-sm font-semibold">
         <Link href="/pricing" className="text-accent">
-          See published pricing
+          Events run $1,000 to $150,000. Everything else is a custom quote.
         </Link>
       </p>
       <div className="mt-14 space-y-16 lg:space-y-24">

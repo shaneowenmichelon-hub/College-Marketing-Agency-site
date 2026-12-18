@@ -128,7 +128,9 @@ test("featured /work studies stay in order and off the homepage list", () => {
   );
   const nutrl = getCaseStudy("nutrl-night-school-tour-product-placement");
   assert.equal(nutrl.stat, "425");
-  assert.equal(nutrl.results.includes("$50,000"), true);
+  assert.equal(nutrl.results.includes("$50,000"), false);
+  assert.equal(nutrl.results.includes("$175,000"), true);
+  assert.equal(nutrl.metricFootnote.includes("$50,000"), false);
   assert.equal(allCaseStudies.some((study) => study.slug === "celsius-campus-sampling" && study.sample === true), true);
   const home = fs.readFileSync(path.join(root, "src/app/page.tsx"), "utf8");
   assert.match(home, /caseStudies\.map/);
