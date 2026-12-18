@@ -106,7 +106,11 @@ test("commercial articles render one FAQPage whose text matches the visible FAQ"
     const post = getPost(slug);
     assert.ok(post?.faq, slug);
     const maxFaq =
-      slug === "college-brand-ambassador-program" ? 7 : slug === "college-sports-marketing-agency" ? 6 : 5;
+      slug === "college-brand-ambassador-program"
+        ? 7
+        : slug === "college-sports-marketing-agency" || slug === "campus-product-launch"
+          ? 6
+          : 5;
     assert.ok(post.faq.length >= 3 && post.faq.length <= maxFaq, `${slug} ${post.faq.length}`);
     const buyerFaq = new Set([
       "college-marketing-agency",
@@ -290,7 +294,13 @@ test("commercial articles render one FAQPage whose text matches the visible FAQ"
       "college-marketing-for-beverage-brands",
       "college-event-marketing-agency",
     ]);
-    const revisedOn = run67.has(slug)
+    const rankingDefenseDec18 = new Set([
+      "college-creator-marketing-agency",
+      "campus-product-launch",
+    ]);
+    const revisedOn = rankingDefenseDec18.has(slug)
+      ? "2026-12-18"
+      : run67.has(slug)
       ? "2026-12-18"
       : answerFirst.has(slug)
       ? "2026-12-17"
@@ -451,7 +461,7 @@ test("striking-distance articles render one FAQPage whose Q&A matches the visibl
     "on-campus-product-sampling": [/student product sampling/i, /student product samples/i],
   };
   const hubs = {
-    "student-influencers": "2026-12-17",
+    "student-influencers": "2026-12-18",
     "campus-events-and-activations": "2026-12-17",
   };
 
@@ -486,7 +496,9 @@ test("striking-distance articles render one FAQPage whose Q&A matches the visibl
             ? "2026-12-17"
             : slug === "college-event-sponsorship"
             ? "2026-12-16"
-            : "2026-11-18";
+            : slug === "campus-product-launch"
+              ? "2026-12-18"
+              : "2026-11-18";
     assert.equal(post.dateModified, revised, slug);
     assert.equal(post.date === "2026-11-11", false, slug);
     const schemaItems = articleFaqSchemaItems(post.faq);
@@ -576,7 +588,7 @@ test("next striking-distance articles render one FAQPage from the rewritten FAQ"
   };
   const hubs = {
     "campus-events-and-activations": "2026-12-17",
-    "student-influencers": "2026-12-17",
+    "student-influencers": "2026-12-18",
   };
 
   const byLoc = new Map(sitemap().map((entry) => [entry.url, entry]));
@@ -718,7 +730,7 @@ test("third striking-distance batch renders one FAQPage from the rewritten FAQ",
   };
   const hubs = {
     "campus-events-and-activations": "2026-12-17",
-    "student-influencers": "2026-12-17",
+    "student-influencers": "2026-12-18",
   };
 
   const byLoc = new Map(sitemap().map((entry) => [entry.url, entry]));
