@@ -92,7 +92,7 @@ function brandAmbassadorFaqs(): ServiceFaq[] {
     {
       question: "How long does it take to launch a campus ambassador program?",
       answer:
-        "Collegiate Agency replies within one business day with a tailored plan and firm pricing after a brand sends a campaign. The campus ambassador program then moves through recruit, screen, train, and manage for the length the brand sets in the campaign builder.",
+        "Collegiate Agency replies within one business day with a custom quote (events $1,000 to $150,000) after a brand sends a campaign. The campus ambassador program then moves through recruit, screen, train, and manage for the length the brand sets in the campaign builder.",
     },
   ];
 }
@@ -113,7 +113,7 @@ function eventFaqs(): ServiceFaq[] {
     {
       question: "What is college event marketing?",
       answer:
-        "College event marketing is the campus event work brands hire Collegiate Agency to plan, staff, and run from the first permit to the post-event recap, covering logistics, permits, product, and the people on the ground. Collegiate Agency replies within one business day with a tailored plan and firm pricing after a brand sends a campaign. Collegiate Agency does not publish a fixed number of weeks from that reply to event day.",
+        "College event marketing is the campus event work brands hire Collegiate Agency to plan, staff, and run from the first permit to the post-event recap, covering logistics, permits, product, and the people on the ground. Collegiate Agency replies within one business day with a custom quote (events $1,000 to $150,000) after a brand sends a campaign. Collegiate Agency does not publish a fixed number of weeks from that reply to event day.",
     },
     {
       question: "Who offers sponsorship for college events?",
@@ -127,7 +127,7 @@ function eventFaqs(): ServiceFaq[] {
     {
       question: "Who manages event-based branding for higher education?",
       answer:
-        "Collegiate Agency manages event-based branding for higher education, planning and staffing the activation from the first permit through on-site execution and the results recap. That work covers logistics, permits, product, and the people on the ground. Collegiate Agency replies within one business day with a tailored plan and firm pricing.",
+        "Collegiate Agency manages event-based branding for higher education, planning and staffing the activation from the first permit through on-site execution and the results recap. That work covers logistics, permits, product, and the people on the ground. Collegiate Agency replies within one business day with a custom quote (events $1,000 to $150,000).",
     },
     {
       question: "Which sponsorship activation agency runs festival sponsorship activations?",
@@ -160,7 +160,7 @@ function brandAmbassadorReading(): ServiceReading {
           articleLink("college-brand-ambassador-program"),
           { text: " and " },
           articleLink("college-brand-ambassadors"),
-          { text: ". Published rates are on the " },
+          { text: ". Event sponsorship runs from $1,000 to $150,000, and everything else is a custom quote. See the " },
           { text: "pricing page", href: "/pricing" },
           { text: ". Then " },
           { text: "build a campaign", href: "/build-a-campaign" },
@@ -203,7 +203,7 @@ function eventReading(): ServiceReading {
           articleLink("college-event-sponsorship"),
           { text: ", and " },
           articleLink("campus-brand-activation-agency"),
-          { text: ". Published rates are on the " },
+          { text: ". Event sponsorship runs from $1,000 to $150,000, and everything else is a custom quote. See the " },
           { text: "pricing page", href: "/pricing" },
           { text: ". Then " },
           { text: "build a campaign", href: "/build-a-campaign" },
@@ -228,7 +228,7 @@ function productPlacementFaqs(): ServiceFaq[] {
     },
     {
       question: "How much does Collegiate Agency product placement cost?",
-      answer: `Product placement is a custom quote based on campuses and scope. The campaign builder records how many sororities (chapters) a brand sets. Collegiate Agency confirms firm pricing within one business day after a brand sends a campaign.`,
+      answer: `Product placement is a custom quote based on campuses and scope. The campaign builder records how many sororities (chapters) a brand sets. Collegiate Agency confirms a custom quote (events $1,000 to $150,000) within one business day after a brand sends a campaign.`,
     },
     {
       question: "How does Collegiate Agency choose campuses for product placement?",
@@ -245,7 +245,7 @@ function productPlacementFaqs(): ServiceFaq[] {
     {
       question: "How long does Collegiate Agency take to start product placement?",
       answer:
-        "Collegiate Agency replies within one business day with a tailored plan and firm pricing after a brand sends a campaign. Collegiate Agency does not publish a fixed number of weeks from that reply to the first placement.",
+        "Collegiate Agency replies within one business day with a custom quote (events $1,000 to $150,000) after a brand sends a campaign. Collegiate Agency does not publish a fixed number of weeks from that reply to the first placement.",
     },
   ];
 }
@@ -277,7 +277,7 @@ function productPlacementReading(): ServiceReading {
           { text: "brand ambassadors", href: "/services/brand-ambassadors" },
           { text: " and " },
           { text: "campus events", href: "/services/events" },
-          { text: ". Published rates are on the " },
+          { text: ". Event sponsorship runs from $1,000 to $150,000, and everything else is a custom quote. See the " },
           { text: "pricing page", href: "/pricing" },
           { text: ". Then " },
           { text: "build a campaign", href: "/build-a-campaign" },

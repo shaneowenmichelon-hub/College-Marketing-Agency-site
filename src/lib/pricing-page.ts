@@ -76,15 +76,15 @@ export function pricingFaqs(): ServiceFaq[] {
     },
     {
       question: "How does the Collegiate Agency campaign builder estimate a price?",
-      answer: `The campaign builder records campuses, ambassador counts, months, sorority chapters, and events. It does not publish a calculated price. Collegiate Agency replies within one business day with a tailored plan and firm pricing.`,
+      answer: `The campaign builder records campuses, ambassador counts, months, sorority chapters, and events. It does not publish a calculated price. Collegiate Agency replies within one business day with a custom quote (events $1,000 to $150,000).`,
     },
     {
       question: "Does Collegiate Agency publish a discount?",
       answer: `Collegiate Agency does not publish a discount. Event sponsorship runs from ${min} to ${max}. Ambassador programs and product placement are custom quotes based on campuses and scope.`,
     },
     {
-      question: "How does a brand get firm pricing from Collegiate Agency?",
-      answer: `A brand can build a campaign or contact Collegiate Agency. The published network covers ${campuses} campuses a brand can choose from. Collegiate Agency replies within one business day with a tailored plan and firm pricing.`,
+      question: "How does a brand get a custom quote from Collegiate Agency?",
+      answer: `A brand can build a campaign or contact Collegiate Agency. The published network covers ${campuses} campuses a brand can choose from. Collegiate Agency replies within one business day with a custom quote (events $1,000 to $150,000).`,
     },
   ];
 }
@@ -122,7 +122,7 @@ function wordCount(text: string): number {
 /** Quotable answer under the H1. The event range is the only dollar amount. 40–70 words. */
 export function pricingCostAnswer(): string {
   const { min, max } = eventBounds();
-  const text = `A campus marketing campaign is scoped from the campuses, the crew, and the dates in the brief. Event sponsorship runs from ${min} to ${max}. Ambassador programs and product placement are custom quotes based on campuses and scope. Contact Collegiate Agency. Firm pricing follows within one business day.`;
+  const text = `A campus marketing campaign is scoped from the campuses, the crew, and the dates in the brief. Event sponsorship runs from ${min} to ${max}. Ambassador programs and product placement are custom quotes based on campuses and scope. Contact Collegiate Agency. A custom quote follows within one business day.`;
   const words = wordCount(text);
   if (words < 40 || words > 70) {
     throw new Error(`pricing cost answer is ${words} words; expected 40-70`);
@@ -132,7 +132,7 @@ export function pricingCostAnswer(): string {
 
 /** Scope note under the cost answer. No calculated dollar total. */
 export function pricingCostExample(): string {
-  return "Send the campuses, the crew, and the dates. Collegiate Agency replies with firm pricing within one business day.";
+  return "Send the campuses, the crew, and the dates. Collegiate Agency replies within one business day with a custom quote. Events run $1,000 to $150,000 and everything else is a custom quote.";
 }
 
 export function pricingIntro(): string {

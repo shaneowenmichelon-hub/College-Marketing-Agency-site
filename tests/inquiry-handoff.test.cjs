@@ -206,7 +206,7 @@ test("brand Get Started labels name the next step and keep their destinations", 
 test("the hero and about closer repeat the published one-business-day reply", () => {
   assert.equal(
     handoff.INQUIRY_BRIEF_LINE,
-    "Send a short brief. Collegiate Agency replies within one business day with a tailored plan and firm pricing.",
+    "Send a short brief. Collegiate Agency replies within one business day with a custom quote (events $1,000 to $150,000).",
   );
   assert.match(read("src/components/home/Hero.tsx"), /INQUIRY_BRIEF_LINE/);
   assert.match(read("src/app/about/page.tsx"), /note=\{INQUIRY_BRIEF_LINE\}/);

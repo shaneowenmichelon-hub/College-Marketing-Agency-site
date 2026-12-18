@@ -134,7 +134,7 @@ export default function AboutPage() {
             <Link href="/services" className={linkClass}>
               services
             </Link>{" "}
-            page. Published rates for ambassadors, product placement, and events are on the{" "}
+            page. Event sponsorship runs from $1,000 to $150,000, and everything else is a custom quote. Scope is on the{" "}
             <Link href="/pricing" className={linkClass}>
               pricing
             </Link>{" "}

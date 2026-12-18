@@ -92,7 +92,7 @@ test("pricing page uses only published rates and a visible FAQ", () => {
   assert.ok(answerWords.length >= 40 && answerWords.length <= 70, String(answerWords.length));
   assert.equal(
     pricingCostExample(),
-    "Send the campuses, the crew, and the dates. Collegiate Agency replies with firm pricing within one business day.",
+    "Send the campuses, the crew, and the dates. Collegiate Agency replies within one business day with a custom quote. Events run $1,000 to $150,000 and everything else is a custom quote.",
   );
   assert.deepEqual(
     faqs.map((item) => item.question),
@@ -102,7 +102,7 @@ test("pricing page uses only published rates and a visible FAQ", () => {
       "How much does a Collegiate Agency campus event cost?",
       "How does the Collegiate Agency campaign builder estimate a price?",
       "Does Collegiate Agency publish a discount?",
-      "How does a brand get firm pricing from Collegiate Agency?",
+      "How does a brand get a custom quote from Collegiate Agency?",
     ],
   );
   const reserved = new Set([

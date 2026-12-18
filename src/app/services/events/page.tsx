@@ -78,7 +78,7 @@ export default function EventsPage() {
             block={{
               type: "table",
               caption: "What campus event marketing includes, and the published event rate",
-              columns: ["What's included", "What it covers", "Published rate"],
+              columns: ["What's included", "What it covers", "How it is scoped"],
               rows: [
                 [
                   "Event package",

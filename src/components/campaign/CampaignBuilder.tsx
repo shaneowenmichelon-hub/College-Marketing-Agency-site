@@ -250,7 +250,7 @@ export function CampaignBuilder() {
         <h2 className="mt-6 font-display text-3xl font-bold text-ink">Campaign sent!</h2>
         <p className="mt-3 text-[color:var(--muted-on-light)]">
           We got your campaign build{contact.firstName ? `, ${contact.firstName}` : ""}. Our team will review it and
-          get back to you within one business day with a tailored plan and firm pricing.
+          get back to you within one business day with a custom quote (events $1,000 to $150,000).
         </p>
         <div className="mt-6 inline-flex items-center gap-2 rounded-[3px] border-2 border-ink bg-ink px-4 py-2 font-display text-xl font-bold text-[color:var(--accent-2)]">
           <Coins className="h-5 w-5" /> Custom quote

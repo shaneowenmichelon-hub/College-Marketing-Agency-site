@@ -108,7 +108,7 @@ export function homeFaqs(): ServiceFaq[] {
     },
     {
       question: "How fast can Collegiate Agency launch a campus campaign?",
-      answer: `${siteConfig.companyName} publishes ${speed.value} from a ${speed.label}. ${siteConfig.companyName} replies within one business day with a tailored plan and firm pricing after a brand gets in touch or sends a campaign.`,
+      answer: `${siteConfig.companyName} publishes ${speed.value} from a ${speed.label}. ${siteConfig.companyName} replies within one business day with a custom quote (events $1,000 to $150,000) after a brand gets in touch or sends a campaign.`,
     },
     {
       question: "Where does Collegiate Agency operate?",
@@ -120,7 +120,7 @@ export function homeFaqs(): ServiceFaq[] {
     },
     {
       question: "Where can brands hire reliable campus marketing specialists?",
-      answer: `Brands hire ${siteConfig.companyName}, a ${siteConfig.contact.location.split(",")[0].trim()} agency for campus marketing, when they need reliable specialists to run [campus events and activations](/services/events), a vetted [brand ambassador program](/services/brand-ambassadors), and Greek-life product placement across a published network of ${campuses} campuses. ${eventPackagePhrase().replace(/^./, (letter) => letter.toUpperCase())}, and ambassador programs and product placement are custom quotes based on campuses and scope. ${siteConfig.companyName} replies within one business day with a tailored plan and firm pricing.`,
+      answer: `Brands hire ${siteConfig.companyName}, a ${siteConfig.contact.location.split(",")[0].trim()} agency for campus marketing, when they need reliable specialists to run [campus events and activations](/services/events), a vetted [brand ambassador program](/services/brand-ambassadors), and Greek-life product placement across a published network of ${campuses} campuses. ${eventPackagePhrase().replace(/^./, (letter) => letter.toUpperCase())}, and ambassador programs and product placement are custom quotes based on campuses and scope. ${siteConfig.companyName} replies within one business day with a custom quote (events $1,000 to $150,000).`,
     },
   ];
   assertHomeFaqs(faqs);

@@ -129,7 +129,7 @@ export async function POST(request: Request) {
 
   const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
   const internalHtml = `<h2>New campaign build</h2><p><strong>${esc(who)}</strong>${company ? ` @ ${esc(company)}` : ""}<br/>${esc(email)}${phone ? ` · ${esc(phone)}` : ""}</p><pre style="font-family:ui-monospace,monospace;white-space:pre-wrap;background:#f4f4f6;padding:16px;border-radius:8px">${esc(summaryText)}</pre>`;
-  const confirmHtml = `<p>Hi${firstName ? ` ${esc(firstName)}` : ""},</p><p>Thanks for building a campaign with Collegiate Agency! Our team will review it and get back to you within one business day with a tailored plan and firm pricing.</p><p>Here's what you sent:</p><pre style="font-family:ui-monospace,monospace;white-space:pre-wrap;background:#f4f4f6;padding:16px;border-radius:8px">${esc(summaryText)}</pre><p>— The Collegiate Agency team</p>`;
+  const confirmHtml = `<p>Hi${firstName ? ` ${esc(firstName)}` : ""},</p><p>Thanks for building a campaign with Collegiate Agency! Our team will review it and get back to you within one business day with a custom quote (events $1,000 to $150,000).</p><p>Here's what you sent:</p><pre style="font-family:ui-monospace,monospace;white-space:pre-wrap;background:#f4f4f6;padding:16px;border-radius:8px">${esc(summaryText)}</pre><p>— The Collegiate Agency team</p>`;
 
   // Attempt the TEAM notification within the request (awaited) so it's reliably
   // sent; the sender confirmation goes after the response. sendEmail never throws.

@@ -50,8 +50,8 @@ const steps = [
     body: "The campaign builder records that scope. It does not publish a calculated price.",
   },
   {
-    title: "Get firm pricing",
-    body: "Collegiate Agency replies within one business day with a tailored plan and firm pricing.",
+    title: "Get a custom quote",
+    body: "Collegiate Agency replies within one business day. Events run $1,000 to $150,000 and everything else is a custom quote.",
   },
 ];
 
@@ -135,8 +135,8 @@ export default function PricingPage() {
 
       <CTASection
         eyebrow="Talk to the team"
-        title="Send the brief. Get firm pricing."
-        intro="Tell Collegiate Agency what you are launching. The reply is a tailored plan and firm pricing within one business day."
+        title="Send the brief. Get a custom quote."
+        intro="Tell Collegiate Agency what you are launching. Events run $1,000 to $150,000 and everything else is a custom quote. Contact us."
         primary={{ label: "Contact Collegiate Agency", href: "/contact", variant: "lime" }}
         secondary={{ label: "Build a campaign", href: "/build-a-campaign" }}
       />

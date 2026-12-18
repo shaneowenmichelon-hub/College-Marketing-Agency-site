@@ -174,8 +174,8 @@ test("work and build FAQs match one FAQPage and stay on published facts", () => 
     "Build a campus marketing campaign | Collegiate Agency",
   );
   assert.match(pages.BUILD_DESCRIPTION, /campus marketing campaign/);
-  assert.match(pages.BUILD_DESCRIPTION, /starting estimate/);
-  assert.match(pages.BUILD_DESCRIPTION, /Firm pricing follows/);
+  assert.match(pages.BUILD_DESCRIPTION, /\$1,000 to \$150,000/);
+  assert.match(pages.BUILD_DESCRIPTION, /custom quote/);
   assert.equal(pages.WORK_TITLE, "Campus Marketing Case Studies for Brands");
 
   for (const [label, faqs, pathName] of [
@@ -220,8 +220,8 @@ test("work and build FAQs match one FAQPage and stay on published facts", () => 
 
   const buildVisible = pages.buildFaqs().map((item) => `${item.question} ${item.answer}`).join(" ");
   assert.match(buildVisible, /campus marketing campaign/);
-  assert.match(buildVisible, /starting estimate/);
-  assert.match(buildVisible, /firm pricing/i);
+  assert.match(buildVisible, /\$1,000 to \$150,000/);
+  assert.match(buildVisible, /custom quote/i);
   assert.match(buildVisible, /what should a brand include in a campus marketing brief/i);
   assert.match(buildVisible, /which services can a brand combine/i);
   const workVisible = pages.workFaqs().map((item) => item.question).join(" ");
