@@ -297,6 +297,9 @@ test("commercial articles render one FAQPage whose text matches the visible FAQ"
     const rankingDefenseDec18 = new Set([
       "college-creator-marketing-agency",
       "campus-product-launch",
+      "spring-semester-campus-marketing",
+      "campus-event-staffing-agency",
+      "campus-activation-ideas",
     ]);
     const revisedOn = rankingDefenseDec18.has(slug)
       ? "2026-12-18"
@@ -462,7 +465,7 @@ test("striking-distance articles render one FAQPage whose Q&A matches the visibl
   };
   const hubs = {
     "student-influencers": "2026-12-18",
-    "campus-events-and-activations": "2026-12-17",
+    "campus-events-and-activations": "2026-12-18",
   };
 
   const byLoc = new Map(sitemap().map((entry) => [entry.url, entry]));
@@ -587,7 +590,7 @@ test("next striking-distance articles render one FAQPage from the rewritten FAQ"
     "college-tour-marketing": "2026-08-14",
   };
   const hubs = {
-    "campus-events-and-activations": "2026-12-17",
+    "campus-events-and-activations": "2026-12-18",
     "student-influencers": "2026-12-18",
   };
 
@@ -729,7 +732,7 @@ test("third striking-distance batch renders one FAQPage from the rewritten FAQ",
     "college-brand-ambassador-program": "2026-08-24",
   };
   const hubs = {
-    "campus-events-and-activations": "2026-12-17",
+    "campus-events-and-activations": "2026-12-18",
     "student-influencers": "2026-12-18",
   };
 
@@ -762,7 +765,9 @@ test("third striking-distance batch renders one FAQPage from the rewritten FAQ",
         ? "2026-12-17"
         : slug === "campus-product-sampling-ideas"
           ? "2026-12-10"
-          : "2026-11-22";
+          : slug === "campus-activation-ideas"
+            ? "2026-12-18"
+            : "2026-11-22";
     assert.equal(post.dateModified, revised, slug);
     assert.equal(post.date, published[slug], slug);
     assert.equal(post.author, "Shane Michelon", slug);
