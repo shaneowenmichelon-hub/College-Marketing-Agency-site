@@ -97,10 +97,10 @@ test("host match is the exact public alias, not a preview or the apex", async ()
   assert.equal(matches("college-marketing-agency-site-ksro.vercel.app"), true);
   assert.equal(matches("collegiateagency.com"), false);
   assert.equal(matches("www.collegiateagency.com"), false);
-  assert.equal(matches("college-marketing-agency-site-jus-college-aponsorship.vercel.app"), false);
-  assert.equal(matches("college-marketing-agency-site-s8tw-jus-college-aponsorship.vercel.app"), false);
-  assert.equal(matches("college-marketing-agency-site-1y7hf095z-jus-college-aponsorship.vercel.app"), false);
-  assert.equal(matches("college-marketing-agency-sit-git-6f16d0-jus-college-aponsorship.vercel.app"), false);
+  assert.equal(matches("college-marketing-agency-site-preview-sponsorship.vercel.app"), false);
+  assert.equal(matches("college-marketing-agency-site-s8tw-preview-sponsorship.vercel.app"), false);
+  assert.equal(matches("college-marketing-agency-site-1y7hf095z-preview-sponsorship.vercel.app"), false);
+  assert.equal(matches("college-marketing-agency-sit-git-6f16d0-preview-sponsorship.vercel.app"), false);
   assert.equal(matches("college-marketing-agency-site-git-cursor-vercel-app-host-redirect-eafd.vercel.app"), false);
 
   // Next wraps the value in ^$, so an already-anchored pattern must still be exact.
@@ -112,7 +112,7 @@ test("host match is the exact public alias, not a preview or the apex", async ()
         wrapped.test("college-marketing-agency-site-ksro.vercel.app"),
       true,
     );
-    assert.equal(wrapped.test("college-marketing-agency-site-1y7hf095z-jus-college-aponsorship.vercel.app"), false);
+    assert.equal(wrapped.test("college-marketing-agency-site-1y7hf095z-preview-sponsorship.vercel.app"), false);
     assert.equal(wrapped.test("not-college-marketing-agency-site.vercel.app.evil.com"), false);
   }
 });

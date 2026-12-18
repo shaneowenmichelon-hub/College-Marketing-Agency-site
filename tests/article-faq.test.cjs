@@ -654,7 +654,7 @@ test("next striking-distance articles render one FAQPage from the rewritten FAQ"
     });
     const visible = `${questions.join(" ")} ${answers.join(" ")}`;
     for (const pattern of patterns) assert.match(visible, pattern, slug);
-    assert.doesNotMatch(visible, /1,000|intern|agency for students/i, slug);
+    assert.doesNotMatch(visible.replaceAll("$1,000 to $150,000", ""), /1,000|intern|agency for students/i, slug);
     assert.equal(
       byLoc.get(`https://collegiateagency.com/insights/${slug}`).lastModified.toISOString(),
       `${revised}T00:00:00.000Z`,
@@ -799,7 +799,7 @@ test("third striking-distance batch renders one FAQPage from the rewritten FAQ",
     });
     const visible = `${questions.join(" ")} ${answers.join(" ")}`;
     for (const pattern of patterns) assert.match(visible, pattern, slug);
-    assert.doesNotMatch(visible, /1,000|intern|agency for students/i, slug);
+    assert.doesNotMatch(visible.replaceAll("$1,000 to $150,000", ""), /1,000|intern|agency for students/i, slug);
     assert.equal(
       byLoc.get(`https://collegiateagency.com/insights/${slug}`).lastModified.toISOString(),
       `${revised}T00:00:00.000Z`,

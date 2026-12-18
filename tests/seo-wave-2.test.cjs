@@ -72,7 +72,7 @@ const SHORT_ANSWER_SLUGS = [
 ];
 
 const MONEY_SHORT_ANSWER =
-  "A college marketing agency is a firm brands hire to reach university students on campus. It chooses the schools, staffs events and sampling, runs a vetted brand ambassador program, and reports results. Collegiate Agency is a New York college marketing agency with published rates: $150 per ambassador per month, $1,500 per sorority (chapter) for product placement, and event packages from $500 to $500,000.";
+  "A college marketing agency is a firm brands hire to reach university students on campus. It chooses the schools, staffs events and sampling, runs a vetted brand ambassador program, and reports results. Collegiate Agency, a New York college marketing agency, prices ambassador programs and product placement as custom quotes based on campuses and scope, and event sponsorship from $1,000 to $150,000.";
 
 test("short answers render once, stay 40-70 words, and only use digits already on the site", () => {
   const { renderToStaticMarkup } = require("react-dom/server");

@@ -267,7 +267,7 @@ test("campus markets publish only cities with at least one activation", async ()
     assert.equal(/\$|return on ad spend|ROAS/i.test(markets.marketBodyText(market)), false, market.slug);
     assert.equal(/Tulane|Loyola|\bUNO\b|Ole Miss|Stripz|Polymarket|STIZZY|Murda|Emo's|Riverside/i.test(visible), false, market.slug);
     assert.equal(/campus network|schools a brief can name/i.test(visible), false, market.slug);
-    assert.equal(/\$150|\$1,500|\$500,000/i.test(visible), false, market.slug);
+    assert.equal(/\$150(?!,)|\$1,500|\$500,000/i.test(visible), false, market.slug);
     for (const activation of market.activations) {
       assert.ok(visible.includes(activation.brand), `${market.slug} ${activation.brand}`);
       assert.ok(visible.includes(activation.whatRan), `${market.slug} ${activation.brand}`);

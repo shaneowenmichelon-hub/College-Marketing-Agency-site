@@ -109,8 +109,6 @@ export function servicesHubFaqs(): ServiceFaq[] {
   const ambassadors = getStat("ambassadors");
   const campuses = campusCount();
   const speed = speedStat();
-  const ambassadorRate = publishedRate("brand-ambassadors");
-  const placementRate = publishedRate("product-placement");
   const faqs: ServiceFaq[] = [
     {
       question: "What is a campus marketing agency?",
@@ -122,7 +120,7 @@ export function servicesHubFaqs(): ServiceFaq[] {
     },
     {
       question: "How much does a Collegiate Agency campus campaign cost?",
-      answer: `${siteConfig.companyName} publishes ${ambassadorRate} for ambassadors, product placement at ${placementRate}, and ${eventPackagePhrase()}. A brief the rate table does not cover is quoted per campaign. A brand can compare those rates on the [pricing](/pricing) page or [build a campaign](/build-a-campaign).`,
+      answer: `${siteConfig.companyName} prices event sponsorship from ${eventPackagePhrase().replace(/^event packages from /, "")}. Ambassador programs and product placement are custom quotes based on campuses and scope. A brand can compare that scope on the [pricing](/pricing) page, and anything else is quoted per campaign.`,
     },
     {
       question: "How fast can Collegiate Agency launch campus marketing?",

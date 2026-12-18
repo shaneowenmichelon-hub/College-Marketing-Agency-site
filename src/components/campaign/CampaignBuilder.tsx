@@ -21,13 +21,7 @@ import {
 } from "lucide-react";
 import { InquiryTestimonial } from "@/components/InquiryTestimonial";
 import { Button } from "@/components/ui/Button";
-import {
-  AMBASSADOR_MONTHLY,
-  PRODUCT_PLACEMENT_PER_CHAPTER,
-  campaignEvents,
-  campaignSchools,
-  formatUSD,
-} from "@/lib/campaign-inventory";
+import { campaignEvents, campaignSchools } from "@/lib/campaign-inventory";
 import { cn, isValidEmail } from "@/lib/utils";
 import { trackEvent } from "@/lib/analytics";
 import { useAttribution } from "@/lib/client-forms";
@@ -48,7 +42,7 @@ const SERVICES: { key: ServiceKey; label: string; icon: typeof Users; blurb: str
     key: "product-placement",
     label: "Product placement on campus",
     icon: PackageOpen,
-    blurb: `Place product with a sorority (chapter). ${formatUSD(PRODUCT_PLACEMENT_PER_CHAPTER)} per sorority (chapter).`,
+    blurb: "Place product with a sorority (chapter). Custom quotes based on campuses and scope.",
     accent: "var(--magenta)",
     textOn: "text-white",
   },
@@ -56,7 +50,7 @@ const SERVICES: { key: ServiceKey; label: string; icon: typeof Users; blurb: str
     key: "ambassadors",
     label: "Ambassadors",
     icon: Users,
-    blurb: `Vetted students repping your brand where peers actually listen. ${formatUSD(AMBASSADOR_MONTHLY)} / ambassador / month.`,
+    blurb: "Vetted students repping your brand where peers actually listen. Custom quotes based on campuses and scope.",
     accent: "var(--accent-2)",
     textOn: "text-ink",
   },
@@ -162,18 +156,10 @@ export function CampaignBuilder() {
     () => Object.values(schoolStates).reduce((sum, s) => (s.selected ? sum + s.chapters : sum), 0),
     [schoolStates],
   );
-  const eventsCost = useMemo(
-    () =>
-      campaignEvents
-        .flatMap((g) => g.events)
-        .reduce((sum, e) => (selectedEvents[e.id] ? sum + e.minFee : sum), 0),
+  const selectedEventCount = useMemo(
+    () => campaignEvents.flatMap((g) => g.events).filter((e) => selectedEvents[e.id]).length,
     [selectedEvents],
   );
-
-  const ambCost = services.ambassadors ? totalAmbassadors * AMBASSADOR_MONTHLY * months : 0;
-  const ppCost = services["product-placement"] ? ppChapters * PRODUCT_PLACEMENT_PER_CHAPTER : 0;
-  const eventCost = services.events ? eventsCost : 0;
-  const estimate = ambCost + ppCost + eventCost;
 
   const anyService = services.events || services["product-placement"] || services.ambassadors;
 
@@ -228,9 +214,9 @@ export function CampaignBuilder() {
       events: campaignEvents
         .flatMap((g) => g.events)
         .filter((e) => selectedEvents[e.id])
-        .map((e) => ({ name: e.name, group: e.group, minFee: e.minFee })),
-      totals: { ambassadors: ambCost, productPlacement: ppCost, events: eventCost, estimate },
-      budget: budgetOverride.trim() || formatUSD(estimate),
+        .map((e) => ({ name: e.name, group: e.group, minFee: 0 })),
+      totals: { ambassadors: 0, productPlacement: 0, events: 0, estimate: 0 },
+      budget: budgetOverride.trim() || "Custom quote",
       notes: notes.trim(),
       contact,
       attribution,
@@ -267,7 +253,7 @@ export function CampaignBuilder() {
           get back to you within one business day with a tailored plan and firm pricing.
         </p>
         <div className="mt-6 inline-flex items-center gap-2 rounded-[3px] border-2 border-ink bg-ink px-4 py-2 font-display text-xl font-bold text-[color:var(--accent-2)]">
-          <Coins className="h-5 w-5" /> {budgetOverride.trim() || formatUSD(estimate)}
+          <Coins className="h-5 w-5" /> Custom quote
         </div>
       </div>
     );
@@ -283,18 +269,18 @@ export function CampaignBuilder() {
       eyebrow: `Step ${steps.indexOf("schools") + 1}`,
       title: "Pick your campuses.",
       intro: services.ambassadors
-        ? `Choose schools, then set how many ambassadors you want at each. Set a sorority (chapter) count anywhere you also want product placement (${formatUSD(PRODUCT_PLACEMENT_PER_CHAPTER)} per sorority (chapter)).`
-        : `Choose the campuses, then set how many sororities (chapters) you want at each (${formatUSD(PRODUCT_PLACEMENT_PER_CHAPTER)} per sorority (chapter)).`,
+        ? "Choose schools, then set how many ambassadors you want at each. Set a sorority (chapter) count anywhere you also want product placement. The quote is custom, based on campuses and scope."
+        : "Choose the campuses, then set how many sororities (chapters) you want at each. The quote is custom, based on campuses and scope.",
     },
     events: {
       eyebrow: `Step ${steps.indexOf("events") + 1}`,
       title: "Choose your events.",
-      intro: "Tap the events and trips you want in. Prices shown are the minimum base fee to get in the door.",
+      intro: "Tap the events and trips you want in. Event sponsorship runs from $1,000 to $150,000.",
     },
     review: {
       eyebrow: `Step ${steps.length}`,
       title: "Review & send.",
-      intro: "Here's your campaign and an estimated starting cost. Adjust the number, add notes, then send it to our team.",
+      intro: "Here's your campaign. Add notes, then send it. The quote is custom, based on campuses and scope.",
     },
   };
   const meta = stepMeta[step];
@@ -303,12 +289,12 @@ export function CampaignBuilder() {
     services:
       "Tap the marketing channels you want to run — pick one or stack all three. For example, tap “Event sponsorships” to get in front of students at a show, or “Ambassadors” to put students to work repping your brand. Selected cards turn colored with a checkmark. Hit Continue when you're set.",
     schools: services.ambassadors
-      ? `Tap a school to add it, then use – / + to set how many ambassadors you want there (e.g. 10 at Ohio State). Set the sorority (chapter) count for any campus where you also want product placed (${formatUSD(PRODUCT_PLACEMENT_PER_CHAPTER)} per sorority (chapter)). Set your total campaign length in months up top.`
-      : `Tap a school, then use – / + to set how many sororities (chapters) you want there. That's ${formatUSD(PRODUCT_PLACEMENT_PER_CHAPTER)} per sorority (chapter). For example, add Ohio State and LSU.`,
+      ? "Tap a school to add it, then use – / + to set how many ambassadors you want there (e.g. 10 at Ohio State). Set the sorority (chapter) count for any campus where you also want product placed. Set your total campaign length in months up top. The quote is custom, based on campuses and scope."
+      : "Tap a school, then use – / + to set how many sororities (chapters) you want there. For example, add Ohio State and LSU. The quote is custom, based on campuses and scope.",
     events:
-      "Tap any event or trip to add it to your plan — for example, pick “Night School Tour.” The price on each card is the minimum base fee to get in the door. Tap again to remove. Add as many as you like.",
+      "Tap any event or trip to add it to your plan — for example, pick “Night School Tour.” Event sponsorship runs from $1,000 to $150,000. Tap again to remove. Add as many as you like.",
     review:
-      "Here's your whole campaign with a running estimate. Want to name a different number? Edit the target budget. Add anything else in the notes, drop your email, then hit “Send my campaign” — we'll follow up within one business day.",
+      "Here's your whole campaign. Add anything else in the notes, drop your email, then hit “Send my campaign” — we'll follow up within one business day with a custom quote.",
   };
 
   const howItWorks = [
@@ -343,7 +329,7 @@ export function CampaignBuilder() {
           <div className="flex shrink-0 items-center gap-1.5 rounded-[3px] border-2 border-ink bg-ink px-2.5 py-1.5 sm:gap-2 sm:px-3">
             <Coins className="h-4 w-4 shrink-0 text-[color:var(--accent-2)]" />
             <span className="font-display text-sm font-bold text-[color:var(--accent-2)] sm:text-base">
-              {formatUSD(estimate)}
+              Custom quote
             </span>
           </div>
         </div>
@@ -426,7 +412,7 @@ export function CampaignBuilder() {
                   <span className="mono-label text-[11px] font-bold text-ink">Campaign length</span>
                   <Stepper value={months} onChange={setMonths} min={1} max={24} ariaLabel="months" />
                   <span className="text-sm text-[color:var(--muted-on-light)]">
-                    months · ambassadors bill at {formatUSD(AMBASSADOR_MONTHLY)}/month each
+                    months · custom quote based on campuses and scope
                   </span>
                 </div>
               )}
@@ -484,7 +470,7 @@ export function CampaignBuilder() {
                           {services["product-placement"] && (
                             <div className="flex items-center gap-3">
                               <span className="mono-label text-[10px] text-[color:var(--muted-on-light)]">
-                                Sororities (chapters) · {formatUSD(PRODUCT_PLACEMENT_PER_CHAPTER)} per sorority (chapter)
+                                Sororities (chapters)
                               </span>
                               <Stepper
                                 value={s.chapters}
@@ -580,7 +566,7 @@ export function CampaignBuilder() {
                     {totalAmbassadors > 0 ? (
                       <>
                         <p className="text-sm text-[color:var(--muted-on-light)]">
-                          {totalAmbassadors} ambassador{totalAmbassadors === 1 ? "" : "s"} × {formatUSD(AMBASSADOR_MONTHLY)} × {months} month{months === 1 ? "" : "s"}
+                          {totalAmbassadors} ambassador{totalAmbassadors === 1 ? "" : "s"} for {months} month{months === 1 ? "" : "s"}. Custom quote based on campuses and scope.
                         </p>
                         <ul className="mt-2 space-y-1 text-sm text-ink">
                           {Object.entries(schoolStates)
@@ -592,7 +578,7 @@ export function CampaignBuilder() {
                               </li>
                             ))}
                         </ul>
-                        <LineTotal label="Ambassadors subtotal" value={ambCost} />
+                        <p className="mt-3 border-t-2 border-ink/10 pt-3 text-sm text-ink">Custom quote. Contact us.</p>
                       </>
                     ) : (
                       <p className="text-sm text-[color:var(--muted-on-light)]">No ambassadors added yet.</p>
@@ -605,7 +591,7 @@ export function CampaignBuilder() {
                     {ppChapters > 0 ? (
                       <>
                         <p className="text-sm text-[color:var(--muted-on-light)]">
-                          {ppChapters} × {formatUSD(PRODUCT_PLACEMENT_PER_CHAPTER)} per sorority (chapter)
+                          {ppChapters} sororit{ppChapters === 1 ? "y" : "ies"} (chapter{ppChapters === 1 ? "" : "s"}). Custom quote based on campuses and scope.
                         </p>
                         <ul className="mt-2 space-y-1 text-sm text-ink">
                           {Object.entries(schoolStates)
@@ -613,13 +599,11 @@ export function CampaignBuilder() {
                             .map(([school, s]) => (
                               <li key={school} className="flex justify-between gap-3">
                                 <span>{school}</span>
-                                <span className="font-medium whitespace-nowrap">
-                                  {s.chapters} × {formatUSD(PRODUCT_PLACEMENT_PER_CHAPTER)} per sorority (chapter)
-                                </span>
+                                <span className="font-medium whitespace-nowrap">{s.chapters}</span>
                               </li>
                             ))}
                         </ul>
-                        <LineTotal label="Product placement subtotal" value={ppCost} />
+                        <p className="mt-3 border-t-2 border-ink/10 pt-3 text-sm text-ink">Custom quote. Contact us.</p>
                       </>
                     ) : (
                       <p className="text-sm text-[color:var(--muted-on-light)]">No sororities (chapters) added yet.</p>
@@ -629,7 +613,7 @@ export function CampaignBuilder() {
 
                 {services.events && (
                   <ReviewCard title="Events & trips" accent="var(--accent)">
-                    {eventCost > 0 ? (
+                    {selectedEventCount > 0 ? (
                       <>
                         <ul className="space-y-1 text-sm text-ink">
                           {campaignEvents
@@ -638,11 +622,13 @@ export function CampaignBuilder() {
                             .map((e) => (
                               <li key={e.id} className="flex justify-between gap-3">
                                 <span>{e.name}</span>
-                                <span className="font-medium whitespace-nowrap">{formatUSD(e.minFee)}</span>
+                                <span className="font-medium whitespace-nowrap">$1,000 to $150,000</span>
                               </li>
                             ))}
                         </ul>
-                        <LineTotal label="Events subtotal (base fees)" value={eventCost} />
+                        <p className="mt-3 border-t-2 border-ink/10 pt-3 text-sm text-ink">
+                          Event sponsorship runs from $1,000 to $150,000.
+                        </p>
                       </>
                     ) : (
                       <p className="text-sm text-[color:var(--muted-on-light)]">No events selected yet.</p>
@@ -669,21 +655,20 @@ export function CampaignBuilder() {
               {/* Estimate + contact + submit */}
               <div className="space-y-4">
                 <div className="rounded-[4px] border-2 border-ink bg-ink p-6 text-white shadow-[6px_6px_0_var(--accent-2)]">
-                  <p className="mono-label text-[11px] text-[color:var(--accent-2)]">Estimated starting cost</p>
-                  <p className="mt-2 font-display text-4xl font-bold text-[color:var(--accent-2)]">{formatUSD(estimate)}</p>
+                  <p className="mono-label text-[11px] text-[color:var(--accent-2)]">Quote</p>
+                  <p className="mt-2 font-display text-4xl font-bold text-[color:var(--accent-2)]">Custom quote</p>
                   <p className="mt-2 text-xs text-[color:var(--muted-on-dark)]">
-                    Starting estimate from base/minimum pricing. Final pricing is confirmed by our team.
+                    Custom quotes based on campuses and scope. Contact us. Final pricing is confirmed by our team.
                   </p>
                   <label htmlFor="budget" className="mono-label mt-5 block text-[10px] text-[color:var(--muted-on-dark)]">
-                    Adjust your target budget (optional)
+                    Notes on timing or priority campuses (optional)
                   </label>
                   <input
                     id="budget"
                     type="text"
-                    inputMode="numeric"
                     value={budgetOverride}
                     onChange={(e) => setBudgetOverride(e.target.value)}
-                    placeholder={formatUSD(estimate)}
+                    placeholder="Custom quote"
                     className="mt-1 w-full rounded-[3px] border-2 border-white/80 bg-white/10 p-2.5 text-base font-bold text-white placeholder:text-white/50 outline-none focus:border-[color:var(--accent-2)]"
                   />
                 </div>
@@ -816,11 +801,3 @@ function ReviewCard({ title, accent, children }: { title: string; accent: string
   );
 }
 
-function LineTotal({ label, value }: { label: string; value: number }) {
-  return (
-    <div className="mt-3 flex items-center justify-between border-t-2 border-ink/10 pt-3">
-      <span className="mono-label text-[10px] text-[color:var(--muted-on-light)]">{label}</span>
-      <span className="font-display text-lg font-bold text-ink">{formatUSD(value)}</span>
-    </div>
-  );
-}

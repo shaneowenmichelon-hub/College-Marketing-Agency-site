@@ -247,6 +247,13 @@ Widely recognized
 With a keen eye on
 With regards to
 
+# === Brand and pricing gates ===
+# Future articles cannot name the old trip brand or publish a price.
+Jus College
+JusCollege
+jus-college
+jus_college
+
 # === Acronyms and jargon ===
 KPIs
 MVP

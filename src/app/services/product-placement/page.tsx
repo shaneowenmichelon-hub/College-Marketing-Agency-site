@@ -1,15 +1,12 @@
 import { PackageOpen } from "lucide-react";
 import { ServicePage } from "@/components/services/ServicePage";
-import { getStat, pricing } from "@/site.config";
+import { getStat } from "@/site.config";
 import { pageMetadata } from "@/lib/seo";
-
-const rate = `${pricing["product-placement"].range} ${pricing["product-placement"].unit}`
-  .replace(/\s+/g, " ")
-  .trim();
 
 export const metadata = pageMetadata({
   title: "Greek life product placement",
-  description: `Greek-life product placement with dedicated media deliverables for each sorority (chapter). Collegiate Agency prices it at ${rate}.`,
+  description:
+    "Greek-life product placement with dedicated media deliverables for each sorority (chapter). Custom quotes based on campuses and scope.",
   path: "/services/product-placement",
 });
 
@@ -20,16 +17,16 @@ export default function ProductPlacementPage() {
       icon={PackageOpen}
       eyebrow="Product Placement"
       title="Product placed with Greek life and campus social leaders."
-      intro={`Collegiate Agency places product with a sorority (chapter), with dedicated media deliverables for each sorority (chapter). The published rate is ${rate}.`}
+      intro="Collegiate Agency places product with a sorority (chapter), with dedicated media deliverables for each sorority (chapter). The quote is custom, based on campuses and scope."
       overview={[
         "Product goes to campus social leaders and a sorority (chapter), instead of only appearing on a flyer after the fact. Each sorority (chapter) gets its own media deliverables.",
-        `A brand chooses campuses from the published network of ${getStat("campuses")} campuses, or names the campuses that matter, then sets how many sororities (chapters) to include. The campaign builder adds ${rate} for each sorority (chapter), and Collegiate Agency confirms firm pricing within one business day.`,
+        `A brand chooses campuses from the published network of ${getStat("campuses")} campuses, or names the campuses that matter, then sets how many sororities (chapters) to include. The quote is custom, based on campuses and scope, and Collegiate Agency confirms firm pricing within one business day.`,
       ]}
       tacticsHeading="What a sorority (chapter) placement includes."
       tactics={[
         {
-          title: "Priced per sorority (chapter)",
-          body: `The published rate is ${rate}.`,
+          title: "Quoted per sorority (chapter)",
+          body: "The quote is custom, based on campuses and scope. Contact us.",
         },
         {
           title: "Campus social leaders",
@@ -60,7 +57,7 @@ export default function ProductPlacementPage() {
         },
         {
           title: "Set the sororities",
-          body: `Each sorority (chapter) uses the published rate of ${rate}.`,
+          body: "Each sorority (chapter) is a custom quote based on campuses and scope.",
         },
         {
           title: "Collect the media",
@@ -73,7 +70,7 @@ export default function ProductPlacementPage() {
       ]}
       proof={[
         { value: getStat("campuses"), label: "campuses in the network" },
-        { value: pricing["product-placement"].range, label: "per sorority (chapter)" },
+        { value: "Custom", label: "quote per sorority (chapter)" },
       ]}
       secondaryCta={{ label: "See pricing", href: "/pricing" }}
       hidePedigree

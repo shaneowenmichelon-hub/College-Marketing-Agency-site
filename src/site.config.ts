@@ -219,11 +219,9 @@ export const siteConfig = {
 
   /** Budget ranges for the contact form. */
   budgetRanges: [
-    "Under $10k",
-    "$10k – $25k",
-    "$25k – $50k",
-    "$50k – $100k",
-    "$100k+",
+    "One campus",
+    "A few campuses",
+    "A season or a tour",
     "Not sure yet",
   ],
 } as const;
@@ -267,24 +265,27 @@ export type ServicePricing = {
   note: string;
 };
 
+/** The only public price. Ambassador programs and product placement are custom quotes. */
+export const EVENT_SPONSORSHIP_RANGE = "$1,000 to $150,000";
+
 export const pricing: Record<string, ServicePricing> = {
   events: {
-    range: "Packages from $500 to $500,000",
+    range: EVENT_SPONSORSHIP_RANGE,
     unit: "",
     included: "Event sponsorship",
-    note: "Single activations to full presenting sponsorships · see the event & trip inventory.",
+    note: "Custom quotes based on campuses and scope. Contact us.",
   },
   "product-placement": {
-    range: "$1,500",
-    unit: "per sorority (chapter)",
+    range: "Custom quote",
+    unit: "",
     included: "Product placement",
-    note: "One sorority (chapter), with dedicated media deliverables for that sorority (chapter).",
+    note: "Custom quotes based on campuses and scope. Contact us.",
   },
   "brand-ambassadors": {
-    range: "$150",
-    unit: "/ ambassador / month",
+    range: "Custom quote",
+    unit: "",
     included: "Ambassador program",
-    note: "2 dedicated social posts (flyers or videos) with links + brand tags · add-ons: localized paid media, product placement.",
+    note: "2 dedicated social posts (flyers or videos) with links and brand tags. Custom quotes based on campuses and scope. Contact us.",
   },
 };
 
@@ -358,7 +359,7 @@ export const servicesHub: ServicesHub = {
           ],
           [
             "Greek & student-club sponsorships",
-            "Access to our event & trip sponsorship inventory - ZMM Events, JusCollege, and Thaw Out",
+            "Access to our event and trip sponsorship inventory, including ZMM Events, destination trips, and Thaw Out",
           ],
         ],
         priceNote: priceNote("events"),
@@ -394,7 +395,7 @@ export const servicesHub: ServicesHub = {
         heading: "Product Placement",
         columns: [
           [
-            "$1,500 per sorority (chapter)",
+            "Custom quote based on campuses and scope",
             "Product placed with a sorority (chapter)",
             "Product placed directly with campus social leaders",
           ],
@@ -691,7 +692,7 @@ export type SponsorshipItem = {
   /**
    * Three-tier inventory (festival markets). When present, the card renders the
    * tier layout; when absent it falls back to the two-field base/presenting layout,
-   * keeping existing groups (ZMM, JusCollege, Venues) unchanged.
+   * keeping existing groups (ZMM, destination trips, venues) unchanged.
    */
   tiers?: SponsorshipTier[];
   /** Optional festival-market metadata. */
@@ -764,7 +765,7 @@ export type SponsorshipGroup = {
 const thawTiers: SponsorshipTier[] = [
   {
     name: "Presenting Sponsor",
-    price: "$25,000",
+    price: EVENT_SPONSORSHIP_RANGE,
     summary: '"Thaw Out Presented By [Brand]" - naming rights at that campus.',
     benefits: [
       'Festival named "Thaw Out Presented By [Brand]" at that campus',
@@ -779,7 +780,7 @@ const thawTiers: SponsorshipTier[] = [
   },
   {
     name: "Title Sponsor",
-    price: "$12,500",
+    price: EVENT_SPONSORSHIP_RANGE,
     summary: '"[Brand] Official [Category]" - exclusive category ownership, one per category per market.',
     exclusive: true,
     benefits: [
@@ -795,7 +796,7 @@ const thawTiers: SponsorshipTier[] = [
   },
   {
     name: "Founder Sponsor",
-    price: "$6,500",
+    price: EVENT_SPONSORSHIP_RANGE,
     summary: "Entry point for building campus presence or testing a market.",
     benefits: [
       "Logo on festival materials and digital assets",
@@ -831,147 +832,147 @@ export const eventSponsorships: {
     "Put your brand at the center of the moments students plan their whole year around.",
   groups: [
 {
-      id: "juscollege-trips",
-      title: "JusCollege Trips",
-      intro: "Annual destination-trip sponsorships formatted for easy comparison across spring break, senior trips, and custom travel programs.",
+      id: "destination-trips",
+      title: "Destination Trips",
+      intro: "Annual destination-trip sponsorships Collegiate Agency runs across spring break, senior trips, and custom travel programs. Event sponsorship runs from $1,000 to $150,000.",
       groupPricing: {
-        base: "From $10,000 per trip",
-        presenting: "Up to $50,000 per trip · Las Vegas up to $500,000",
+        base: EVENT_SPONSORSHIP_RANGE,
+        presenting: EVENT_SPONSORSHIP_RANGE,
       },
       items: [
         {
           name: "Puerto Vallarta - Spring Break",
           description: "Spring Break destination trip with a concentrated student travel audience.",
           valuePerEvent: "2,000+",
-          basePackage: "$10,000",
-          presentingSponsor: "$50,000",
-          baseDetail: "Per-trip sponsorship starting at $10,000.",
-          presentingDetail: "Per-trip premium/presenting sponsorship up to $50,000.",
+          basePackage: EVENT_SPONSORSHIP_RANGE,
+          presentingSponsor: EVENT_SPONSORSHIP_RANGE,
+          baseDetail: "Event sponsorship runs from $1,000 to $150,000.",
+          presentingDetail: "Event sponsorship runs from $1,000 to $150,000. The quote is custom, based on campuses and scope.",
           highlights: [
             "Spring Break destination trip",
             "College travel audience in a high-energy resort market",
             "Strong fit for beverage, travel, apparel, fintech, and lifestyle activations",
-            "Brand visibility can be packaged across any or all JusCollege trips",
+            "Brand visibility can be packaged across any or all of these trips",
           ],
         },
         {
           name: "Cancún - Spring Break",
           description: "Spring Break destination trip built around one of the largest college travel markets.",
           valuePerEvent: "3,000+",
-          basePackage: "$10,000",
-          presentingSponsor: "$50,000",
-          baseDetail: "Per-trip sponsorship starting at $10,000.",
-          presentingDetail: "Per-trip premium/presenting sponsorship up to $50,000.",
+          basePackage: EVENT_SPONSORSHIP_RANGE,
+          presentingSponsor: EVENT_SPONSORSHIP_RANGE,
+          baseDetail: "Event sponsorship runs from $1,000 to $150,000.",
+          presentingDetail: "Event sponsorship runs from $1,000 to $150,000. The quote is custom, based on campuses and scope.",
           highlights: [
             "Spring Break destination trip",
             "Large-format college travel audience",
             "Resort-market environment for sampling, hospitality, and content capture",
-            "Brand visibility can be packaged across any or all JusCollege trips",
+            "Brand visibility can be packaged across any or all of these trips",
           ],
         },
         {
           name: "Cabo - Spring Break",
           description: "Spring Break destination trip with a premium resort-market student audience.",
           valuePerEvent: "2,500+",
-          basePackage: "$10,000",
-          presentingSponsor: "$50,000",
-          baseDetail: "Per-trip sponsorship starting at $10,000.",
-          presentingDetail: "Per-trip premium/presenting sponsorship up to $50,000.",
+          basePackage: EVENT_SPONSORSHIP_RANGE,
+          presentingSponsor: EVENT_SPONSORSHIP_RANGE,
+          baseDetail: "Event sponsorship runs from $1,000 to $150,000.",
+          presentingDetail: "Event sponsorship runs from $1,000 to $150,000. The quote is custom, based on campuses and scope.",
           highlights: [
             "Spring Break destination trip",
             "Premium college travel and nightlife market",
             "Activation-friendly resort and party environment",
-            "Brand visibility can be packaged across any or all JusCollege trips",
+            "Brand visibility can be packaged across any or all of these trips",
           ],
         },
         {
           name: "Punta Cana - Spring Break",
           description: "Spring Break destination trip in a high-demand Caribbean resort market.",
           valuePerEvent: "2,000+",
-          basePackage: "$10,000",
-          presentingSponsor: "$50,000",
-          baseDetail: "Per-trip sponsorship starting at $10,000.",
-          presentingDetail: "Per-trip premium/presenting sponsorship up to $50,000.",
+          basePackage: EVENT_SPONSORSHIP_RANGE,
+          presentingSponsor: EVENT_SPONSORSHIP_RANGE,
+          baseDetail: "Event sponsorship runs from $1,000 to $150,000.",
+          presentingDetail: "Event sponsorship runs from $1,000 to $150,000. The quote is custom, based on campuses and scope.",
           highlights: [
             "Spring Break destination trip",
             "Caribbean resort-market student audience",
             "Strong fit for travel, beverage, wellness, and lifestyle sponsors",
-            "Brand visibility can be packaged across any or all JusCollege trips",
+            "Brand visibility can be packaged across any or all of these trips",
           ],
         },
         {
           name: "Miami - Spring Break",
           description: "Spring Break destination trip in a major nightlife and hospitality market.",
           valuePerEvent: "3,000+",
-          basePackage: "$10,000",
-          presentingSponsor: "$50,000",
-          baseDetail: "Per-trip sponsorship starting at $10,000.",
-          presentingDetail: "Per-trip premium/presenting sponsorship up to $50,000.",
+          basePackage: EVENT_SPONSORSHIP_RANGE,
+          presentingSponsor: EVENT_SPONSORSHIP_RANGE,
+          baseDetail: "Event sponsorship runs from $1,000 to $150,000.",
+          presentingDetail: "Event sponsorship runs from $1,000 to $150,000. The quote is custom, based on campuses and scope.",
           highlights: [
             "Spring Break destination trip",
             "Major U.S. nightlife and hospitality market",
             "Content-friendly student travel environment",
-            "Brand visibility can be packaged across any or all JusCollege trips",
+            "Brand visibility can be packaged across any or all of these trips",
           ],
         },
         {
           name: "Florida - Spring Break",
           description: "Spring Break destination trip across Florida student-travel markets.",
           valuePerEvent: "2,500+",
-          basePackage: "$10,000",
-          presentingSponsor: "$50,000",
-          baseDetail: "Per-trip sponsorship starting at $10,000.",
-          presentingDetail: "Per-trip premium/presenting sponsorship up to $50,000.",
+          basePackage: EVENT_SPONSORSHIP_RANGE,
+          presentingSponsor: EVENT_SPONSORSHIP_RANGE,
+          baseDetail: "Event sponsorship runs from $1,000 to $150,000.",
+          presentingDetail: "Event sponsorship runs from $1,000 to $150,000. The quote is custom, based on campuses and scope.",
           highlights: [
             "Spring Break destination trip",
             "Drive-market and fly-in student travel audience",
             "Flexible activation fit across beach, nightlife, and hospitality moments",
-            "Brand visibility can be packaged across any or all JusCollege trips",
+            "Brand visibility can be packaged across any or all of these trips",
           ],
         },
         {
           name: "Las Vegas - Senior Trip",
           description: "Senior-year celebration trip built around nightlife, hospitality, and milestone travel.",
           valuePerEvent: "2,500+",
-          basePackage: "$10,000",
-          presentingSponsor: "$500,000",
-          baseDetail: "Per-trip sponsorship starting at $10,000.",
-          presentingDetail: "Las Vegas senior-trip premium/presenting sponsorship up to $500,000.",
+          basePackage: EVENT_SPONSORSHIP_RANGE,
+          presentingSponsor: EVENT_SPONSORSHIP_RANGE,
+          baseDetail: "Event sponsorship runs from $1,000 to $150,000.",
+          presentingDetail: "Event sponsorship runs from $1,000 to $150,000. The quote is custom, based on campuses and scope.",
           highlights: [
             "Senior-year celebration trip",
             "High-intent nightlife and hospitality audience",
             "Strong fit for premium brand moments and hosted experiences",
-            "Brand visibility can be packaged across any or all JusCollege trips",
+            "Brand visibility can be packaged across any or all of these trips",
           ],
         },
         {
           name: "Montreal - Oktoberfest",
           description: "Oktoberfest destination trip with a seasonal college travel audience.",
           valuePerEvent: "1,500+",
-          basePackage: "$10,000",
-          presentingSponsor: "$50,000",
-          baseDetail: "Per-trip sponsorship starting at $10,000.",
-          presentingDetail: "Per-trip premium/presenting sponsorship up to $50,000.",
+          basePackage: EVENT_SPONSORSHIP_RANGE,
+          presentingSponsor: EVENT_SPONSORSHIP_RANGE,
+          baseDetail: "Event sponsorship runs from $1,000 to $150,000.",
+          presentingDetail: "Event sponsorship runs from $1,000 to $150,000. The quote is custom, based on campuses and scope.",
           highlights: [
             "Oktoberfest destination trip",
             "Seasonal college travel and nightlife audience",
             "Strong fit for beverage, apparel, and travel activations",
-            "Brand visibility can be packaged across any or all JusCollege trips",
+            "Brand visibility can be packaged across any or all of these trips",
           ],
         },
         {
           name: "Custom Destination",
           description: "Choose-your-own destination program built around the sponsor's target campuses and travel moment.",
           valuePerEvent: "Varies",
-          basePackage: "$10,000",
-          presentingSponsor: "$50,000",
-          baseDetail: "Per-trip sponsorship starting at $10,000.",
-          presentingDetail: "Per-trip premium/presenting sponsorship up to $50,000.",
+          basePackage: EVENT_SPONSORSHIP_RANGE,
+          presentingSponsor: EVENT_SPONSORSHIP_RANGE,
+          baseDetail: "Event sponsorship runs from $1,000 to $150,000.",
+          presentingDetail: "Event sponsorship runs from $1,000 to $150,000. The quote is custom, based on campuses and scope.",
           highlights: [
             "Custom destination planning",
             "Sponsor can align markets to priority campuses and audiences",
             "Flexible trip format for travel, hospitality, and experiential partners",
-            "Brand visibility can be packaged across any or all JusCollege trips",
+            "Brand visibility can be packaged across any or all of these trips",
           ],
         },
       ],
@@ -984,8 +985,8 @@ export const eventSponsorships: {
           name: "Night School Tour",
           description: "The national college nightlife tour, currently planned around 15,000 attendees across confirmed fall markets.",
           valuePerEvent: "15,000",
-          basePackage: "$2,500",
-          presentingSponsor: "$10,000",
+          basePackage: EVENT_SPONSORSHIP_RANGE,
+          presentingSponsor: EVENT_SPONSORSHIP_RANGE,
           highlights: [
             "15,000 planned attendees across confirmed fall markets",
             "Tour-style programming across student markets",
@@ -996,8 +997,8 @@ export const eventSponsorships: {
           name: "HOMETURF (Super Bowl weekend)",
           description: "The Super Bowl weekend flagship.",
           valuePerEvent: "5,000+",
-          basePackage: "$2,500",
-          presentingSponsor: "$10,000",
+          basePackage: EVENT_SPONSORSHIP_RANGE,
+          presentingSponsor: EVENT_SPONSORSHIP_RANGE,
           highlights: [
             "Super Bowl weekend cultural moment",
             "Large-format event audience",
@@ -1008,8 +1009,8 @@ export const eventSponsorships: {
           name: "Hells Gala",
           description: "A signature themed gala event.",
           valuePerEvent: "1,500+",
-          basePackage: "$2,500",
-          presentingSponsor: "$10,000",
+          basePackage: EVENT_SPONSORSHIP_RANGE,
+          presentingSponsor: EVENT_SPONSORSHIP_RANGE,
           highlights: [
             "High-design themed experience",
             "Curated nightlife audience",
@@ -1020,8 +1021,8 @@ export const eventSponsorships: {
           name: "CRNVL",
           description: "A two-day Mardi Gras 2027 carnival-themed festival with house DJs on one day, a bass DJ on the other, actors, brand activations, and carnival games.",
           valuePerEvent: "12,000",
-          basePackage: "$2,500",
-          presentingSponsor: "$10,000",
+          basePackage: EVENT_SPONSORSHIP_RANGE,
+          presentingSponsor: EVENT_SPONSORSHIP_RANGE,
           baseDetail:
             "Base sponsorship includes brand presence inside the CRNVL festival footprint with activation opportunities scoped around the sponsor's goals.",
           presentingDetail:
@@ -1045,11 +1046,11 @@ export const eventSponsorships: {
       seasonBundle: {
         intro: "Own the whole spring season across all four 2027 markets.",
         tiers: [
-          { name: "Presenting - full season", price: "$90,000" },
-          { name: "Title - full season", price: "$45,000" },
-          { name: "Founder - full season", price: "$24,000" },
+          { name: "Presenting - full season", price: EVENT_SPONSORSHIP_RANGE },
+          { name: "Title - full season", price: EVENT_SPONSORSHIP_RANGE },
+          { name: "Founder - full season", price: EVENT_SPONSORSHIP_RANGE },
         ],
-        note: "Season pricing sits below 4× the single-market rate - the play is owning the whole spring, not a discount table.",
+        note: "A full-season quote still falls in the $1,000 to $150,000 event sponsorship range. The quote is custom, based on campuses and scope.",
       },
       proof: {
         heading: "Why Thaw Out works",
@@ -1137,10 +1138,10 @@ export const eventSponsorships: {
           description:
             "One of Raleigh's highest-volume nightlife destinations in the Glenwood South Entertainment District - built for concerts, activations, celebrity appearances, and experiential events.",
           valuePerEvent: "1,000–4,000",
-          basePackage: "$10,000",
-          presentingSponsor: "Custom",
+          basePackage: EVENT_SPONSORSHIP_RANGE,
+          presentingSponsor: "Custom quote",
           baseDetail:
-            "Packages start at $10k: product placement and logo placement on flyers for one year, plus activations at 3 shows per year.",
+            "Event sponsorship runs from $1,000 to $150,000: product placement and logo placement on flyers for one year, plus activations at 3 shows per year.",
           presentingDetail:
             "Activations all year at every event, social-media insight guarantees, content deliverables, logo placement at the venue entrance or above artists while they perform, and more.",
           highlights: [
@@ -1187,7 +1188,7 @@ export const jobs: Job[] = [
     brand: "Whoosh",
     title: "Campus tabling & flyer drop",
     category: "Events",
-    compensation: { cash: "$30/hour", product: "One month of product free" },
+    compensation: { cash: "Paid hourly", product: "One month of product free" },
     slotsTotal: 2,
     slotsFilled: 0,
     description:
@@ -1233,7 +1234,7 @@ export const jobs: Job[] = [
     brand: "Sample Brand",
     title: "Product sampling at a campus event",
     category: "Brand Ambassadors",
-    compensation: { cash: "$25/hour", product: "Free samples" },
+    compensation: { cash: "Paid hourly", product: "Free samples" },
     slotsTotal: 2,
     slotsFilled: 1,
     description:

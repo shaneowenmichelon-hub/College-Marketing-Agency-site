@@ -209,9 +209,8 @@ test("work and build FAQs match one FAQPage and stay on published facts", () => 
     assert.match(visible, /within one business day/);
     assert.match(visible, /7 days from a signed SOW to boots on the ground/);
     assert.match(visible, /does not publish a fixed number of weeks/);
-    assert.match(visible, /\$150 \/ ambassador \/ month/);
-    assert.match(visible, /\$1,500 per sorority \(chapter\)/);
-    assert.match(visible, /\$500 to \$500,000/);
+    assert.match(visible, /\$1,000 to \$150,000/);
+    assert.match(visible, /custom quotes based on campuses and scope/);
     assert.doesNotMatch(visible, /intern|agency for students|@/i);
   }
 

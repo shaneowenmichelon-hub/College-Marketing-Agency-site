@@ -53,40 +53,38 @@ export function pricingRows(): PricingRow[] {
       href: "/contact",
       rate: "Quoted per campaign",
       includes:
-        "Any brief that is not the ambassador rate, the product-placement rate, or an event package on the events page.",
+        "Any brief that is not event sponsorship, an ambassador program, or product placement.",
     },
   ];
 }
 
 export function pricingFaqs(): ServiceFaq[] {
-  const ambassadors = publishedRate("brand-ambassadors");
-  const placement = publishedRate("product-placement");
   const { min, max } = eventBounds();
   const campuses = getStat("campuses");
   return [
     {
       question: "How much does a college marketing campaign cost?",
-      answer: `Collegiate Agency prices a college marketing campaign at ${ambassadors}, including 2 dedicated social posts, and product placement at ${placement}. Event packages run from ${min} to ${max}. Anything else is quoted per campaign, and Collegiate Agency replies with firm pricing within one business day.`,
+      answer: `Collegiate Agency prices event sponsorship from ${min} to ${max}. Ambassador programs and product placement are custom quotes based on campuses and scope. Anything else is quoted per campaign.`,
     },
     {
       question: "How much does Collegiate Agency charge for product placement?",
-      answer: `Collegiate Agency prices product placement at ${placement}. Dedicated media deliverables come with each sorority (chapter).`,
+      answer: `Product placement is a custom quote based on campuses and scope. Dedicated media deliverables come with each sorority (chapter). Contact Collegiate Agency.`,
     },
     {
       question: "How much does a Collegiate Agency campus event cost?",
-      answer: `Collegiate Agency prices campus events as packages from ${min} to ${max}, from single activations to full presenting sponsorships. The events page lists the published sponsorship prices inside that range. Collegiate Agency quotes a package that page does not list per campaign.`,
+      answer: `Event sponsorship runs from ${min} to ${max}, from single activations to full presenting sponsorships. A package inside that range is a custom quote based on campuses and scope. Contact Collegiate Agency.`,
     },
     {
       question: "How does the Collegiate Agency campaign builder estimate a price?",
-      answer: `The Collegiate Agency campaign builder multiplies ${ambassadors} by the ambassador count and the number of months a brand sets, then adds ${placement} for each sorority (chapter) a brand sets. Selected events add the lowest published fee for that inventory item. Collegiate Agency replies within one business day with a tailored plan and firm pricing.`,
+      answer: `The campaign builder records campuses, ambassador counts, months, sorority chapters, and events. It does not publish a calculated price. Collegiate Agency replies within one business day with a tailored plan and firm pricing.`,
     },
     {
       question: "Does Collegiate Agency publish a discount?",
-      answer: `Collegiate Agency does not publish a discount off the rates in the table. A brief that is not covered by the ambassador rate, the product-placement rate, or an event package on the events page is quoted per campaign.`,
+      answer: `Collegiate Agency does not publish a discount. Event sponsorship runs from ${min} to ${max}. Ambassador programs and product placement are custom quotes based on campuses and scope.`,
     },
     {
       question: "How does a brand get firm pricing from Collegiate Agency?",
-      answer: `A brand can build a campaign for a starting estimate, or contact Collegiate Agency, and the published network covers ${campuses} campuses a brand can choose from. Collegiate Agency replies within one business day with a tailored plan and firm pricing.`,
+      answer: `A brand can build a campaign or contact Collegiate Agency. The published network covers ${campuses} campuses a brand can choose from. Collegiate Agency replies within one business day with a tailored plan and firm pricing.`,
     },
   ];
 }
@@ -108,27 +106,23 @@ export const PRICING_DOCUMENT_TITLE = PRICING_TITLE_FITS
   ? PRICING_TITLE_LONG_WITH_BRAND
   : `${PRICING_TITLE_SHORT}${BRAND_SUFFIX}`;
 
-export const PRICING_H1 = "Campus marketing pricing: published rates, then a quote for the rest.";
+export const PRICING_H1 = "How we scope campus campaigns.";
 
 export const PRICING_COST_QUESTION = "How much does a campus marketing campaign cost?";
 
 export const PRICING_DESCRIPTION = (() => {
   const { min, max } = eventBounds();
-  const ambassadors = pricing["brand-ambassadors"].range;
-  const placement = pricing["product-placement"].range;
-  return `What a campus marketing campaign costs: ${ambassadors} per ambassador per month, ${placement} per sorority (chapter) for product placement, event packages from ${min} to ${max}`;
+  return `How Collegiate Agency scopes a campus campaign. Event sponsorship runs from ${min} to ${max}. Other work is a custom quote.`;
 })();
 
 function wordCount(text: string): number {
   return text.trim().split(/\s+/).filter(Boolean).length;
 }
 
-/** Quotable answer under the H1. Published rates only. 40–70 words. */
+/** Quotable answer under the H1. The event range is the only dollar amount. 40–70 words. */
 export function pricingCostAnswer(): string {
-  const ambassadors = pricing["brand-ambassadors"].range;
-  const placement = pricing["product-placement"].range;
   const { min, max } = eventBounds();
-  const text = `A campus marketing campaign costs ${ambassadors} per ambassador per month, including 2 dedicated social posts. Product placement is ${placement} per sorority (chapter). Event packages run from ${min} to ${max}. Anything else is quoted per campaign, and Collegiate Agency replies with firm pricing within one business day.`;
+  const text = `A campus marketing campaign is scoped from the campuses, the crew, and the dates in the brief. Event sponsorship runs from ${min} to ${max}. Ambassador programs and product placement are custom quotes based on campuses and scope. Contact Collegiate Agency. Firm pricing follows within one business day.`;
   const words = wordCount(text);
   if (words < 40 || words > 70) {
     throw new Error(`pricing cost answer is ${words} words; expected 40-70`);
@@ -136,22 +130,14 @@ export function pricingCostAnswer(): string {
   return text;
 }
 
-/**
- * Worked example. The total is 10 ambassadors x 3 months x the published
- * ambassador rate. No other figure is introduced.
- */
+/** Scope note under the cost answer. No calculated dollar total. */
 export function pricingCostExample(): string {
-  const raw = pricing["brand-ambassadors"].range;
-  const match = raw.match(/^\$(\d+(?:,\d{3})*)$/);
-  if (!match) throw new Error("ambassador rate must be a single published amount");
-  const each = Number(match[1].replace(/,/g, ""));
-  const total = each * 10 * 3;
-  return `Example math: 10 ambassadors for 3 months at the published rate is 10 x 3 x ${raw} = $${total.toLocaleString("en-US")} before add-ons.`;
+  return "Send the campuses, the crew, and the dates. Collegiate Agency replies with firm pricing within one business day.";
 }
 
 export function pricingIntro(): string {
   const { min, max } = eventBounds();
-  return `${siteConfig.definition} Collegiate Agency is based in ${siteConfig.contact.location}. Published rates are ${publishedRate("brand-ambassadors")} for ambassadors, ${publishedRate("product-placement")} for product placement, and event packages from ${min} to ${max}. A price that is not in the table is quoted per campaign.`;
+  return `${siteConfig.definition} Collegiate Agency is based in ${siteConfig.contact.location}. Event sponsorship runs from ${min} to ${max}. Ambassador programs and product placement are custom quotes based on campuses and scope.`;
 }
 
 const pricingQueryCopy = [PRICING_TITLE_LEAD, PRICING_H1, PRICING_DESCRIPTION].join("\n");

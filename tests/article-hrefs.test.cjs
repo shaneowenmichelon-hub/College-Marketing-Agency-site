@@ -161,7 +161,7 @@ test("service cards name the service, and the money page links the two real case
   const ambassadors = fs.readFileSync(path.join(__dirname, "../src/app/services/brand-ambassadors/page.tsx"), "utf8");
   const description = ambassadors.match(/description:\s*\n\s*"([^"]+)"/);
   const expectedDescription =
-    "A college brand ambassador agency for brands: Collegiate Agency recruits, trains and manages campus ambassador programs at $150 per ambassador per month.";
+    "A college brand ambassador agency for brands. Collegiate Agency recruits, trains, and manages the program. Custom quotes based on campuses and scope.";
   assert.ok(description, "brand ambassador meta description");
   assert.equal(description[1], expectedDescription);
   assert.ok(description[1].length <= 158, description[1].length);

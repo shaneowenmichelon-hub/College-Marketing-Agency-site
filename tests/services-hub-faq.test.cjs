@@ -52,7 +52,6 @@ test("services hub FAQ is visible, matches FAQPage JSON-LD, and stays on publish
   const { servicesHubFaqs, servicesHubReading } = loadTs("lib/services-hub-faq.ts");
   const { faqAnswerPlainText } = loadTs("lib/article-faq.ts");
   const { faqPageStructuredData } = loadTs("lib/service-faqs.ts");
-  const { publishedRate } = loadTs("lib/pricing-page.ts");
   const { getStat, servicesHub, siteConfig } = loadTs("site.config.ts");
   const { getPost } = loadTs("lib/content.ts");
   const { FaqPageJsonLd, ServiceFaq, ServiceReading } = loadTs("components/services/ServiceFaq.tsx");
@@ -102,9 +101,8 @@ test("services hub FAQ is visible, matches FAQPage JSON-LD, and stays on publish
   assert.match(text, /College students are the audience of the programs brands hire/);
   assert.match(text, /ambassador roster is the network a brand hires the agency to field/);
   assert.ok(text.includes(`${getStat("ambassadors")} student ambassadors`));
-  assert.ok(text.includes(publishedRate("brand-ambassadors")));
-  assert.ok(text.includes(publishedRate("product-placement")));
-  assert.match(text, /event packages from \$500 to \$500,000/);
+  assert.match(text, /\$1,000 to \$150,000/);
+  assert.match(text, /custom quotes based on campuses and scope/);
   assert.match(text, /quoted per campaign/);
   assert.ok(text.includes(`${getStat("speedToActivation")} from a signed SOW to boots on the ground`));
   assert.match(text, /within one business day/);

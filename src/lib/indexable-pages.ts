@@ -211,15 +211,12 @@ export function workFaqs(): ServiceFaq[] {
     },
     {
       question: "How much does a campus campaign like these cost?",
-      answer: `Collegiate Agency publishes ${publishedRate("brand-ambassadors")} for ambassadors, product placement at ${publishedRate("product-placement")}, and ${eventPackagePhrase()}. A brief the rate table does not cover is quoted per campaign.`,
+      answer: `Event sponsorship runs from ${eventPackagePhrase().replace(/^event packages from /, "")}. Ambassador programs and product placement are custom quotes based on campuses and scope. Contact Collegiate Agency for a quote.`,
     },
   ];
 }
 
 export function contactFaqs(): ServiceFaq[] {
-  const ambassadors = publishedRate("brand-ambassadors");
-  const placement = publishedRate("product-placement");
-  const events = publishedRate("events");
   return [
     {
       question: "Who should contact Collegiate Agency?",
@@ -238,19 +235,17 @@ export function contactFaqs(): ServiceFaq[] {
     },
     {
       question: "How much does a Collegiate Agency campus campaign cost?",
-      answer: `Collegiate Agency publishes ${ambassadors} for ambassadors, product placement at ${placement}, and ${events.toLowerCase()} for events. A brief the rate table does not cover is quoted per campaign.`,
+      answer: `Event sponsorship runs from ${eventPackagePhrase().replace(/^event packages from /, "")}. Ambassador programs and product placement are custom quotes based on campuses and scope. Contact Collegiate Agency for a quote.`,
     },
   ];
 }
 
 export function buildFaqs(): ServiceFaq[] {
   const speed = speedStat();
-  const ambassadors = publishedRate("brand-ambassadors");
-  const placement = publishedRate("product-placement");
   return [
     {
       question: "How does Collegiate Agency price a campus marketing campaign?",
-      answer: `The builder multiplies ${ambassadors} by the ambassador count and the months a brand sets, then adds ${placement} for each sorority (chapter) a brand sets. Selected events add the lowest published fee for that inventory item, inside ${eventPackagePhrase()}. The on-screen total is a starting estimate, and firm pricing is the reply.`,
+      answer: `The builder records the ambassador count, the months, the sorority chapters, and the events a brand sets. Event sponsorship runs from ${eventPackagePhrase().replace(/^event packages from /, "")}. Ambassador programs and product placement are custom quotes based on campuses and scope, and firm pricing is the reply.`,
     },
     {
       question: "How long does a campus marketing campaign take to start?",
@@ -264,7 +259,7 @@ export function buildFaqs(): ServiceFaq[] {
     {
       question: "Which services can a brand combine in one campus marketing campaign?",
       answer:
-        "A brand can pick campus events, a brand ambassador program, product placement, or all three. Campuses appears when ambassadors or product placement is selected, and events appears when events are selected. Collegiate Agency prices each selected channel from the published rates.",
+        "A brand can pick campus events, a brand ambassador program, product placement, or all three. Campuses appears when ambassadors or product placement is selected, and events appears when events are selected. Collegiate Agency quotes each selected channel from the campuses and the scope.",
     },
     {
       question: "Who is the campus marketing campaign builder for?",
@@ -286,7 +281,7 @@ export function buildLead(): CopyBlock[] {
       { text: ", and " },
       { text: "product placement", href: "/services/product-placement" },
       {
-        text: ", then send a starting estimate. Collegiate Agency replies within one business day with a tailored plan and firm pricing.",
+        text: ", then send the scope. Collegiate Agency replies within one business day with a tailored plan and firm pricing.",
       },
     ]),
   ];
@@ -306,17 +301,17 @@ export function buildTable(): ArticleTableBlock {
       [
         "Campuses",
         `Shown for ambassadors or product placement. Choose schools, set ambassador counts, set a sorority (chapter) count for placement, and set the months. The list is the published network of ${campusCount()} campuses.`,
-        `${publishedRate("brand-ambassadors")} times the count and the months, plus ${publishedRate("product-placement")} for each sorority (chapter).`,
+        "The quote is custom, based on campuses and scope. Contact Collegiate Agency.",
       ],
       [
         "Events",
         "Shown when events are selected. Add events and trips from the builder list.",
-        "Each selected item adds its minimum base fee.",
+        `Selected events fall in the ${eventPackagePhrase().replace(/^event packages from /, "")} sponsorship range.`,
       ],
       [
         "Review",
         "Edit the target budget, add notes, and send a work email.",
-        "The total is a starting estimate. Firm pricing comes in the reply.",
+        "Firm pricing comes in the reply. The builder does not publish a calculated price.",
       ],
     ],
   };
@@ -327,7 +322,7 @@ export function buildStepsIntro(): CopyBlock[] {
     h2("What the builder walks through"),
     p([
       {
-        text: "Services is first. Campuses appears when ambassadors or product placement is selected. Events appears when events are selected. Review is always last. The on-screen total is a starting estimate from the published rates. Firm pricing is the reply, not that total.",
+        text: "Services is first. Campuses appears when ambassadors or product placement is selected. Events appears when events are selected. Review is always last. The builder records scope and does not publish a calculated price. Firm pricing is the reply.",
       },
     ]),
   ];
@@ -338,10 +333,10 @@ export function buildGets(): CopyBlock[] {
     h2("What a brand gets"),
     p([
       {
-        text: `The estimate multiplies ${publishedRate("brand-ambassadors")} by the ambassador count and the months the brand sets, then adds ${publishedRate("product-placement")} for each sorority (chapter). Selected events add the lowest published fee for that inventory item. Read the channel pages linked above, and the `,
+        text: `Event sponsorship runs from ${eventPackagePhrase().replace(/^event packages from /, "")}. Ambassador programs and product placement are custom quotes based on campuses and scope. Read the channel pages linked above, and the `,
       },
       { text: "pricing page", href: "/pricing" },
-      { text: ", for the rates those steps use. The " },
+      { text: ", for how those steps are scoped. The " },
       { text: "about page", href: "/about" },
       { text: " describes who brands hire." },
     ]),

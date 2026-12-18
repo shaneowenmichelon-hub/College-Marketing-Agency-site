@@ -9,7 +9,7 @@ import { EVENTS_DESCRIPTION, EVENTS_TITLE_LEAD, pageMetadata } from "@/lib/seo";
 
 const EVENT_PACKAGE = pricing.events.range;
 
-const EVENTS_SHORT_ANSWER = `Collegiate Agency offers end-to-end brand activation programs for colleges and universities. Scope and concept, permits and logistics, trained on-site staff, and a content and results recap cover Welcome Week, tailgates, sampling, pop-ups, Greek and club sponsorships, and custom builds. Published pricing is event ${EVENT_PACKAGE.charAt(0).toLowerCase()}${EVENT_PACKAGE.slice(1)}.`;
+const EVENTS_SHORT_ANSWER = `Collegiate Agency offers end-to-end brand activation programs for colleges and universities. Scope and concept, permits and logistics, trained on-site staff, and a content and results recap cover Welcome Week, tailgates, sampling, pop-ups, Greek and club sponsorships, and custom builds. Event sponsorship runs from ${EVENT_PACKAGE}.`;
 
 export const metadata = pageMetadata({
   title: EVENTS_TITLE_LEAD,
