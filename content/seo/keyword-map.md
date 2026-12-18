@@ -113,7 +113,7 @@ The term is outside the 60-day lockout, not on the reserved pillar list, and not
 
 The money-page link uses the anchor `college digital marketing agency`. Run 66 used `college advertising agency`. The phrase `campus marketing agency` is not used as a link anchor. The ambassador-hiring link uses `college brand ambassador agency` and points at `/services/brand-ambassadors`. This article adds the one body link to `/insights/campus-recruiting-marketing` with the anchor `campus recruiting marketing`.
 
-`next_run_at` was 2026-12-18T03:14:49-06:00. This is an owner-directed publication on that calendar day, logged at 02:39 CST, before that slot. A provisional clock of 36 hours plus 1117 seconds runs from 2026-12-18T02:39:00-06:00 so the 03:14 slot does not publish a second article. The live check replaces that anchor.
+`next_run_at` was 2026-12-18T03:14:49-06:00. This is an owner-directed publication on that calendar day, logged at 02:39 CST, before that slot. The live check passed at 2026-12-18T02:55:11-06:00. The clock advanced 36 hours plus 1117 seconds from that check so the 03:14 slot does not publish a second article.
 
 The article does not copy competitor performance figures. The Polymarket Night School promo-code case study was opened on 2026-12-18 and linked. The only figures in the article are the results sentence on that page: through Oct 8, 2026, the five codes delivered 449 new Polymarket accounts; 336 of them (75%) placed at least one trade, for 4,911 trades in total. That page is not described as an EdTech result.
 
