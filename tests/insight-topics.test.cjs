@@ -213,7 +213,7 @@ test("topic hubs have unique titles, brand copy, and a safe unmapped fallback", 
   assert.equal(INSIGHT_TOPIC_CONTENT_UPDATED, "2026-11-16");
   const expectedLastMod = {
     "campus-events-and-activations": "2026-12-17",
-    "student-influencers": "2026-12-17",
+    "student-influencers": "2026-12-18",
   };
   for (const topic of insightTopics) {
     assert.equal(insightTopicSitemapLastModified(topic.slug), expectedLastMod[topic.slug], topic.slug);

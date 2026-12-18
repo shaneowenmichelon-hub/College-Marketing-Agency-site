@@ -272,3 +272,151 @@ test("field marketing yields the head term and the how-to guide answers its quer
   assert.ok(guideQuestions.includes("How do you market to college students?"));
   assert.ok(guideQuestions.includes("How do you advertise to college students?"));
 });
+
+test("December 18 ranking defense consolidates the head term and fixes paragraph structure", () => {
+  const { getPost } = load(resolveSrc(path.join(__dirname, "../src/lib/content")));
+  const { default: sitemap } = load(resolveSrc(path.join(__dirname, "../src/lib/sitemap")));
+  const { insightTopicSitemapLastModified } = load(resolveSrc(path.join(__dirname, "../src/lib/insight-topics")));
+  const byLoc = new Map(sitemap().map((entry) => [entry.url, entry]));
+
+  function links(html) {
+    return [...html.matchAll(/<a href="([^"]+)">([^<]+)<\/a>/g)].map((match) => ({
+      href: match[1],
+      anchor: match[2],
+    }));
+  }
+
+  function assertStructure(post) {
+    let run = 1 + (post.shortAnswer ? 1 : 0);
+    assert.ok(sentenceCount(post.excerpt) <= 3, `${post.slug} excerpt`);
+    if (post.shortAnswer) assert.ok(sentenceCount(post.shortAnswer) <= 3, `${post.slug} short answer`);
+    const paragraphs = post.body.filter((block) => block.type === "p");
+    assert.ok(words(plain(paragraphs[0].html)).length <= 40, `${post.slug} opening words`);
+    assert.ok(sentenceCount(plain(paragraphs[0].html)) <= 3, `${post.slug} opening sentences`);
+    let bodyWords = 0;
+    for (const block of post.body) {
+      if (block.type === "h2" || block.type === "h3") {
+        run = 0;
+        continue;
+      }
+      if (block.type !== "p") continue;
+      run += 1;
+      const text = plain(block.html);
+      bodyWords += words(text).length;
+      assert.ok(sentenceCount(text) <= 3, `${post.slug} has ${sentenceCount(text)} sentences: ${text.slice(0, 90)}`);
+      assert.ok(run <= 4, `${post.slug} run of ${run}`);
+    }
+    assert.ok(bodyWords < 2500, `${post.slug} ${bodyWords} words`);
+    const early = [];
+    for (const block of post.body) {
+      if (block.type === "h2" || block.type === "h3") break;
+      if (block.type === "p") early.push(block.html);
+    }
+    assert.ok(early.length <= (post.shortAnswer ? 2 : 3), `${post.slug} intro paragraphs ${early.length}`);
+    return { paragraphs, early, bodyWords };
+  }
+
+  const creator = getPost("college-creator-marketing-agency");
+  assert.equal(creator.title, "College Creator Marketing Agency: A Hiring Guide for Brands");
+  assert.equal(creator.metaTitle, "College Creator Marketing Agency");
+  assert.equal(
+    creator.metaDescription,
+    "Hire a college creator marketing agency for named schools, a brief, and a disclosure. Follower count is not the contract.",
+  );
+  assert.equal(creator.date, "2026-11-09");
+  assert.equal(creator.dateModified, "2026-12-18");
+  assert.equal(creator.faq.length, 5);
+  const creatorStructure = assertStructure(creator);
+  assert.match(plain(creatorStructure.paragraphs[0].html), /college creator marketing agency/);
+  const creatorEarlyLinks = links(creatorStructure.early.join("\n")).filter(
+    (link) => link.href === "/insights/college-marketing-agency",
+  );
+  assert.deepEqual(creatorEarlyLinks, [{ href: "/insights/college-marketing-agency", anchor: "college marketing agency" }]);
+  const creatorBody = creatorStructure.paragraphs.map((block) => block.html).join("\n");
+  assert.deepEqual(
+    links(creatorBody).filter((link) => link.href === "/insights/college-marketing-agency"),
+    [{ href: "/insights/college-marketing-agency", anchor: "college marketing agency" }],
+  );
+  assert.equal(creatorBody.includes("student marketing agency"), false);
+  assert.match(
+    creatorBody,
+    /<a href="\/work\/nutrl-night-school-tour-product-placement">NÜTRL Night School Tour product placement<\/a>/,
+  );
+  assert.match(creatorBody, /350 venue case buys/);
+  assert.match(creatorBody, /75 additional cases through local organization partners/);
+  assert.match(creatorBody, /425 total cases moved/);
+  assert.match(creatorBody, /roughly 5M social insights/);
+  assert.match(creatorBody, /estimated \$175,000 in paid media value on a \$50,000 sponsorship/);
+  assert.equal(creatorBody.includes("$35"), false);
+  assert.match(creatorBody, /\$150 per ambassador per month/);
+  assert.match(creatorBody, /2 dedicated social posts/);
+  assert.match(creatorBody, /\$500 to \$500,000/);
+  assert.equal(/calendly|calendar\.com/i.test(creatorBody), false);
+  assert.ok(creator.faq.some((item) => item.question === "How do brands hire campus creators for a product campaign?"));
+  assert.ok(
+    creator.body.some(
+      (block) => block.type === "h3" && block.text === "How do brands hire campus creators for a product campaign?",
+    ),
+  );
+  assert.equal(
+    byLoc.get("https://collegiateagency.com/insights/college-creator-marketing-agency").lastModified.toISOString(),
+    "2026-12-18T00:00:00.000Z",
+  );
+  assert.equal(insightTopicSitemapLastModified("student-influencers"), "2026-12-18");
+
+  const launch = getPost("campus-product-launch");
+  assert.equal(launch.title, "Campus Product Launch: A Practical Field Plan");
+  assert.equal(launch.metaTitle, "Campus Product Launch Plan for Brands");
+  assert.equal(
+    launch.metaDescription,
+    "A field plan for a campus product launch brands can run: choose the schools, line up sampling and events, and set what a campus launch recap must prove.",
+  );
+  assert.equal(launch.date, "2026-08-18");
+  assert.equal(launch.dateModified, "2026-12-18");
+  assert.equal(launch.primaryKeyword, "campus product launch");
+  assert.deepEqual(launch.secondaryKeywords, [
+    "campus brand rollout",
+    "product launch ideas for college students",
+    "college brand ambassadors",
+    "on-campus product sampling",
+    "university activations",
+  ]);
+  assert.equal(launch.secondaryKeywords.includes("campus marketing agency"), false);
+  assert.equal(launch.faq.length, 6);
+  const launchStructure = assertStructure(launch);
+  const launchOpening = plain(launchStructure.paragraphs[0].html);
+  assert.match(launchOpening, /campus product launch/);
+  assert.match(launchOpening, /campus brand rollout/);
+  const launchEarlyLinks = links(launchStructure.early.join("\n")).filter(
+    (link) => link.href === "/insights/college-marketing-agency",
+  );
+  assert.deepEqual(launchEarlyLinks, [{ href: "/insights/college-marketing-agency", anchor: "campus marketing agency" }]);
+  const launchBody = launchStructure.paragraphs.map((block) => block.html).join("\n");
+  assert.deepEqual(
+    links(launchBody).filter((link) => link.href === "/insights/college-marketing-agency"),
+    [{ href: "/insights/college-marketing-agency", anchor: "campus marketing agency" }],
+  );
+  assert.match(
+    launchBody,
+    /<a href="\/work\/polymarket-night-school-promo-codes">Polymarket Night School promo codes<\/a>/,
+  );
+  assert.match(launchBody, /Through Oct 8, 2026, the five codes delivered 449 new Polymarket accounts/);
+  assert.match(launchBody, /336 of them \(75%\) placed at least one trade, for 4,911 trades in total/);
+  assert.equal(launchBody.includes("$402"), false);
+  assert.equal(launchBody.includes("$21.6"), false);
+  assert.equal(/calendly|calendar\.com/i.test(launchBody), false);
+  assert.match(launch.faq.map((item) => `${item.question} ${item.answer}`).join(" "), /\$150/);
+  assert.match(launch.faq.map((item) => item.answer).join(" "), /\$1,500 per sorority \(chapter\)/);
+  assert.match(launch.faq.map((item) => item.answer).join(" "), /\$500 to \$500,000/);
+  assert.ok(launch.faq.some((item) => item.question === "What are the best product launch ideas for college students?"));
+  assert.ok(
+    launch.body.some(
+      (block) => block.type === "h3" && block.text === "What are the best product launch ideas for college students?",
+    ),
+  );
+  assert.equal(
+    byLoc.get("https://collegiateagency.com/insights/campus-product-launch").lastModified.toISOString(),
+    "2026-12-18T00:00:00.000Z",
+  );
+  assert.equal(byLoc.get("https://collegiateagency.com/insights").lastModified.toISOString(), "2026-12-18T00:00:00.000Z");
+});
