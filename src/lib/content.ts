@@ -223,7 +223,7 @@ const nutrlInsightBody: ArticleBlock[] = [
   { type: "h2", text: "The result: product placement with measurable media value" },
   {
     type: "p",
-    html: "The campaign produced 425 total cases across venue purchases and local organization partner cases. It also generated about 5 million social insights across owned tour channels, ambassador posts, and partner promotion. Based on that visibility, the campaign created an estimated $175,000 in paid media value, while the presenting sponsorship cost was $50,000. That means NÜTRL received media value well above the sponsorship fee before even counting the on-premise product movement, venue relationships, or student organization distribution.",
+    html: "The campaign produced 425 total cases across venue purchases and local organization partner cases. It also generated about 5 million social insights across owned tour channels, ambassador posts, and partner promotion. Based on that visibility, the campaign created an estimated $175,000 in paid media value, before counting the on-premise product movement, venue relationships, or student organization distribution.",
   },
   {
     type: "p",
@@ -524,7 +524,7 @@ const nutrlNightSchoolArticle: ArticleBlock[] = [
   { type: "h2", text: "The result: product placement with measurable media value" },
   {
     type: "p",
-    html: "The campaign produced 425 total cases across venue purchases and local organization partner cases. It also generated about 5 million social insights across owned tour channels, ambassador posts, and partner promotion. Based on that visibility, the campaign created an estimated $175,000 in paid media value, while the presenting sponsorship cost was $50,000. That means NÜTRL received media value well above the sponsorship fee before even counting the on-premise product movement, venue relationships, or student organization distribution.",
+    html: "The campaign produced 425 total cases across venue purchases and local organization partner cases. It also generated about 5 million social insights across owned tour channels, ambassador posts, and partner promotion. Based on that visibility, the campaign created an estimated $175,000 in paid media value, before counting the on-premise product movement, venue relationships, or student organization distribution.",
   },
   {
     type: "p",
@@ -608,13 +608,13 @@ export const caseStudies: CaseStudy[] = [
       { value: "$175K", label: "paid media value" },
     ],
     metricFootnote:
-      "Paid media value estimated from ~5M social and ambassador impressions at a $35 CPM. Sponsorship cost: $50,000.",
+      "Paid media value estimated from ~5M social and ambassador impressions at a $35 CPM.",
     challenge:
       "NÜTRL needed a college event platform that could create real product movement, not just logo visibility - with venues, student partners, ambassadors, and social content all reinforcing the same placement.",
     approach:
       "Collegiate Agency positioned NÜTRL as presenting sponsor of the Night School Tour, connecting venue case buys, local organization partner cases, tour content, and ambassador posts into one product-placement campaign.",
     results:
-      "The sponsorship drove 350 venue case buys, 75 additional cases through local organization partners, roughly 5M social insights, and an estimated $175,000 in paid media value on a $50,000 sponsorship.",
+      "The sponsorship drove 350 venue case buys, 75 additional cases through local organization partners, roughly 5M social insights, and an estimated $175,000 in paid media value.",
     article: nutrlNightSchoolArticle,
   },
 ];

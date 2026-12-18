@@ -55,11 +55,11 @@ const LINK_SLUGS = {
   "campus-ambassador-content-rights": [
     ["/about", "Collegiate Agency"],
     ["/insights/college-brand-ambassador-program", "college brand ambassador program"],
-    ["/pricing", "ambassador program rates"],
+    ["/pricing", "pricing page"],
   ],
   "campus-brand-activation-agency": [
     ["/about", "Collegiate Agency"],
-    ["/pricing", "pricing"],
+    ["/pricing", "pricing page"],
     ["/insights/campus-marketing-agency-rfp", "campus marketing agency RFP checklist"],
     ["/services/product-placement", "product placement options"],
   ],
@@ -70,7 +70,7 @@ const LINK_SLUGS = {
   ],
   "campus-field-marketing-agency": [
     ["/about", "Collegiate Agency"],
-    ["/pricing", "ambassador, placement, and event rates"],
+    ["/pricing", "pricing page"],
     ["/insights/campus-brand-activation-agency", "campus brand activation agency checklist"],
   ],
 };
