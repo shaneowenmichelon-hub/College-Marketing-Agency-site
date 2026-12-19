@@ -108,7 +108,7 @@ test("commercial articles render one FAQPage whose text matches the visible FAQ"
     const maxFaq =
       slug === "college-brand-ambassador-program"
         ? 7
-        : slug === "college-sports-marketing-agency" || slug === "campus-product-launch"
+        : slug === "college-sports-marketing-agency" || slug === "campus-product-launch" || slug === "spring-break-marketing-agency"
           ? 6
           : 5;
     assert.ok(post.faq.length >= 3 && post.faq.length <= maxFaq, `${slug} ${post.faq.length}`);
@@ -298,6 +298,9 @@ test("commercial articles render one FAQPage whose text matches the visible FAQ"
       "switching-campus-marketing-agencies",
       "on-campus-product-sampling",
       "gen-z-marketing",
+      "college-tailgate-marketing-agency",
+      "college-festival-sponsorship",
+      "spring-break-marketing-agency",
     ]);
     const rankingDefenseDec18 = new Set([
       "college-creator-marketing-agency",
@@ -775,8 +778,10 @@ test("third striking-distance batch renders one FAQPage from the rewritten FAQ",
         ? "2026-12-17"
         : slug === "campus-product-sampling-ideas"
           ? "2026-12-10"
-          : slug === "campus-activation-ideas" || slug === "student-brand-reps"
+            : slug === "campus-activation-ideas" || slug === "student-brand-reps"
             ? "2026-12-18"
+            : slug === "college-festival-sponsorship"
+            ? "2026-12-19"
             : "2026-11-22";
     assert.equal(post.dateModified, revised, slug);
     assert.equal(post.date, published[slug], slug);
