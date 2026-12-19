@@ -184,6 +184,7 @@ test("commercial articles render one FAQPage whose text matches the visible FAQ"
       "student-brand-reps",
       "college-brand-ambassador-program",
     ]);
+    const run68 = new Set(["college-marketing-for-retail-brands"]);
     const run67 = new Set(["college-marketing-for-edtech-brands"]);
     const run66 = new Set(["college-nightlife-marketing"]);
     const run65 = new Set(["college-marketing-for-public-health-campaigns"]);
@@ -316,6 +317,8 @@ test("commercial articles render one FAQPage whose text matches the visible FAQ"
       ? "2026-12-19"
       : rankingDefenseDec18.has(slug)
       ? "2026-12-18"
+      : run68.has(slug)
+      ? "2026-12-19"
       : run67.has(slug)
       ? "2026-12-18"
       : answerFirst.has(slug)

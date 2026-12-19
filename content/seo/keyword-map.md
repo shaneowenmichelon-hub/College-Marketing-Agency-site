@@ -1,6 +1,6 @@
 # SEO Keyword Map
 
-Last updated: 2026-12-18
+Last updated: 2026-12-19
 
 Method: refreshed for brand-buyer inbound after reviewing the live `/insights/` sitemap, local MDX articles, the autopublisher state, and public search results for campus marketing, experiential, activation, sampling, and college agency queries on 2026-10-08. Search volume and numeric difficulty tools were not available in this environment, so volume is omitted and difficulty is qualitative marked ESTIMATE. Competing URLs are observed public search results where parseable. Competing URLs are not endorsed sources.
 
@@ -104,6 +104,40 @@ Method: refreshed for brand-buyer inbound after reviewing the live `/insights/` 
 - 2026-12-15 - `college marketing for public health campaigns` - `/insights/college-marketing-for-public-health-campaigns`
 - 2026-12-16 - `college nightlife marketing` - `/insights/college-nightlife-marketing`
 - 2026-12-18 - `college marketing for edtech brands` - `/insights/college-marketing-for-edtech-brands`
+- 2026-12-19 - `college marketing for retail brands` - `/insights/college-marketing-for-retail-brands`
+
+## Run 68 research note (2026-12-19)
+
+Primary chosen: `college marketing for retail brands`.
+
+The term is outside the 60-day lockout, not on the reserved pillar list, and not already an article. It was not in `keyword-map.md`, `publish-log.md`, `keyword-queue.json`, or `content/blog` before this run. The slug matches the keyword and does not contain `agency`. The title is `College Marketing for Retail Brands: Sales, Codes, and Dorm Kits`. The closest existing title, `College Marketing for Restaurant Brands: Permits, Codes, and Dining`, scores 0.794 on a sequence match, under the 0.88 duplicate-title threshold. It is outside the ambassador cluster and the other clusters under consolidation in `content/seo/backlog.md`. It does not cannibalize `/insights/college-marketing-for-fashion-brands`, `/insights/college-marketing-for-cpg-brands`, `/insights/college-marketing-for-beauty-brands`, `/insights/college-marketing-for-consumer-electronics-brands`, or `/insights/back-to-school-campus-activation`. Those pages stay the apparel hire, the packaged-goods sample hire, the cosmetic hire, the device demo hire, and the move-in calendar. This page is the e-commerce, big-box, dorm or home-goods, and multi-category retail hire: a sale or a display, a dorm kit, and a student code. No hard conflict, so the runner-ups were not substituted. Difficulty is ESTIMATE. No volume tool was available.
+
+The money-page link uses the anchor `college marketing agency`. Run 67 used `college digital marketing agency`. The phrase `campus marketing agency` is not used as a link anchor. The ambassador-hiring link uses `college brand ambassador agency` and points at `/services/brand-ambassadors`. The Dec 13 note on `/insights/campus-recruiting-marketing` was already satisfied by Run 67, so this article does not force that link.
+
+The article follows the Dec 18 pricing gates. Event sponsorship is written as `$1,000 to $150,000`. Ambassador programs and product placement are custom quotes. Scoping links go to `/pricing`. The retired ambassador, chapter, campus, UGC, and activation fees are not written. The article does not name Jus College, and it does not name an artist.
+
+The article does not copy competitor performance figures. The Polymarket Night School promo-code case study was opened on 2026-12-19 and linked. The only figures in the article are the results sentence on that page: through Oct 8, 2026, the five codes delivered 449 new Polymarket accounts; 336 of them (75%) placed at least one trade, for 4,911 trades in total. That page is not described as a retail result.
+
+Dated pages opened 2026-12-19 and cited:
+
+- University of Florida, "4.006 Commercial Activity; Selling of Merchandise, Activities Involving Off-Campus Vendors," history line amended 12-4-20 (https://policy.ufl.edu/regulation/4-006/).
+- Federal Trade Commission, "Guides Concerning the Use of Endorsements and Testimonials in Advertising," Federal Register, July 26, 2023, effective that day (https://www.govinfo.gov/content/pkg/FR-2023-07-26/html/2023-14795.htm).
+- Collegiate Agency, "Polymarket at Night School shows: 449 new accounts from five promo codes," dated December 13, 2026 (https://collegiateagency.com/work/polymarket-night-school-promo-codes).
+
+Opened the same day and not cited. Result figures were not copied:
+
+- College Marketing Co., retail and e-commerce industry page (https://collegemarketing.co/industries/retail-ecommerce). No publication date on the page.
+- College Marketing Co., campus pop-up shops (https://collegemarketing.co/campus-pop-up-shops). No publication date on the page.
+- College Marketing Co., move-in day marketing (https://collegemarketing.co/blog/move-in-day-marketing-48-hours). No publication date on the page.
+
+Runner-ups, not locked:
+
+- `student organization sponsorship for brands`. Queued in `keyword-queue.json`. Strong B2B buyer intent for club and org partnerships. Saved for the next non-vertical run.
+- `college marketing for travel brands`. Competitor vertical on collegemarketing.co, and close to `/insights/spring-break-marketing-agency`. Not chosen.
+- `college marketing for food delivery brands`. Competitor vertical, adjacent to `/insights/college-marketing-for-restaurant-brands`. Not chosen.
+- `college marketing for AI brands`. Active 2026 campus spend, adjacent to `/insights/college-marketing-for-edtech-brands` published Dec 18. Not chosen.
+
+Photo supply: 3 owned photos were free under the 4-article window, so this is a low-photo-supply warning. The run still publishes. Hero is NUTRL koozies and sunglasses on a lit cart (setup). Inline frames are two attendees holding BEATBOX cartons at a venue (product) and two attendees at a film step-and-repeat (crowd). The previous article's hero, `dazed-merch-table-activation.jpg`, was not reused. The slug does not contain `agency`.
 
 ## Run 67 research note (2026-12-18)
 
