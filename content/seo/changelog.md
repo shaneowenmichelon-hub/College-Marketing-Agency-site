@@ -1,5 +1,47 @@
 # SEO changelog
 
+## 2026-12-19 — Ranking-drop internal links and AEO structure fixes for student marketing agency, college branding agency, collegiate marketing, and on-campus activation
+
+Google Search Console, sc-domain:collegiateagency.com, pulled Dec 19, 2026 9:11 AM ET. "student marketing agency" moved from position 11.0 on 3 impressions (Dec 4-10) to 61.3 on 12 impressions (Dec 11-17). The query split across `/insights/college-app-marketing-agency` at 58.5 (4 impressions), `/` at 85.5 (2), `/work` at 80.0 (2), and `/insights/college-marketing-agency` at 58.5 (2).
+
+"on-campus activation" moved from 4.3 on 4 impressions to 36.2 on 14 impressions. `/insights/campus-brand-activation-agency` holds 7.7 on 7 impressions, and `/insights/university-activations` split 3 impressions at 65.3. "collegiate marketing" moved from 20.5 on 8 impressions to 40.0 on 11 impressions, split across `/insights/college-marketing-roi` at 35.0 (3), `/` at 32.5 (2), and `/work` at 84.5 (2). The money page `/insights/college-marketing-agency` held 9.0 on 1 impression.
+
+"college branding agency" moved from 10.8 on 50 impressions to 27.5 on 77 impressions. That query split across `/` at 10.8 (56), `/work` at 14.4 (36), `/services` at 9.3 (34), `/about` at 8.4 (32), `/pricing` at 8.4 (32), and `/insights/college-marketing-agency` at 21.0 (1). On `/insights/switching-campus-marketing-agencies`, "manage agency agreements for university" moved from 60.8 on 12 impressions to 76.7 on 18, and "agency transition process" moved from 58.3 on 6 impressions to 66.0 on 8.
+
+28-day page baselines: `/insights/switching-campus-marketing-agencies` was 0 clicks, 112 impressions, position 53.5. `/insights/on-campus-product-sampling` was 1 click, 110 impressions, position 12.8. `/insights/gen-z-marketing` was 1 click, 80 impressions, position 12.6.
+
+### What the article audit found
+
+Dylan audit_article on Dec 19, 2026 scored `/insights/switching-campus-marketing-agencies` 90. It failed paragraph length: 17 of 29 paragraphs were over 3 sentences. Paragraph runs already passed, and the longest run was 4. The meta description length was a warning only, and that field stays.
+
+`/insights/on-campus-product-sampling` scored 87. It failed paragraph length (6 of 34 paragraphs over 3 sentences) and four paragraph runs, including 5 paragraphs after the H1, after "Decide who should put the product in students' hands", and after "Build the sampling moment around a next action".
+
+`/insights/gen-z-marketing` scored 83. It failed paragraph length (4 of 36 paragraphs over 3 sentences) and five paragraph runs, including 5 paragraphs after the H1, after "Start with the student behavior you need to change", and after "Build the campus channel mix around trust". The meta description length was a warning only, and that field stays.
+
+### Which anchors and case studies were added
+
+`/insights/college-marketing-agency` (edited Dec 16), `/insights/campus-brand-activation-agency` (edited Dec 17), `/insights/college-app-marketing-agency`, and `/insights/college-marketing-roi` stay unedited inside their 14-day windows. The three source articles were last modified Nov 25-28, 2026, and none of them already linked the money page.
+
+`/insights/switching-campus-marketing-agencies` adds one exact anchor, "student marketing agency", and one exact anchor, "collegiate marketing", both to `/insights/college-marketing-agency`. It adds the FAQ "How do brands manage agency agreements for university programs during an agency transition process?" and keeps one FAQPage. It links `/work/night-school-tour-fall-2026-nutrl-beatbox`. The only figures are the Oct 13 recap line on that page: 13 shows from Aug 17 to Oct 10, 2026, across 12 campus markets in 10 states.
+
+`/insights/on-campus-product-sampling` adds one exact anchor, "student marketing agency", to `/insights/college-marketing-agency`, and one exact anchor, "on-campus activation", to `/insights/campus-brand-activation-agency`. It links `/work/beatbox-austin-takeover-camp-on-west`. The only sales figures are the ones on that page: CAMP on West's POS recorded 246 BeatBox items sold that night, 233 all-flavors units and 13 BeatBox cocktails.
+
+`/insights/gen-z-marketing` adds one exact anchor, "college branding agency", and one exact anchor, "collegiate marketing", both to `/insights/college-marketing-agency`. It links `/work/polymarket-night-school-promo-codes`. The only figures are the results lines on that page: through Oct 8, 2026, the five codes delivered 449 new Polymarket accounts, and 336 of them (75%) placed at least one trade, for 4,911 trades in total.
+
+### What stayed the same
+
+Paragraphs over 3 sentences were split. New H3s keep every run at 4 paragraphs or fewer, including the excerpt before the first heading. Titles, meta titles, meta descriptions, H1s, and slugs are unchanged.
+
+`date` stays 2026-09-14, 2026-07-31, and 2026-08-10. `dateModified` is 2026-12-19 on all three, so those sitemap `lastmod` values and Article JSON-LD `dateModified` values are 2026-12-19. `/insights` follows that newest revision to 2026-12-19.
+
+None of the three articles is on a remaining topic hub. The retired product-sampling hub still 301s to `/insights/on-campus-product-sampling` and has no lastmod to move. The campus-events and student-influencers hubs stay 2026-12-18.
+
+### What was not added
+
+No new statistic, client, result, review, or price. Event sponsorship stays $1,000 to $150,000. Ambassador programs and product placement stay a custom quote based on campuses and scope.
+
+The byline stays Shane Michelon, Founder. Inquiry stays the form. `content/seo/publish-log.md`, `content/seo/autopublish-state.json`, `content/seo/keyword-map.md`, and `scripts/collegiate_seo_autopublish.py` were not edited.
+
 ## 2026-12-18 — Ranking-drop internal links for campus creators, college marketing company, and college ad agency
 
 Google Search Console, sc-domain:collegiateagency.com, pulled Dec 18, 2026 5:13 PM ET. "campus creators" moved from position 9.7 on 3 impressions (Dec 3-9) to 38.8 on 4 impressions (Dec 10-16). "college marketing company" moved from 13.3 on 3 impressions to 38.0 on 10 impressions.

@@ -418,7 +418,7 @@ test("December 18 ranking defense consolidates the head term and fixes paragraph
     byLoc.get("https://collegiateagency.com/insights/campus-product-launch").lastModified.toISOString(),
     "2026-12-18T00:00:00.000Z",
   );
-  assert.equal(byLoc.get("https://collegiateagency.com/insights").lastModified.toISOString(), "2026-12-18T00:00:00.000Z");
+  assert.equal(byLoc.get("https://collegiateagency.com/insights").lastModified.toISOString(), "2026-12-19T00:00:00.000Z");
 });
 
 test("street-team and on-campus activation links consolidate outside the review windows", () => {
@@ -554,4 +554,137 @@ test("street-team and on-campus activation links consolidate outside the review 
     byLoc.get("https://collegiateagency.com/insights/topics/campus-events-and-activations").lastModified.toISOString(),
     "2026-12-18T00:00:00.000Z",
   );
+});
+
+test("December 19 ranking-drop articles consolidate money-page anchors and fix paragraph structure", () => {
+  const { getPost } = load(resolveSrc(path.join(__dirname, "../src/lib/content")));
+  const { default: sitemap } = load(resolveSrc(path.join(__dirname, "../src/lib/sitemap")));
+  const byLoc = new Map(sitemap().map((entry) => [entry.url, entry]));
+
+  function links(html) {
+    return [...html.matchAll(/<a href="([^"]+)">([^<]+)<\/a>/g)].map((match) => ({
+      href: match[1],
+      anchor: match[2],
+    }));
+  }
+
+  function readableSentences(text) {
+    let normalized = text.replace(/\[([^\]]*)\]\(([^)]*)\)/g, "$1");
+    normalized = normalized.replace(/https?:\/\/\S+/gi, "");
+    normalized = normalized.replace(
+      /\b(?:Mr|Mrs|Ms|Dr|Prof|Sr|Jr|vs|etc|e\.g|i\.e|U\.S|U\.K|Inc|Ltd|Co|a\.m|p\.m)\./gi,
+      (match) => match.replaceAll(".", ""),
+    );
+    normalized = normalized.replace(/(\d)\.(?=\d)/g, "$1");
+    return normalized.split(/[.!?]+/).filter((part) => /[A-Za-z0-9]/.test(part)).length;
+  }
+
+  function bodyLinks(post) {
+    return post.body
+      .filter((block) => block.type === "p" || block.type === "ul" || block.type === "ol")
+      .flatMap((block) => {
+        const html = block.html || (block.items || []).join("\n");
+        return links(html);
+      });
+  }
+
+  const specs = {
+    "switching-campus-marketing-agencies": {
+      title: "Switching Campus Marketing Agencies: Handover Guide",
+      metaTitle: "Switching Campus Marketing Agencies: Handover Guide",
+      metaDescription:
+        "Switch campus marketing agencies with a clear handover for student teams, permissions, inventory, content rights, and reporting.",
+      date: "2026-09-14",
+      links: [
+        ["/insights/college-marketing-agency", "student marketing agency"],
+        ["/insights/college-marketing-agency", "collegiate marketing"],
+        ["/work/night-school-tour-fall-2026-nutrl-beatbox", "Fall 2026 Night School Tour"],
+      ],
+      facts: [/13 shows from Aug 17 to Oct 10, 2026/, /12 campus markets in 10 states/],
+    },
+    "on-campus-product-sampling": {
+      title: "On-Campus Product Sampling: A Practical Guide",
+      metaTitle: "On-Campus Product Sampling for Brands",
+      metaDescription:
+        "Campus product sampling for brands that hire Collegiate Agency to market to college students. Staff the handoff, set the follow-up, and judge the first test.",
+      date: "2026-07-31",
+      links: [
+        ["/insights/college-marketing-agency", "student marketing agency"],
+        ["/insights/campus-brand-activation-agency", "on-campus activation"],
+        ["/work/beatbox-austin-takeover-camp-on-west", "BeatBox Austin takeover at CAMP on West"],
+      ],
+      facts: [/246 BeatBox items sold that night/, /233 all-flavors units and 13 BeatBox cocktails/],
+    },
+    "gen-z-marketing": {
+      title: "Gen Z Marketing: A Practical Campus Playbook",
+      metaTitle: "Gen Z Marketing Campus Playbook",
+      metaDescription:
+        "Build a practical Gen Z marketing plan for college campuses with events, ambassadors, influencers, sampling, and a clear launch checklist.",
+      date: "2026-08-10",
+      links: [
+        ["/insights/college-marketing-agency", "college branding agency"],
+        ["/insights/college-marketing-agency", "collegiate marketing"],
+        ["/work/polymarket-night-school-promo-codes", "Polymarket Night School promo codes"],
+      ],
+      facts: [
+        /449 new Polymarket accounts/,
+        /336 of them \(75%\) placed at least one trade, for 4,911 trades in total/,
+      ],
+    },
+  };
+
+  for (const [slug, spec] of Object.entries(specs)) {
+    const post = getPost(slug);
+    assert.equal(post.title, spec.title, slug);
+    assert.equal(post.metaTitle, spec.metaTitle, slug);
+    assert.equal(post.metaDescription, spec.metaDescription, slug);
+    assert.equal(post.date, spec.date, slug);
+    assert.equal(post.dateModified, "2026-12-19", slug);
+    assert.equal(post.body.some((block) => block.type === "h1"), false, slug);
+    assert.ok(readableSentences(post.excerpt) <= 3, `${slug} excerpt`);
+    if (post.shortAnswer) assert.ok(readableSentences(post.shortAnswer) <= 3, `${slug} short answer`);
+
+    let run = 1 + (post.shortAnswer ? 1 : 0);
+    for (const block of post.body) {
+      if (block.type === "h2" || block.type === "h3") {
+        run = 0;
+        continue;
+      }
+      if (block.type !== "p") continue;
+      run += 1;
+      const text = plain(block.html);
+      const count = readableSentences(text);
+      assert.ok(count <= 3, `${slug} has ${count} sentences: ${text.slice(0, 90)}`);
+      assert.ok(run <= 4, `${slug} run of ${run}: ${text.slice(0, 80)}`);
+    }
+
+    const found = bodyLinks(post);
+    for (const [href, anchor] of spec.links) {
+      const hits = found.filter((link) => link.href === href && link.anchor === anchor);
+      assert.equal(hits.length, 1, `${slug} ${anchor}`);
+    }
+    const moneyHits = found.filter((link) => link.href === "/insights/college-marketing-agency");
+    assert.equal(moneyHits.length, slug === "on-campus-product-sampling" ? 1 : 2, `${slug} money-page links`);
+    const body = post.body
+      .filter((block) => block.type === "p")
+      .map((block) => plain(block.html))
+      .join("\n");
+    for (const fact of spec.facts) assert.match(body, fact, slug);
+    assert.equal(
+      byLoc.get(`https://collegiateagency.com/insights/${slug}`).lastModified.toISOString(),
+      "2026-12-19T00:00:00.000Z",
+      slug,
+    );
+  }
+
+  const switching = getPost("switching-campus-marketing-agencies");
+  assert.equal(switching.faq.length, 5);
+  assert.ok(
+    switching.faq.some((item) =>
+      /manage agency agreements for university/i.test(item.question) && /agency transition process/i.test(item.question),
+    ),
+  );
+  assert.equal(getPost("college-marketing-agency").dateModified, "2026-12-16");
+  assert.equal(getPost("campus-brand-activation-agency").dateModified, "2026-12-17");
+  assert.equal(byLoc.get("https://collegiateagency.com/insights").lastModified.toISOString(), "2026-12-19T00:00:00.000Z");
 });
