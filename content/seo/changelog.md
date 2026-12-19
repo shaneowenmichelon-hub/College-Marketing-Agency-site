@@ -1,5 +1,47 @@
 # SEO changelog
 
+## 2026-12-19 — Ranking-drop internal links for college recruitment advertising, college campus advertising, and campus influencer (5 PM ET run)
+
+Google Search Console, sc-domain:collegiateagency.com, finalized Dec 11-17 vs Dec 4-10, pulled Dec 19, 2026 5:14 PM ET. "college recruitment advertising" moved from position 35.8 on 4 impressions to 52.0 on 15 impressions. `/insights/campus-recruiting-marketing` holds position 27.3 on 4 impressions, `/insights/college-campus-advertising` splits 5 impressions at 57.0, and `/` splits 3 impressions at 90.7.
+
+"college campus advertising" moved from 16.3 on 3 impressions to 28.2 on 21 impressions. `/insights/college-campus-advertising` holds position 19.1 on 15 impressions, `/insights/college-marketing-campaigns` splits 6 impressions at 44.8, and `/campus-marketing` splits 2 impressions at 74.5. "campus influencer" moved from 9.0 to 14.0 on 7 impressions. `/insights/campus-influencers` holds position 10.2 on 5 impressions, while `/insights/gen-z-experiential-marketing` sent the anchors "Campus influencers" and "campus influencer" to `/services`.
+
+Head-term consolidation: "college marketing agency" moved from 35.4 to 36.9 on 165 impressions, and "campus marketing agency" moved from 47.5 to 33.7 on 55 impressions. Both belong to `/insights/college-marketing-agency`. `/insights/college-marketing-for-fashion-brands` sent the exact anchor "campus marketing agency" to `/services`.
+
+28-day page baselines: `/insights/finals-week-marketing` was 1 click, 81 impressions, position 7.4. `/insights/college-marketing-for-fashion-brands` was 2 clicks, 76 impressions, position 9.8. `/insights/gen-z-experiential-marketing` was 1 click, 53 impressions, position 25.1.
+
+### What the article audit found
+
+Dylan audit_article on Dec 19, 2026 scored `/insights/finals-week-marketing` 90. It failed paragraph length: 9 of 19 paragraphs were over 3 sentences. Paragraph runs already passed, and the longest run was 4. The meta description was 136 characters, a warning against the 140-160 character range.
+
+`/insights/college-marketing-for-fashion-brands` scored 87. It failed paragraph length (13 of 27 paragraphs over 3 sentences) and a 5-paragraph run after "College Marketing for Fashion Brands: Drops, Pop-Ups, and Codes".
+
+`/insights/gen-z-experiential-marketing` scored 93. It failed paragraph length: 14 of 29 paragraphs were over 3 sentences. Paragraph runs already passed, and the longest run was 4.
+
+### Which anchors and case studies were added
+
+`/insights/campus-recruiting-marketing` (published Dec 9), `/insights/college-campus-advertising` (published Dec 10), `/insights/campus-influencers` (modified Dec 17), and `/insights/college-marketing-agency` (modified Dec 16) stay unedited inside their 14-day windows. The three source articles were last modified Nov 11-25, 2026.
+
+`/insights/finals-week-marketing` adds one exact anchor, "college campus advertising", to `/insights/college-campus-advertising`, one semantic anchor, "campus recruitment advertising", to `/insights/campus-recruiting-marketing`, and one anchor, "campus marketing agency", to `/insights/college-marketing-agency`. It links `/work/beatbox-austin-takeover-camp-on-west`. The only sales figures are the ones on that page: CAMP on West's POS recorded 246 BeatBox items sold that night, 233 all-flavors units and 13 BeatBox cocktails. The meta description is now `Plan finals week marketing around the exam clock. A campus in exams is a bad place for a loud sample and a fair place for a quiet offer. Send a brief.` (150 characters).
+
+`/insights/college-marketing-for-fashion-brands` changes the `/services` anchor from "campus marketing agency" to "campus marketing services" and keeps the existing "college marketing agency" link to `/insights/college-marketing-agency`. It adds one exact anchor, "college recruitment advertising", to `/insights/campus-recruiting-marketing`, and one semantic anchor, "campus advertising formats", to `/insights/college-campus-advertising`. It links `/work/polymarket-night-school-promo-codes`. The only figures are the results lines on that page: through Oct 8, 2026, the five codes delivered 449 new Polymarket accounts, and 336 of them (75%) placed at least one trade, for 4,911 trades in total.
+
+`/insights/gen-z-experiential-marketing` repoints the exact anchor "campus influencer" from `/services` to `/insights/campus-influencers`, and changes "Campus influencers" on `/services` to "campus marketing services". It adds one anchor, "campus marketing agency", to `/insights/college-marketing-agency`, and one semantic anchor, "on-campus advertising", to `/insights/college-campus-advertising`. It links `/work/night-school-tour-fall-2026-nutrl-beatbox`. The only figures are the Oct 13 recap line (13 shows from Aug 17 to Oct 10, 2026, across 12 campus markets in 10 states) and 3,232,103 organic content views across 91 Instagram posts and 16 TikTok videos.
+
+### What stayed the same
+
+Paragraphs over 3 sentences were split. New H3s keep every run at 4 paragraphs or fewer, including the excerpt before the first heading. Titles, meta titles, H1s, and slugs are unchanged. Meta descriptions on the fashion and gen Z experiential articles are unchanged.
+
+`date` stays 2026-11-12, 2026-11-25, and 2026-08-22. `dateModified` is 2026-12-19 on all three, so those sitemap `lastmod` values and Article JSON-LD `dateModified` values are 2026-12-19. `/insights` was already 2026-12-19.
+
+`/insights/finals-week-marketing` is on the campus-events hub, so `/insights/topics/campus-events-and-activations` follows that revision to 2026-12-19. The fashion and gen Z experiential articles are not on a remaining topic hub. The student-influencers hub stays 2026-12-18.
+
+### What was not added
+
+No new statistic, client, result, review, or price. Event sponsorship stays $1,000 to $150,000. Ambassador programs and product placement stay a custom quote based on campuses and scope. No NÜTRL sponsorship fee was added.
+
+The byline stays Shane Michelon, Founder. Inquiry stays the form. `content/seo/publish-log.md`, `content/seo/autopublish-state.json`, `content/seo/keyword-map.md`, and `scripts/collegiate_seo_autopublish.py` were not edited.
+
 ## 2026-12-19 — Ranking-drop internal links for college sports event marketing, college branding agency, and spring break marketing (1 PM ET run)
 
 Google Search Console, sc-domain:collegiateagency.com, finalized Dec 11-17 vs Dec 4-10, pulled Dec 19, 2026 1:10 PM ET. "college sports event marketing" moved from position 25.3 on 16 impressions to 48.5 on 16 impressions. `/insights/college-sports-marketing-agency` dropped from 25.3 to 41.9 on 14 impressions, and `/services/events` split 4 impressions at 96.8.
