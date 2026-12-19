@@ -139,6 +139,8 @@ Runner-ups, not locked:
 
 Photo supply: 3 owned photos were free under the 4-article window, so this is a low-photo-supply warning. The run still publishes. Hero is NUTRL koozies and sunglasses on a lit cart (setup). Inline frames are two attendees holding BEATBOX cartons at a venue (product) and two attendees at a film step-and-repeat (crowd). The previous article's hero, `dazed-merch-table-activation.jpg`, was not reused. The slug does not contain `agency`.
 
+The live check passed at 2026-12-19T14:49:24-06:00. The clock advanced 36 hours plus 225 seconds from that check so a resumed routine does not burst a second article.
+
 ## Run 67 research note (2026-12-18)
 
 Primary chosen: `college marketing for edtech brands`.

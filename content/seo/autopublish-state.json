@@ -1,19 +1,19 @@
 {
   "last_success": {
-    "primary_keyword": "college marketing for edtech brands",
-    "run_no": 67,
-    "slug": "college-marketing-for-edtech-brands",
-    "url": "https://collegiateagency.com/insights/college-marketing-for-edtech-brands",
-    "word_count": 1698,
-    "verified_at": "2026-12-18T02:55:11-06:00",
-    "note": "Run 67 college marketing for edtech brands guide. verified_at is the live check. The clock advanced 36 hours plus 1117 seconds from that check so a resumed routine does not burst a second article."
+    "primary_keyword": "college marketing for retail brands",
+    "run_no": 68,
+    "slug": "college-marketing-for-retail-brands",
+    "url": "https://collegiateagency.com/insights/college-marketing-for-retail-brands",
+    "word_count": 1684,
+    "verified_at": "2026-12-19T14:49:24-06:00",
+    "note": "Run 68 college marketing for retail brands guide. verified_at is the live check. The clock advanced 36 hours plus 225 seconds from that check so a resumed routine does not burst a second article."
   },
-  "next_run_at": "2026-12-19T15:13:48-06:00",
+  "next_run_at": "2026-12-21T02:53:09-06:00",
   "retry_at": null,
   "retry_count": 0,
   "retry_run_no": null,
-  "schedule_anchor": "2026-12-18T02:55:11-06:00",
-  "schedule_jitter_seconds": 1117,
+  "schedule_anchor": "2026-12-19T14:49:24-06:00",
+  "schedule_jitter_seconds": 225,
   "schedule_policy": "36 elapsed hours + uniform integer 0..1800 seconds; first watchdog tick at/after eligibility",
-  "schedule_repair": "Run 67 advanced the clock 36 hours plus 1117 seconds from the live check so a resumed routine does not burst a second article."
+  "schedule_repair": "Run 68 advanced the clock 36 hours plus 225 seconds from the live check so a resumed routine does not burst a second article."
 }
