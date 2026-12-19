@@ -221,6 +221,8 @@ test("second CTR pass snippets name the brand buyer and move lastmod", () => {
         ? "2026-12-10"
         : slug === "on-campus-product-sampling"
         ? "2026-12-19"
+        : slug === "college-festival-sponsorship"
+        ? "2026-12-19"
         : slug === "campus-field-marketing-agency"
         ? "2026-12-17"
         : slug === "student-housing-marketing-agency"
@@ -330,6 +332,8 @@ test("second CTR pass snippets name the brand buyer and move lastmod", () => {
         ? "2026-12-10T00:00:00.000Z"
         : slug === "on-campus-product-sampling"
         ? "2026-12-19T00:00:00.000Z"
+        : slug === "college-festival-sponsorship"
+        ? "2026-12-19T00:00:00.000Z"
         : slug === "campus-field-marketing-agency"
         ? "2026-12-17T00:00:00.000Z"
         : slug === "student-housing-marketing-agency"
@@ -400,7 +404,7 @@ test("page-one CTR snippets name the brand buyer and move lastmod", () => {
     assert.equal(
       post.dateModified,
       slug === "college-tailgate-marketing-agency"
-        ? "2026-11-26"
+        ? "2026-12-19"
         : slug === "campus-marketing-agency-rfp"
           ? "2026-11-25"
           : "2026-11-18",
@@ -515,7 +519,7 @@ test("page-one CTR snippets name the brand buyer and move lastmod", () => {
     assert.equal(
       byLoc.get(`https://collegiateagency.com/insights/${slug}`).lastModified.toISOString(),
       slug === "college-tailgate-marketing-agency"
-        ? "2026-11-26T00:00:00.000Z"
+        ? "2026-12-19T00:00:00.000Z"
         : slug === "campus-marketing-agency-rfp"
           ? "2026-11-25T00:00:00.000Z"
           : "2026-11-18T00:00:00.000Z",

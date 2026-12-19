@@ -35,7 +35,9 @@ export function assertArticleFaqs(slug: string, faqs: ArticleFaq[] | undefined):
   const maxQuestions =
     slug === "college-brand-ambassador-program"
       ? 7
-      : slug === "college-sports-marketing-agency" || slug === "campus-product-launch"
+      : slug === "college-sports-marketing-agency" ||
+          slug === "campus-product-launch" ||
+          slug === "spring-break-marketing-agency"
         ? 6
         : 5;
   if (faqs.length < 3 || faqs.length > maxQuestions) {

@@ -1,5 +1,45 @@
 # SEO changelog
 
+## 2026-12-19 — Ranking-drop internal links for college sports event marketing, college branding agency, and spring break marketing (1 PM ET run)
+
+Google Search Console, sc-domain:collegiateagency.com, finalized Dec 11-17 vs Dec 4-10, pulled Dec 19, 2026 1:10 PM ET. "college sports event marketing" moved from position 25.3 on 16 impressions to 48.5 on 16 impressions. `/insights/college-sports-marketing-agency` dropped from 25.3 to 41.9 on 14 impressions, and `/services/events` split 4 impressions at 96.8.
+
+"college branding agency" moved from 10.8 on 50 impressions to 27.5 on 77 impressions, split across 11 URLs. Head term "college marketing agency" moved from 35.4 to 36.9 on 165 impressions. "spring break marketing" moved from 8.3 on 9 impressions to 12.8 on 11 impressions on `/insights/spring-break-marketing-agency`.
+
+28-day page baselines: `/insights/college-tailgate-marketing-agency` was 1 click, 119 impressions, position 8.2. `/insights/college-festival-sponsorship` was 0 clicks, 103 impressions, position 12.4. `/insights/spring-break-marketing-agency` was 1 click, 73 impressions, position 10.8.
+
+### What the article audit found
+
+Dylan audit_article on Dec 19, 2026 scored `/insights/college-tailgate-marketing-agency` 93. It failed paragraph length: 10 of 25 paragraphs were over 3 sentences. Paragraph runs already passed, and the longest run was 4.
+
+`/insights/college-festival-sponsorship` scored 93. It failed paragraph length: 7 of 27 paragraphs were over 3 sentences. Paragraph runs already passed, and the longest run was 4.
+
+`/insights/spring-break-marketing-agency` scored 83. It failed paragraph length (14 of 27 paragraphs over 3 sentences) and a 5-paragraph run after "Match the format to the ground". The meta description was 128 characters, a warning against the 140-160 character range.
+
+### Which anchors and case studies were added
+
+`/insights/college-sports-marketing-agency` and `/insights/college-marketing-agency` stay unedited inside their 14-day windows. Both were modified on 2026-12-16. The three source articles were last modified Nov 22-28, 2026.
+
+`/insights/college-tailgate-marketing-agency` adds one exact anchor, "college sports event marketing", to `/insights/college-sports-marketing-agency`. The existing link to `/insights/college-marketing-agency` stays on the anchor "college advertising agency". It links `/work/beatbox-austin-takeover-camp-on-west`. The only sales figures are the ones on that page: CAMP on West's POS recorded 246 BeatBox items sold that night, 233 all-flavors units and 13 BeatBox cocktails.
+
+`/insights/college-festival-sponsorship` adds one semantic anchor, "college sports and live-event marketing", to `/insights/college-sports-marketing-agency`, and one exact anchor, "college branding agency", to `/insights/college-marketing-agency`. It links `/work/night-school-tour-fall-2026-nutrl-beatbox`. The only figures are the Oct 13 recap line (13 shows from Aug 17 to Oct 10, 2026, across 12 campus markets in 10 states) and 3,232,103 organic content views across 91 Instagram posts and 16 TikTok videos.
+
+`/insights/spring-break-marketing-agency` adds one semantic anchor, "college sports marketing agency", to `/insights/college-sports-marketing-agency`, and one semantic anchor, "full-service college marketing agency", to `/insights/college-marketing-agency`. It links `/work/beatbox-austin-takeover-camp-on-west` with the same published POS figures. The meta description is now `Spring break marketing for brands that need a fall decision, winter permits, a March crew, an age gate, and a recap your team can audit. Send a brief.` (150 characters). The FAQ adds "What does spring break marketing include, and how is it different from spring break advertising?" and keeps one FAQPage. The article FAQ gate allows 6 questions on this slug only; other articles stay at 3 to 5 unless a prior gate already raised them.
+
+### What stayed the same
+
+Paragraphs over 3 sentences were split. New H3s keep every run at 4 paragraphs or fewer, including the excerpt before the first heading. Titles, meta titles, H1s, and slugs are unchanged. Meta descriptions on the tailgate and festival articles are unchanged.
+
+`date` stays 2026-10-22, 2026-08-30, and 2026-10-23. `dateModified` is 2026-12-19 on all three, so those sitemap `lastmod` values and Article JSON-LD `dateModified` values are 2026-12-19. `/insights` was already 2026-12-19.
+
+None of the three articles is on a remaining topic hub. The retired campus-sponsorship hub still 301s to `/insights/college-event-sponsorship` and has no lastmod to move.
+
+### What was not added
+
+No new statistic, client, result, review, or price. Event sponsorship stays $1,000 to $150,000. Ambassador programs and product placement stay a custom quote based on campuses and scope. No NÜTRL sponsorship fee was added.
+
+The byline stays Shane Michelon, Founder. Inquiry stays the form. `content/seo/publish-log.md`, `content/seo/autopublish-state.json`, `content/seo/keyword-map.md`, and `scripts/collegiate_seo_autopublish.py` were not edited.
+
 ## 2026-12-19 — Ranking-drop internal links and AEO structure fixes for student marketing agency, college branding agency, collegiate marketing, and on-campus activation
 
 Google Search Console, sc-domain:collegiateagency.com, pulled Dec 19, 2026 9:11 AM ET. "student marketing agency" moved from position 11.0 on 3 impressions (Dec 4-10) to 61.3 on 12 impressions (Dec 11-17). The query split across `/insights/college-app-marketing-agency` at 58.5 (4 impressions), `/` at 85.5 (2), `/work` at 80.0 (2), and `/insights/college-marketing-agency` at 58.5 (2).
