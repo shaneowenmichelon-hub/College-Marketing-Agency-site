@@ -302,6 +302,9 @@ test("commercial articles render one FAQPage whose text matches the visible FAQ"
       "college-tailgate-marketing-agency",
       "college-festival-sponsorship",
       "spring-break-marketing-agency",
+      "finals-week-marketing",
+      "college-marketing-for-fashion-brands",
+      "gen-z-experiential-marketing",
     ]);
     const rankingDefenseDec18 = new Set([
       "college-creator-marketing-agency",
@@ -481,7 +484,7 @@ test("striking-distance articles render one FAQPage whose Q&A matches the visibl
   };
   const hubs = {
     "student-influencers": "2026-12-18",
-    "campus-events-and-activations": "2026-12-18",
+    "campus-events-and-activations": "2026-12-19",
   };
 
   const byLoc = new Map(sitemap().map((entry) => [entry.url, entry]));
@@ -495,7 +498,7 @@ test("striking-distance articles render one FAQPage whose Q&A matches the visibl
     );
   }
   assert.equal(getPost("gen-z-marketing").dateModified, "2026-12-19");
-  assert.equal(getPost("gen-z-experiential-marketing").dateModified, "2026-11-18");
+  assert.equal(getPost("gen-z-experiential-marketing").dateModified, "2026-12-19");
 
   for (const [slug, patterns] of Object.entries(slugs)) {
     const post = getPost(slug);
@@ -606,7 +609,7 @@ test("next striking-distance articles render one FAQPage from the rewritten FAQ"
     "college-tour-marketing": "2026-08-14",
   };
   const hubs = {
-    "campus-events-and-activations": "2026-12-18",
+    "campus-events-and-activations": "2026-12-19",
     "student-influencers": "2026-12-18",
   };
 
@@ -748,7 +751,7 @@ test("third striking-distance batch renders one FAQPage from the rewritten FAQ",
     "college-brand-ambassador-program": "2026-08-24",
   };
   const hubs = {
-    "campus-events-and-activations": "2026-12-18",
+    "campus-events-and-activations": "2026-12-19",
     "student-influencers": "2026-12-18",
   };
 
@@ -767,7 +770,7 @@ test("third striking-distance batch renders one FAQPage from the rewritten FAQ",
     );
   }
   assert.equal(getPost("gen-z-marketing").dateModified, "2026-12-19");
-  assert.equal(getPost("gen-z-experiential-marketing").dateModified, "2026-11-18");
+  assert.equal(getPost("gen-z-experiential-marketing").dateModified, "2026-12-19");
   assert.equal(getPost("hbcu-marketing-agency").dateModified, "2026-12-17");
   assert.equal(getPost("greek-life-marketing-agency").dateModified, "2026-12-17");
   assert.equal(getPost("campus-product-sampling-agency").dateModified, "2026-11-11");
