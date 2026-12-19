@@ -71,4 +71,4 @@
 | 65 | 2026-12-15 | 02:50 CST | college-marketing-for-public-health-campaigns | college marketing for public health campaigns | 1698 | prepared; live receipt in publisher state |
 | 66 | 2026-12-16 | 14:38 CST | college-nightlife-marketing | college nightlife marketing | 1691 | prepared; live receipt in publisher state |
 | 67 | 2026-12-18 | 02:39 CST | college-marketing-for-edtech-brands | college marketing for edtech brands | 1698 | prepared; live receipt in publisher state |
-| 68 | 2026-12-19 | 14:45 CST | college-marketing-for-retail-brands | college marketing for retail brands | 1684 | prepared; live receipt in publisher state |
+| 68 | 2026-12-19 | 14:49 CST | college-marketing-for-retail-brands | college marketing for retail brands | 1684 | published; live receipt in publisher state |
