@@ -1,5 +1,29 @@
 # SEO changelog
 
+## 2026-12-20 — Ranking-drop cannibalization fix and AEO structure on RFP, content rights, and bookstore placement
+
+Google Search Console, sc-domain:collegiateagency.com, finalized Dec 12-18 vs Dec 5-11, pulled Dec 20, 2026 5:10 PM ET. "on-campus activation" moved from position 4.0 on 5 impressions to 38.8 on 13 impressions. Owner URL `/insights/campus-brand-activation-agency` stays unedited inside its 14-day window.
+
+"student influencer marketing" moved from 20.7 on 3 impressions to 43.6 on 5 impressions. Owner URL `/insights/topics/student-influencers` stays unedited. "college ad agency" moved from 11.0 on 5 impressions to 33.5 on 13 impressions. "college marketing company" moved from 13.8 on 4 impressions to 35.8 on 11 impressions. "college marketing agency" slipped from 32.2 on 167 impressions to 39.2 on 162 impressions. Owner URL `/insights/college-marketing-agency` stays unedited inside its 14-day window.
+
+### Which donor pages were edited
+
+The three source articles were last modified Nov 25, Nov 9, and Oct 23, 2026, outside the 14-day review window. Dylan audit_article on Dec 20, 2026 scored the RFP 87 (20 of 25 paragraphs over 3 sentences, and 5 paragraphs after "Contract a small pilot with a useful review point"), content rights 83 (15 of 27 over 3 sentences, and 5 paragraphs after "Close the loop before renewing or reusing an asset"), and bookstore 90 (20 of 28 over 3 sentences).
+
+`/insights/campus-marketing-agency-rfp` changes the `/services` anchor from "campus marketing agency" to "campus marketing services" so `/services` does not compete for the head term. It keeps one body link to `/insights/college-marketing-agency`, now with exact anchor "college marketing company". It links `/work/night-school-tour-fall-2026-nutrl-beatbox`. The only figures are the ones on that page: 13 shows from Aug 17 to Oct 10, 2026, across 12 campus markets in 10 states.
+
+`/insights/campus-ambassador-content-rights` adds exact anchor "student influencer marketing" to `/insights/topics/student-influencers`. Existing links to `/insights/college-brand-ambassador-program` and `/insights/campus-brand-activation-agency` stay, once each. It links `/work/polymarket-night-school-promo-codes`. The only figures are the ones on that page: through Oct 8, 2026, the five codes delivered 449 new Polymarket accounts, and 336 of them (75%) placed at least one trade, for 4,911 trades in total.
+
+`/insights/campus-bookstore-product-placement` adds exact anchors "on-campus activation" and "college ad agency". It links `/work/nutrl-night-school-tour-product-placement`. The only figures are the ones on that page: 350 venue case buys, 75 additional cases through local organization partners, roughly 5M social insights, and an estimated $175,000 in paid media value.
+
+### What stayed the same
+
+Paragraphs over 3 sentences were split. New H3s keep every run at 4 paragraphs or fewer, including captions. Titles, meta titles, meta descriptions, H1s, and slugs are unchanged.
+
+`date` stays 2026-09-08, 2026-10-01, and 2026-09-13. `dateModified` is 2026-12-20 on all three, so those sitemap `lastmod` values and Article JSON-LD `dateModified` values are 2026-12-20. None of the three articles is on a remaining topic hub. `/insights` was already 2026-12-20.
+
+No new statistic, client, result, review, or price. Event sponsorship stays $1,000 to $150,000. Ambassador programs and product placement stay a custom quote based on campuses and scope. Inquiry stays the form. `content/seo/publish-log.md`, `content/seo/autopublish-state.json`, `content/seo/keyword-map.md`, and `scripts/collegiate_seo_autopublish.py` were not edited.
+
 ## 2026-12-20 — Ranking-drop consolidation and AEO structure on three event/activation guides
 
 Google Search Console, sc-domain:collegiateagency.com, finalized Dec 12-18 vs Dec 5-11, pulled Dec 20, 2026 1:14 PM ET. "on-campus activation" moved from position 4.0 on 5 impressions to 38.8 on 13 impressions. `/insights/campus-brand-activation-agency` holds 6 impressions at 8.5, `/insights/university-activations` splits 3 impressions at 65.3, and `/insights/campus-activation-ideas` splits 2 impressions at 81.0.

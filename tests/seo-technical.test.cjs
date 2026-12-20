@@ -406,7 +406,7 @@ test("page-one CTR snippets name the brand buyer and move lastmod", () => {
       slug === "college-tailgate-marketing-agency"
         ? "2026-12-19"
         : slug === "campus-marketing-agency-rfp"
-          ? "2026-11-25"
+          ? "2026-12-20"
           : "2026-11-18",
     );
     assert.equal(post.date === "2026-11-10", false, slug);
@@ -521,7 +521,7 @@ test("page-one CTR snippets name the brand buyer and move lastmod", () => {
       slug === "college-tailgate-marketing-agency"
         ? "2026-12-19T00:00:00.000Z"
         : slug === "campus-marketing-agency-rfp"
-          ? "2026-11-25T00:00:00.000Z"
+          ? "2026-12-20T00:00:00.000Z"
           : "2026-11-18T00:00:00.000Z",
       slug,
     );
