@@ -301,6 +301,9 @@ test("commercial articles render one FAQPage whose text matches the visible FAQ"
       "college-marketing-for-beauty-brands",
       "campus-product-sampling-ideas",
       "college-tour-marketing",
+      "campus-event-accessibility-checklist",
+      "multi-campus-brand-activation",
+      "campus-event-cancellation-policy",
     ]);
     const rankingDefenseDec19 = new Set([
       "switching-campus-marketing-agencies",
@@ -493,7 +496,7 @@ test("striking-distance articles render one FAQPage whose Q&A matches the visibl
   };
   const hubs = {
     "student-influencers": "2026-12-18",
-    "campus-events-and-activations": "2026-12-19",
+    "campus-events-and-activations": "2026-12-20",
   };
 
   const byLoc = new Map(sitemap().map((entry) => [entry.url, entry]));
@@ -618,7 +621,7 @@ test("next striking-distance articles render one FAQPage from the rewritten FAQ"
     "college-tour-marketing": "2026-08-14",
   };
   const hubs = {
-    "campus-events-and-activations": "2026-12-19",
+    "campus-events-and-activations": "2026-12-20",
     "student-influencers": "2026-12-18",
   };
 
@@ -762,7 +765,7 @@ test("third striking-distance batch renders one FAQPage from the rewritten FAQ",
     "college-brand-ambassador-program": "2026-08-24",
   };
   const hubs = {
-    "campus-events-and-activations": "2026-12-19",
+    "campus-events-and-activations": "2026-12-20",
     "student-influencers": "2026-12-18",
   };
 
