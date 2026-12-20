@@ -299,6 +299,8 @@ test("commercial articles render one FAQPage whose text matches the visible FAQ"
       "college-marketing-for-fitness-brands",
       "student-ambassador-marketing",
       "college-marketing-for-beauty-brands",
+      "campus-product-sampling-ideas",
+      "college-tour-marketing",
     ]);
     const rankingDefenseDec19 = new Set([
       "switching-campus-marketing-agencies",
@@ -648,7 +650,9 @@ test("next striking-distance articles render one FAQPage from the rewritten FAQ"
       ? "2026-12-17"
       : slug === "student-housing-marketing-agency"
       ? "2026-11-23"
-      : slug === "college-marketing-agency" || slug === "college-tour-marketing"
+      : slug === "college-tour-marketing"
+      ? "2026-12-20"
+      : slug === "college-marketing-agency"
       ? "2026-12-16"
       : "2026-11-18";
     assert.equal(post.dateModified, revised, slug);
@@ -790,7 +794,7 @@ test("third striking-distance batch renders one FAQPage from the rewritten FAQ",
       slug === "college-brand-ambassador-program"
         ? "2026-12-17"
         : slug === "campus-product-sampling-ideas"
-          ? "2026-12-10"
+          ? "2026-12-20"
             : slug === "campus-activation-ideas" || slug === "student-brand-reps"
             ? "2026-12-18"
             : slug === "college-festival-sponsorship"
