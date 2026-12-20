@@ -171,7 +171,7 @@ test("college brand ambassador program owns the query family", () => {
   assert.deepEqual(anchors("college-brand-ambassadors"), ["college ambassador programs"]);
   assert.deepEqual(anchors("student-ambassador-marketing"), ["college brand ambassador program"]);
   assert.equal(getPost("college-brand-ambassadors").dateModified, "2026-11-22");
-  assert.equal(getPost("student-ambassador-marketing").dateModified, "2026-11-22");
+  assert.equal(getPost("student-ambassador-marketing").dateModified, "2026-12-20");
 });
 
 test("field marketing yields the head term and the how-to guide answers its queries", () => {
@@ -418,7 +418,7 @@ test("December 18 ranking defense consolidates the head term and fixes paragraph
     byLoc.get("https://collegiateagency.com/insights/campus-product-launch").lastModified.toISOString(),
     "2026-12-18T00:00:00.000Z",
   );
-  assert.equal(byLoc.get("https://collegiateagency.com/insights").lastModified.toISOString(), "2026-12-19T00:00:00.000Z");
+  assert.equal(byLoc.get("https://collegiateagency.com/insights").lastModified.toISOString(), "2026-12-20T00:00:00.000Z");
 });
 
 test("street-team and on-campus activation links consolidate outside the review windows", () => {
@@ -686,7 +686,7 @@ test("December 19 ranking-drop articles consolidate money-page anchors and fix p
   );
   assert.equal(getPost("college-marketing-agency").dateModified, "2026-12-16");
   assert.equal(getPost("campus-brand-activation-agency").dateModified, "2026-12-17");
-  assert.equal(byLoc.get("https://collegiateagency.com/insights").lastModified.toISOString(), "2026-12-19T00:00:00.000Z");
+  assert.equal(byLoc.get("https://collegiateagency.com/insights").lastModified.toISOString(), "2026-12-20T00:00:00.000Z");
 });
 
 test("December 19 5 PM ranking-drop articles reinforce campus advertising, recruiting, and influencers", () => {
@@ -833,5 +833,153 @@ test("December 19 5 PM ranking-drop articles reinforce campus advertising, recru
     byLoc.get("https://collegiateagency.com/insights/topics/campus-events-and-activations").lastModified.toISOString(),
     "2026-12-19T00:00:00.000Z",
   );
-  assert.equal(byLoc.get("https://collegiateagency.com/insights").lastModified.toISOString(), "2026-12-19T00:00:00.000Z");
+  assert.equal(byLoc.get("https://collegiateagency.com/insights").lastModified.toISOString(), "2026-12-20T00:00:00.000Z");
+});
+
+test("December 20 ranking-drop articles defend agency, campaign, ambassador, and specialist queries", () => {
+  const { getPost } = load(resolveSrc(path.join(__dirname, "../src/lib/content")));
+  const { default: sitemap } = load(resolveSrc(path.join(__dirname, "../src/lib/sitemap")));
+  const { insightTopicSitemapLastModified } = load(resolveSrc(path.join(__dirname, "../src/lib/insight-topics")));
+  const byLoc = new Map(sitemap().map((entry) => [entry.url, entry]));
+
+  function links(html) {
+    return [...html.matchAll(/<a href="([^"]+)">([^<]+)<\/a>/g)].map((match) => ({
+      href: match[1],
+      anchor: match[2],
+    }));
+  }
+
+  function readableSentences(text) {
+    let normalized = text.replace(/\[([^\]]*)\]\(([^)]*)\)/g, "$1");
+    normalized = normalized.replace(/https?:\/\/\S+/gi, "");
+    normalized = normalized.replace(
+      /\b(?:Mr|Mrs|Ms|Dr|Prof|Sr|Jr|vs|etc|e\.g|i\.e|U\.S|U\.K|Inc|Ltd|Co|a\.m|p\.m)\./gi,
+      (match) => match.replaceAll(".", ""),
+    );
+    normalized = normalized.replace(/(\d)\.(?=\d)/g, "$1");
+    return normalized.split(/[.!?]+/).filter((part) => /[A-Za-z0-9]/.test(part)).length;
+  }
+
+  function bodyLinks(post) {
+    return post.body
+      .filter((block) => block.type === "p" || block.type === "ul" || block.type === "ol")
+      .flatMap((block) => {
+        const html = block.html || (block.items || []).join("\n");
+        return links(html);
+      });
+  }
+
+  const specs = {
+    "college-marketing-for-fitness-brands": {
+      title: "College Marketing for Fitness Brands: Rec Centers, Run Clubs, and Claims",
+      metaTitle: "College Marketing for Fitness Brands",
+      metaDescription:
+        "College marketing for fitness brands needs a rec-center yes, an approved claim, and separate lines for the hour, the class, and the posts. Send a brief.",
+      date: "2026-11-27",
+      links: [
+        ["/insights/college-marketing-agency", "campus marketing agency"],
+        ["/insights/college-marketing-agency", "college advertising agency"],
+        ["/insights/college-marketing-campaigns", "college advertising campaign management"],
+        ["/work/beatbox-austin-takeover-camp-on-west", "BeatBox Austin takeover at CAMP on West"],
+      ],
+      facts: [/246 BeatBox items sold that night/, /233 all-flavors units and 13 BeatBox cocktails/],
+    },
+    "student-ambassador-marketing": {
+      title: "Student Ambassador Marketing: Turn Reps Into Real Reach",
+      metaTitle: "Student Ambassador Marketing Guide",
+      metaDescription:
+        "How student ambassador marketing works — recruiting the right students, giving them a real role, keeping them active, and measuring campus impact.",
+      date: "2026-09-05",
+      links: [
+        ["/insights/college-marketing-agency", "college marketing company"],
+        ["/insights/college-marketing-campaigns", "college advertising campaign management"],
+        ["/insights/campus-field-marketing-agency", "campus marketing specialists"],
+        ["/insights/college-brand-ambassador-program", "college brand ambassador program"],
+        ["/work/polymarket-night-school-promo-codes", "Polymarket Night School promo codes"],
+      ],
+      facts: [
+        /449 new Polymarket accounts/,
+        /336 of them \(75%\) placed at least one trade, for 4,911 trades in total/,
+      ],
+    },
+    "college-marketing-for-beauty-brands": {
+      title: "College Marketing for Beauty Brands: A Hiring Guide",
+      metaTitle: "College Marketing for Beauty Brands",
+      metaDescription:
+        "College marketing for beauty brands needs shade rules, single-use samples, a disclosure, and a retailer code. Brands hire Collegiate Agency on campus.",
+      date: "2026-11-16",
+      links: [
+        ["/insights/college-marketing-agency", "college ad agency"],
+        ["/insights/college-brand-ambassador-program", "college brand ambassador programs"],
+        ["/insights/college-marketing-campaigns", "college advertising campaign management"],
+        ["/work/nutrl-night-school-tour-product-placement", "NÜTRL Night School Tour product placement"],
+      ],
+      facts: [
+        /350 venue case buys/,
+        /75 additional cases through local organization partners/,
+        /roughly 5M social insights/,
+        /estimated \$175,000 in paid media value/,
+      ],
+    },
+  };
+
+  for (const [slug, spec] of Object.entries(specs)) {
+    const post = getPost(slug);
+    assert.equal(post.title, spec.title, slug);
+    assert.equal(post.metaTitle, spec.metaTitle, slug);
+    assert.equal(post.metaDescription, spec.metaDescription, slug);
+    assert.equal(post.date, spec.date, slug);
+    assert.equal(post.dateModified, "2026-12-20", slug);
+    assert.equal(post.body.some((block) => block.type === "h1"), false, slug);
+    assert.ok(readableSentences(post.excerpt) <= 3, `${slug} excerpt`);
+
+    let run = 1;
+    for (const block of post.body) {
+      if (block.type === "h2" || block.type === "h3") {
+        run = 0;
+        continue;
+      }
+      if (block.type === "figure" && block.caption) {
+        run += 1;
+        assert.ok(run <= 4, `${slug} caption run of ${run}`);
+        continue;
+      }
+      if (block.type !== "p") continue;
+      run += 1;
+      const text = plain(block.html);
+      const count = readableSentences(text);
+      assert.ok(count <= 3, `${slug} has ${count} sentences: ${text.slice(0, 90)}`);
+      assert.ok(run <= 4, `${slug} run of ${run}: ${text.slice(0, 80)}`);
+    }
+
+    const found = bodyLinks(post);
+    for (const [href, anchor] of spec.links) {
+      const hits = found.filter((link) => link.href === href && link.anchor === anchor);
+      assert.equal(hits.length, 1, `${slug} ${anchor}`);
+    }
+    const body = post.body
+      .filter((block) => block.type === "p")
+      .map((block) => plain(block.html))
+      .join("\n");
+    for (const fact of spec.facts) assert.match(body, fact, slug);
+    assert.equal(body.includes("$50,000"), false, slug);
+    assert.equal(
+      byLoc.get(`https://collegiateagency.com/insights/${slug}`).lastModified.toISOString(),
+      "2026-12-20T00:00:00.000Z",
+      slug,
+    );
+  }
+
+  const fitness = bodyLinks(getPost("college-marketing-for-fitness-brands"));
+  assert.equal(
+    fitness.some((link) => link.href === "/services" && /campus marketing agency/i.test(link.anchor)),
+    false,
+  );
+  assert.equal(getPost("college-marketing-agency").dateModified, "2026-12-16");
+  assert.equal(getPost("college-marketing-campaigns").dateModified, "2026-12-13");
+  assert.equal(getPost("college-brand-ambassador-program").dateModified, "2026-12-17");
+  assert.equal(getPost("campus-field-marketing-agency").dateModified, "2026-12-17");
+  assert.equal(insightTopicSitemapLastModified("campus-events-and-activations"), "2026-12-19");
+  assert.equal(insightTopicSitemapLastModified("student-influencers"), "2026-12-18");
+  assert.equal(byLoc.get("https://collegiateagency.com/insights").lastModified.toISOString(), "2026-12-20T00:00:00.000Z");
 });
