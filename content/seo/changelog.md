@@ -1,5 +1,21 @@
 # SEO changelog
 
+## 2026-12-20 — H1, paragraph, and cannibalization fixes for brand ambassadors, campus sampling ideas, and college tour marketing
+
+Google Search Console, sc-domain:collegiateagency.com, pulled Dec 20, 2026. `/services/brand-ambassadors` is still "Crawled - currently not indexed"; last crawl was Aug 28, 2026. Dylan audit_url the same day warned that the H1 was 63 characters.
+
+"college campus sampling" showed on `/insights/campus-product-sampling-ideas` at 11 impressions, position 14.0, in Nov 21-Dec 18 data. The owner page for that query is `/insights/on-campus-product-sampling`. "college tour marketing" showed on `/insights/college-tour-marketing` at 4 impressions, position 2.5.
+
+Dylan audit_article scored `/insights/campus-product-sampling-ideas` 83. It failed paragraph length (9 of 28 paragraphs over 3 sentences), a 5-paragraph run after the title, and warned on word count (2,606). `/insights/college-tour-marketing` scored 87. It failed paragraph length (5 of 30 paragraphs over 3 sentences) and two 5-paragraph runs, after the title and after "Pick the tour objective before you pick the schools".
+
+`/services/brand-ambassadors` H1 is now "College Brand Ambassador Programs for Brands". Title, meta description, and the inquiry flow are unchanged. Sitemap lastmod for that URL is 2026-12-20.
+
+`/insights/campus-product-sampling-ideas` splits every paragraph over 3 sentences, adds an H3 after the opening, and adds the exact anchor "college campus sampling" to `/insights/on-campus-product-sampling`. The existing ambassador-seeding link to `/services/brand-ambassadors` stays. Title, H1, meta description, and byline stay. `dateModified` is 2026-12-20.
+
+`/insights/college-tour-marketing` splits every paragraph over 3 sentences and adds H3s to break both 5-paragraph runs. The opening still links `/insights/college-marketing-agency`, and the ambassadors section still links `/services/brand-ambassadors`. Title, H1, meta description, and byline stay. `dateModified` is 2026-12-20.
+
+No public prices or Jus College references were added. `content/seo/publish-log.md`, `content/seo/autopublish-state.json`, `content/seo/keyword-map.md`, and `scripts/collegiate_seo_autopublish.py` were not edited.
+
 ## 2026-12-20 — Ranking-drop internal links for college ad agency, college marketing company, college advertising campaign management, college brand ambassador programs, and campus marketing specialists (9 AM ET run)
 
 Google Search Console, sc-domain:collegiateagency.com, finalized Dec 12-18 vs Dec 5-11, pulled Dec 20, 2026 9:05 AM ET. "college ad agency" moved from position 11.0 on 5 impressions to 33.5 on 13 impressions. The query split across `/about` at 18.5 (6 impressions), `/insights/college-marketing-agency` at 24.3 (6), and `/` at 4.6 (5).

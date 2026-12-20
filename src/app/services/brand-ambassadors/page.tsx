@@ -16,7 +16,7 @@ export default function BrandAmbassadorsPage() {
       slug="brand-ambassadors"
       icon={Users}
       eyebrow="Brand Ambassadors"
-      title="A vetted student rep network that carries your brand on campus."
+      title="College Brand Ambassador Programs for Brands"
       intro="As a college brand ambassador agency, our campus ambassador program combines boots-on-the-ground execution with real peer-to-peer social posts. We recruit, screen, train, and manage campus leaders so your product shows up through students their friends already trust."
       overview={[
         "The program is built around real student operators - not random handles. Ambassadors sample, flyer, distribute product through friend groups, staff tables, support pop-ups, and create campus-native visibility.",
