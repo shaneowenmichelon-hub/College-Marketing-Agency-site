@@ -1,5 +1,35 @@
 # SEO changelog
 
+## 2026-12-20 — Ranking-drop consolidation and AEO structure on three event/activation guides
+
+Google Search Console, sc-domain:collegiateagency.com, finalized Dec 12-18 vs Dec 5-11, pulled Dec 20, 2026 1:14 PM ET. "on-campus activation" moved from position 4.0 on 5 impressions to 38.8 on 13 impressions. `/insights/campus-brand-activation-agency` holds 6 impressions at 8.5, `/insights/university-activations` splits 3 impressions at 65.3, and `/insights/campus-activation-ideas` splits 2 impressions at 81.0.
+
+"college marketing agency" moved from 32.2 on 167 impressions to 39.2 on 162 impressions. `/insights/college-marketing-agency` holds 11 impressions at 17.8, `/` holds 74 impressions at 18.3, and `/work` holds 34 impressions at 54.2. "college sports event marketing" moved from 28.9 on 15 impressions to 48.9 on 17 impressions. `/insights/college-sports-marketing-agency` holds 15 impressions at 42.9, while `/services/events` splits 4 impressions at 96.8.
+
+"college marketing company" moved from 13.8 on 4 impressions to 35.8 on 11 impressions. "college street teams" held 22 impressions at 46.3 in Dec 5-11 and returned no finalized rows in Dec 12-18. "college marketing strategies" moved from 43.9 on 13 impressions to 54.1 on 11 impressions on `/insights/college-marketing-strategy`. "college ad agency" moved from 11.0 on 5 impressions to 33.5 on 13 impressions. "ncaa event sponsorship opportunities" moved from 32.5 to 37.0 on 6 impressions on `/insights/college-event-sponsorship`.
+
+Head-term note: "campus marketing agency" moved from 47.3 to 36.3 on 59 impressions and belongs to `/insights/college-marketing-agency`.
+
+28-day page baselines, Nov 21-Dec 18, 2026: `/insights/campus-event-accessibility-checklist` was 0 clicks, 68 impressions, position 31.3. `/insights/multi-campus-brand-activation` was 1 click, 43 impressions, position 46.3. `/insights/campus-event-cancellation-policy` was 1 click, 32 impressions, position 14.4.
+
+### Which donor pages were edited
+
+The three source articles were last modified Nov 9, Nov 11, and Oct 23, 2026, outside the 14-day review window. Owner URLs stay unedited: `/insights/college-marketing-agency` (Dec 16), `/insights/campus-brand-activation-agency` (Dec 17), `/insights/college-sports-marketing-agency` (Dec 16), `/insights/college-street-team-marketing` (Dec 13), `/insights/college-marketing-strategy` (Dec 17), and `/insights/college-event-sponsorship` (Dec 16).
+
+`/insights/campus-event-accessibility-checklist` adds exact anchors "on-campus activation", "college marketing agency", and "college sports event marketing". It links `/work/beatbox-austin-takeover-camp-on-west`. The only sales figures are the ones on that page: CAMP on West's POS recorded 246 BeatBox items sold that night, 233 all-flavors units and 13 BeatBox cocktails.
+
+`/insights/multi-campus-brand-activation` adds exact anchors "on-campus activation", "campus marketing agency", "college marketing company", "college street teams", and "college marketing strategies". "campus marketing agency" and "college marketing company" sit in different sections. It links `/work/night-school-tour-fall-2026-nutrl-beatbox`. The only figures are the ones on that page: 13 shows from Aug 17 to Oct 10, 2026, across 12 campus markets in 10 states.
+
+`/insights/campus-event-cancellation-policy` adds exact anchors "college ad agency", "on-campus activation", "college sports event marketing", and "NCAA event sponsorship opportunities". It links `/work/night-school-tour-fall-2026-nutrl-beatbox` with the same published tour facts.
+
+### What stayed the same
+
+Each opening is answer-first and 40 words or fewer. Paragraphs over 3 sentences were split. New H3s keep every run at 4 paragraphs or fewer, including captions. Titles, meta titles, meta descriptions, H1s, and slugs are unchanged.
+
+`date` stays 2026-10-03, 2026-11-07, and 2026-09-16. `dateModified` is 2026-12-20 on all three, so those sitemap `lastmod` values and Article JSON-LD `dateModified` values are 2026-12-20. The campus-events hub follows the accessibility and cancellation revisions to 2026-12-20. Multi-campus is not on a remaining topic hub. `/insights` was already 2026-12-20.
+
+No new statistic, client, result, review, or price. Event sponsorship stays $1,000 to $150,000. Ambassador programs and product placement stay a custom quote based on campuses and scope. Inquiry stays the form. `content/seo/publish-log.md`, `content/seo/autopublish-state.json`, `content/seo/keyword-map.md`, and `scripts/collegiate_seo_autopublish.py` were not edited.
+
 ## 2026-12-20 — H1, paragraph, and cannibalization fixes for brand ambassadors, campus sampling ideas, and college tour marketing
 
 Google Search Console, sc-domain:collegiateagency.com, pulled Dec 20, 2026. `/services/brand-ambassadors` is still "Crawled - currently not indexed"; last crawl was Aug 28, 2026. Dylan audit_url the same day warned that the H1 was 63 characters.
