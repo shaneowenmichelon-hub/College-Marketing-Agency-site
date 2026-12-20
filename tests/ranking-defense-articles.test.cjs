@@ -983,3 +983,160 @@ test("December 20 ranking-drop articles defend agency, campaign, ambassador, and
   assert.equal(insightTopicSitemapLastModified("student-influencers"), "2026-12-18");
   assert.equal(byLoc.get("https://collegiateagency.com/insights").lastModified.toISOString(), "2026-12-20T00:00:00.000Z");
 });
+
+test("December 20 evening ranking-drop articles defend activation, influencer, and agency queries", () => {
+  const { getPost } = load(resolveSrc(path.join(__dirname, "../src/lib/content")));
+  const { default: sitemap } = load(resolveSrc(path.join(__dirname, "../src/lib/sitemap")));
+  const { insightTopicSitemapLastModified } = load(resolveSrc(path.join(__dirname, "../src/lib/insight-topics")));
+  const byLoc = new Map(sitemap().map((entry) => [entry.url, entry]));
+
+  function links(html) {
+    return [...html.matchAll(/<a href="([^"]+)">([^<]+)<\/a>/g)].map((match) => ({
+      href: match[1],
+      anchor: match[2],
+    }));
+  }
+
+  function readableSentences(text) {
+    let normalized = text.replace(/\[([^\]]*)\]\(([^)]*)\)/g, "$1");
+    normalized = normalized.replace(/https?:\/\/\S+/gi, "");
+    normalized = normalized.replace(
+      /\b(?:Mr|Mrs|Ms|Dr|Prof|Sr|Jr|vs|etc|e\.g|i\.e|U\.S|U\.K|Inc|Ltd|Co|a\.m|p\.m)\./gi,
+      (match) => match.replaceAll(".", ""),
+    );
+    normalized = normalized.replace(/(\d)\.(?=\d)/g, "$1");
+    return normalized.split(/[.!?]+/).filter((part) => /[A-Za-z0-9]/.test(part)).length;
+  }
+
+  function bodyLinks(post) {
+    return post.body
+      .filter((block) => block.type === "p" || block.type === "ul" || block.type === "ol" || block.type === "table")
+      .flatMap((block) => {
+        const html =
+          block.html ||
+          (block.items || []).join("\n") ||
+          [...(block.columns || []), ...(block.rows || []).flat()].join(" ");
+        return links(html);
+      });
+  }
+
+  const specs = {
+    "campus-marketing-agency-rfp": {
+      title: "Campus Marketing Agency RFP: A Practical Buyer Checklist",
+      metaTitle: "Campus Marketing Agency RFP for Brands",
+      metaDescription:
+        "Brands hire Collegiate Agency for events, brand ambassadors, and product placement. A campus marketing agency RFP compares access, staffing, and the pilot.",
+      date: "2026-09-08",
+      links: [
+        ["/services", "campus marketing services"],
+        ["/insights/college-marketing-agency", "college marketing company"],
+        ["/work/night-school-tour-fall-2026-nutrl-beatbox", "Fall 2026 Night School Tour"],
+      ],
+      once: ["/insights/college-marketing-agency"],
+      facts: [/13 shows from Aug 17 to Oct 10, 2026/, /12 campus markets in 10 states/],
+    },
+    "campus-ambassador-content-rights": {
+      title: "Campus Ambassador Content Rights: Buyer Checklist",
+      metaTitle: "Campus Ambassador Content Rights: Buyer Checklist",
+      metaDescription:
+        "Clarify campus ambassador content rights before launch. Compare organic reposting, paid use, approvals, permissions, and end-of-term takedowns.",
+      date: "2026-10-01",
+      links: [
+        ["/insights/topics/student-influencers", "student influencer marketing"],
+        ["/insights/college-brand-ambassador-program", "college brand ambassador program"],
+        ["/insights/campus-brand-activation-agency", "hiring a campus brand activation agency"],
+        ["/work/polymarket-night-school-promo-codes", "Polymarket Night School promo codes"],
+      ],
+      once: [
+        "/insights/topics/student-influencers",
+        "/insights/college-brand-ambassador-program",
+        "/insights/campus-brand-activation-agency",
+      ],
+      facts: [
+        /449 new Polymarket accounts/,
+        /336 of them \(75%\) placed at least one trade, for 4,911 trades in total/,
+      ],
+    },
+    "campus-bookstore-product-placement": {
+      title: "Campus Bookstore Product Placement: Buyer Guide",
+      metaTitle: "Campus Bookstore Product Placement: Buyer Guide",
+      metaDescription:
+        "Evaluate campus bookstore product placement with clear buying authority, shelf terms, inventory ownership, replenishment, and sales reporting.",
+      date: "2026-09-13",
+      links: [
+        ["/insights/campus-brand-activation-agency", "on-campus activation"],
+        ["/insights/college-marketing-agency", "college ad agency"],
+        ["/work/nutrl-night-school-tour-product-placement", "NÜTRL Night School Tour product placement"],
+      ],
+      once: ["/insights/campus-brand-activation-agency", "/insights/college-marketing-agency"],
+      facts: [
+        /350 venue case buys/,
+        /75 additional cases through local organization partners/,
+        /roughly 5M social insights/,
+        /estimated \$175,000 in paid media value/,
+      ],
+    },
+  };
+
+  for (const [slug, spec] of Object.entries(specs)) {
+    const post = getPost(slug);
+    assert.equal(post.title, spec.title, slug);
+    assert.equal(post.metaTitle, spec.metaTitle, slug);
+    assert.equal(post.metaDescription, spec.metaDescription, slug);
+    assert.equal(post.date, spec.date, slug);
+    assert.equal(post.dateModified, "2026-12-20", slug);
+    assert.equal(post.body.some((block) => block.type === "h1"), false, slug);
+    assert.ok(readableSentences(post.excerpt) <= 3, `${slug} excerpt`);
+
+    let run = 0;
+    for (const block of post.body) {
+      if (block.type === "h2" || block.type === "h3") {
+        run = 0;
+        continue;
+      }
+      if (block.type === "figure" && block.caption) {
+        run += 1;
+        assert.ok(run <= 4, `${slug} caption run of ${run}`);
+        continue;
+      }
+      if (block.type !== "p") continue;
+      run += 1;
+      const text = plain(block.html);
+      const count = readableSentences(text);
+      assert.ok(count <= 3, `${slug} has ${count} sentences: ${text.slice(0, 90)}`);
+      assert.ok(run <= 4, `${slug} run of ${run}: ${text.slice(0, 80)}`);
+    }
+
+    const found = bodyLinks(post);
+    for (const [href, anchor] of spec.links) {
+      const hits = found.filter((link) => link.href === href && link.anchor === anchor);
+      assert.equal(hits.length, 1, `${slug} ${anchor}`);
+    }
+    for (const href of spec.once) {
+      assert.equal(found.filter((link) => link.href === href).length, 1, `${slug} ${href} once`);
+    }
+    const body = post.body
+      .filter((block) => block.type === "p")
+      .map((block) => plain(block.html))
+      .join("\n");
+    for (const fact of spec.facts) assert.match(body, fact, slug);
+    assert.equal(body.includes("$50,000"), false, slug);
+    assert.equal(
+      byLoc.get(`https://collegiateagency.com/insights/${slug}`).lastModified.toISOString(),
+      "2026-12-20T00:00:00.000Z",
+      slug,
+    );
+  }
+
+  const rfp = bodyLinks(getPost("campus-marketing-agency-rfp"));
+  assert.equal(
+    rfp.some((link) => link.href === "/services" && /campus marketing agency/i.test(link.anchor)),
+    false,
+  );
+  assert.equal(getPost("college-marketing-agency").dateModified, "2026-12-16");
+  assert.equal(getPost("campus-brand-activation-agency").dateModified, "2026-12-17");
+  assert.equal(getPost("college-brand-ambassador-program").dateModified, "2026-12-17");
+  assert.equal(insightTopicSitemapLastModified("campus-events-and-activations"), "2026-12-20");
+  assert.equal(insightTopicSitemapLastModified("student-influencers"), "2026-12-18");
+  assert.equal(byLoc.get("https://collegiateagency.com/insights").lastModified.toISOString(), "2026-12-20T00:00:00.000Z");
+});

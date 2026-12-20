@@ -304,6 +304,9 @@ test("commercial articles render one FAQPage whose text matches the visible FAQ"
       "campus-event-accessibility-checklist",
       "multi-campus-brand-activation",
       "campus-event-cancellation-policy",
+      "campus-marketing-agency-rfp",
+      "campus-ambassador-content-rights",
+      "campus-bookstore-product-placement",
     ]);
     const rankingDefenseDec19 = new Set([
       "switching-campus-marketing-agencies",
