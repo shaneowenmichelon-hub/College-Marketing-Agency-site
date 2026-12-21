@@ -1,5 +1,31 @@
 # SEO changelog
 
+## 2026-12-21 — Ranking-drop internal links for student marketing agency, student influencer marketing, college ad agency, college marketing company, and campus influencers (9 AM ET run)
+
+Google Search Console, sc-domain:collegiateagency.com, finalized Dec 13-19 vs Dec 6-12, pulled Dec 21, 2026 ~9:10 AM ET. "student marketing agency" moved from position 17.7 on 3 impressions to 56.2 on 13 impressions, split across 6 competing URLs.
+
+"student influencer marketing" moved from 21.7 on 3 impressions to 49.0 on 4 impressions. "college ad agency" moved from 11.3 on 7 impressions to 32.4 on 13 impressions. "college marketing company" moved from 18.6 on 5 impressions to 34.3 on 11 impressions. "campus influencers" moved from 11.6 on 5 impressions to 19.2 on 12 impressions. Owner URL `/insights/campus-influencers` holds 8 impressions at 9.4.
+
+Owner URLs `/insights/college-marketing-agency`, `/insights/topics/student-influencers`, and `/insights/campus-influencers` stay unedited inside their 14-day windows.
+
+### Which donor pages were edited
+
+The three source articles were last modified Nov 11, Dec 6, and Nov 30, 2026, outside the 14-day review window. Dylan audit_article on Dec 21, 2026 scored campus product sampling agency 90 (12 of 20 paragraphs over 3 sentences, and a 137-character meta description), college marketing for CPG brands 87 (16 of 28 over 3 sentences, 5 paragraphs after the H1, and 6 after "How should a snack, a household good, or a personal-care item be scoped?"), and college marketing for telecom brands 87 (10 of 23 over 3 sentences, and 5 paragraphs after the H1).
+
+`/insights/campus-product-sampling-agency` adds exact anchors "student marketing agency" and "college ad agency" to `/insights/college-marketing-agency`. It links `/work/nutrl-night-school-tour-product-placement`. The only figures are the ones on that page: 350 venue case buys, 75 additional cases through local organization partners, roughly 5M social insights, and an estimated $175,000 in paid media value. The meta description is now 151 characters.
+
+`/insights/college-marketing-for-cpg-brands` changes the `/services` anchor from "campus marketing agency" to "campus marketing services" so `/services` does not compete for the head term. It adds exact anchors "student marketing agency" and "college marketing company" to `/insights/college-marketing-agency`, and exact "student influencer marketing" to `/insights/topics/student-influencers`. It links `/work/beatbox-austin-takeover-camp-on-west`. The only sales figures are the ones on that page: CAMP on West's POS recorded 246 BeatBox items sold that night, 233 all-flavors units and 13 BeatBox cocktails.
+
+`/insights/college-marketing-for-telecom-brands` changes the `/services` anchor from "campus marketing agency" to "campus marketing services". It adds exact anchors "student marketing agency" and "college ad agency" to `/insights/college-marketing-agency`, and exact "campus influencers" to `/insights/campus-influencers`. The existing "college marketing agency" link stays. It links `/work/polymarket-night-school-promo-codes`. The only figures are the ones on that page: through Oct 8, 2026, the five codes delivered 449 new Polymarket accounts, and 336 of them (75%) placed at least one trade, for 4,911 trades in total.
+
+### What stayed the same
+
+Paragraphs over 3 sentences were split. New H3s keep every run at 4 paragraphs or fewer, including captions. Titles, meta titles, H1s, and slugs are unchanged. CPG and telecom meta descriptions stay 154 and 152 characters.
+
+`date` stays 2026-11-05, 2026-12-06, and 2026-11-30. `dateModified` is 2026-12-21 on all three, so those sitemap `lastmod` values and Article JSON-LD `dateModified` values are 2026-12-21. None of the three articles is on a remaining topic hub. `/insights` follows the newest revision to 2026-12-21.
+
+No new statistic, client, result, review, or price. Event sponsorship stays $1,000 to $150,000. Ambassador programs and product placement stay a custom quote based on campuses and scope. Inquiry stays the form. `content/seo/publish-log.md`, `content/seo/autopublish-state.json`, `content/seo/keyword-map.md`, and `scripts/collegiate_seo_autopublish.py` were not edited.
+
 ## 2026-12-20 — Ranking-drop cannibalization fix and AEO structure on RFP, content rights, and bookstore placement
 
 Google Search Console, sc-domain:collegiateagency.com, finalized Dec 12-18 vs Dec 5-11, pulled Dec 20, 2026 5:10 PM ET. "on-campus activation" moved from position 4.0 on 5 impressions to 38.8 on 13 impressions. Owner URL `/insights/campus-brand-activation-agency` stays unedited inside its 14-day window.

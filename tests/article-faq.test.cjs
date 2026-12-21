@@ -296,6 +296,11 @@ test("commercial articles render one FAQPage whose text matches the visible FAQ"
       "college-marketing-for-beverage-brands",
       "college-event-marketing-agency",
     ]);
+    const rankingDefenseDec21 = new Set([
+      "campus-product-sampling-agency",
+      "college-marketing-for-cpg-brands",
+      "college-marketing-for-telecom-brands",
+    ]);
     const rankingDefenseDec20 = new Set([
       "college-marketing-for-fitness-brands",
       "student-ambassador-marketing",
@@ -330,7 +335,9 @@ test("commercial articles render one FAQPage whose text matches the visible FAQ"
       "student-brand-reps",
       "college-marketing-for-streaming-brands",
     ]);
-    const revisedOn = rankingDefenseDec20.has(slug)
+    const revisedOn = rankingDefenseDec21.has(slug)
+      ? "2026-12-21"
+      : rankingDefenseDec20.has(slug)
       ? "2026-12-20"
       : rankingDefenseDec19.has(slug)
       ? "2026-12-19"
@@ -793,7 +800,7 @@ test("third striking-distance batch renders one FAQPage from the rewritten FAQ",
   assert.equal(getPost("gen-z-experiential-marketing").dateModified, "2026-12-19");
   assert.equal(getPost("hbcu-marketing-agency").dateModified, "2026-12-17");
   assert.equal(getPost("greek-life-marketing-agency").dateModified, "2026-12-17");
-  assert.equal(getPost("campus-product-sampling-agency").dateModified, "2026-11-11");
+  assert.equal(getPost("campus-product-sampling-agency").dateModified, "2026-12-21");
 
   for (const [slug, patterns] of Object.entries(slugs)) {
     const post = getPost(slug);
