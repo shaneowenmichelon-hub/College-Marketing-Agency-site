@@ -1,5 +1,33 @@
 # SEO changelog
 
+## 2026-12-21 — Ranking-drop internal links for college branding agency, college sports event marketing, campus brand rollout, ambassador programs for college students, college brand ambassador programs, college engagement marketing agency, and spring break marketing (5 PM ET run)
+
+Google Search Console, sc-domain:collegiateagency.com, finalized Dec 13-19 vs Dec 6-12, pulled Dec 21, 2026 5:06 PM ET. "college branding agency" moved from position 16.0 on 61 impressions to 26.3 on 64 impressions.
+
+"college sports event marketing" moved from 36.4 on 16 impressions to 44.6 on 16 impressions. "campus brand rollout" moved from 5.0 on 9 impressions to 12.3 on 6 impressions. "college engagement marketing agency" moved from 38.0 on 15 impressions to 44.1 on 7 impressions.
+
+"ambassador programs for college students" moved from 33.0 on 3 impressions to 39.8 on 13 impressions. "spring break marketing" moved from 7.7 on 7 impressions to 12.8 on 11 impressions. "college brand ambassador programs" moved from 25.6 on 11 impressions to 33.5 on 4 impressions.
+
+Owner URLs `/insights/college-marketing-agency`, `/insights/college-sports-marketing-agency`, `/insights/campus-product-launch`, `/insights/spring-break-marketing-agency`, and `/insights/college-brand-ambassador-program` stay unedited inside their 14-day windows.
+
+### Which donor pages were edited
+
+The three source articles were last modified Nov 21, Nov 22, and Oct 23, 2026, outside the 14-day review window. Dylan audit_article on Dec 21, 2026 scored college marketing for restaurant brands 83 (12 of 28 paragraphs over 3 sentences, 5 paragraphs after the H1, and a 127-character meta description), college brand ambassadors 80 (5 of 36 over 3 sentences, and 5 stretches over 4 paragraphs), and college welcome bag inserts 83 (18 of 29 over 3 sentences, and 5 paragraphs after "Judge distribution separately from student response").
+
+`/insights/college-marketing-for-restaurant-brands` adds exact anchors "college branding agency" and "campus brand rollout" to `/insights/college-marketing-agency` and `/insights/campus-product-launch`, and exact "college sports event marketing" to `/insights/college-sports-marketing-agency`. It links `/work/nutrl-night-school-tour-product-placement`. The only figures are the ones on that page: 350 venue case buys, 75 additional cases through local organization partners, roughly 5M social insights, and an estimated $175,000 in paid media value. The meta description is now 147 characters.
+
+`/insights/college-brand-ambassadors` adds exact "college engagement marketing agency" to `/insights/college-marketing-agency`, exact "ambassador programs for college students" to `/insights/college-brand-ambassador-program`, and exact "spring break marketing" to `/insights/spring-break-marketing-agency`. The existing "college ambassador programs" link stays. It links `/work/polymarket-night-school-promo-codes`. The only figures are the ones on that page: through Oct 8, 2026, the five codes delivered 449 new Polymarket accounts, and 336 of them (75%) placed at least one trade, for 4,911 trades in total. The meta description is now 143 characters.
+
+`/insights/college-welcome-bag-inserts` adds exact "college branding agency" to `/insights/college-marketing-agency`, exact "campus brand rollout" to `/insights/campus-product-launch`, and exact "college brand ambassador programs" to `/insights/college-brand-ambassador-program`. It links `/work/beatbox-austin-takeover-camp-on-west`. The only sales figures are the ones on that page: CAMP on West's POS recorded 246 BeatBox items sold that night, 233 all-flavors units and 13 BeatBox cocktails. The meta description stays 143 characters.
+
+### What stayed the same
+
+Paragraphs over 3 sentences were split. New H3s keep every run at 4 paragraphs or fewer, including captions. Titles, meta titles, H1s, and slugs are unchanged.
+
+`date` stays 2026-11-21, 2026-08-12, and 2026-09-10. `dateModified` is 2026-12-21 on all three, so those sitemap `lastmod` values and Article JSON-LD `dateModified` values are 2026-12-21. None of the three articles is on a remaining topic hub. `/insights` was already 2026-12-21.
+
+No new statistic, client, result, review, or price. Event sponsorship stays $1,000 to $150,000. Ambassador programs and product placement stay a custom quote based on campuses and scope. Inquiry stays the form. `content/seo/publish-log.md`, `content/seo/autopublish-state.json`, `content/seo/keyword-map.md`, and `scripts/collegiate_seo_autopublish.py` were not edited.
+
 ## 2026-12-21 — Ranking-drop internal links for student marketing agency, student influencer marketing, college ad agency, college marketing company, and campus influencers (9 AM ET run)
 
 Google Search Console, sc-domain:collegiateagency.com, finalized Dec 13-19 vs Dec 6-12, pulled Dec 21, 2026 ~9:10 AM ET. "student marketing agency" moved from position 17.7 on 3 impressions to 56.2 on 13 impressions, split across 6 competing URLs.
