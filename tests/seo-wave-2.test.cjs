@@ -337,7 +337,7 @@ test("three guides link college marketing campaigns with one exact body anchor e
   }
 
   const campaign = getPost("college-marketing-campaigns");
-  assert.equal(campaign.dateModified, "2026-12-13");
+  assert.equal(campaign.dateModified, "2026-12-21");
   assert.equal(campaign.primaryKeyword, "college marketing campaigns");
   assert.equal(campaign.title, "College Marketing Campaigns: What Brands Can Run");
 

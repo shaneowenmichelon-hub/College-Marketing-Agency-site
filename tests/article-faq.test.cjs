@@ -330,7 +330,15 @@ test("commercial articles render one FAQPage whose text matches the visible FAQ"
       "student-brand-reps",
       "college-marketing-for-streaming-brands",
     ]);
-    const revisedOn = rankingDefenseDec20.has(slug)
+    const weeklyGscCtr = new Set([
+      "college-marketing-agency",
+      "campus-brand-activation-agency",
+      "student-housing-marketing-agency",
+      "college-marketing-campaigns",
+    ]);
+    const revisedOn = weeklyGscCtr.has(slug)
+      ? "2026-12-21"
+      : rankingDefenseDec20.has(slug)
       ? "2026-12-20"
       : rankingDefenseDec19.has(slug)
       ? "2026-12-19"
@@ -502,7 +510,7 @@ test("striking-distance articles render one FAQPage whose Q&A matches the visibl
   };
   const hubs = {
     "student-influencers": "2026-12-18",
-    "campus-events-and-activations": "2026-12-20",
+    "campus-events-and-activations": "2026-12-21",
   };
 
   const byLoc = new Map(sitemap().map((entry) => [entry.url, entry]));
@@ -627,7 +635,7 @@ test("next striking-distance articles render one FAQPage from the rewritten FAQ"
     "college-tour-marketing": "2026-08-14",
   };
   const hubs = {
-    "campus-events-and-activations": "2026-12-20",
+    "campus-events-and-activations": "2026-12-21",
     "student-influencers": "2026-12-18",
   };
 
@@ -656,13 +664,13 @@ test("next striking-distance articles render one FAQPage from the rewritten FAQ"
       : slug === "campus-field-marketing-agency"
       ? "2026-12-17"
       : slug === "campus-brand-activation-agency"
-      ? "2026-12-17"
+      ? "2026-12-21"
       : slug === "student-housing-marketing-agency"
-      ? "2026-11-23"
+      ? "2026-12-21"
       : slug === "college-tour-marketing"
       ? "2026-12-20"
       : slug === "college-marketing-agency"
-      ? "2026-12-16"
+      ? "2026-12-21"
       : "2026-11-18";
     assert.equal(post.dateModified, revised, slug);
     assert.equal(post.date, published[slug], slug);
@@ -771,7 +779,7 @@ test("third striking-distance batch renders one FAQPage from the rewritten FAQ",
     "college-brand-ambassador-program": "2026-08-24",
   };
   const hubs = {
-    "campus-events-and-activations": "2026-12-20",
+    "campus-events-and-activations": "2026-12-21",
     "student-influencers": "2026-12-18",
   };
 
