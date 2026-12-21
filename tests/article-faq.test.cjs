@@ -300,6 +300,9 @@ test("commercial articles render one FAQPage whose text matches the visible FAQ"
       "campus-product-sampling-agency",
       "college-marketing-for-cpg-brands",
       "college-marketing-for-telecom-brands",
+      "college-marketing-for-gaming-brands",
+      "college-marketing-for-consumer-electronics-brands",
+      "college-marketing-for-automotive-brands",
     ]);
     const rankingDefenseDec20 = new Set([
       "college-marketing-for-fitness-brands",
