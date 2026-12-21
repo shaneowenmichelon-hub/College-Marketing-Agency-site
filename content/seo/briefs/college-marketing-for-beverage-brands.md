@@ -38,13 +38,13 @@ Table: 30-day check for this article. Leave the result cells blank.
 
 | Signal | Result |
 | --- | --- |
-| GA4 sessions | |
-| cta_click events (`?article=college-marketing-for-beverage-brands`) | |
-| generate_lead events (`?article=college-marketing-for-beverage-brands`) | |
-| Search Console clicks | |
-| Search Console impressions | |
+| GA4 sessions | Not pulled: no GA4 access on Dec 21, 2026 |
+| cta_click events (`?article=college-marketing-for-beverage-brands`) | Not pulled: no GA4 access on Dec 21, 2026 |
+| generate_lead events (`?article=college-marketing-for-beverage-brands`) | Not pulled: no GA4 access on Dec 21, 2026 |
+| Search Console clicks | 1 (GSC, 2026-11-18–2026-12-20, pulled Dec 21, 2026 8:44 AM ET, Dec 19–20 data not yet final) |
+| Search Console impressions | 122 (avg position 9.5; primary query "college marketing for beverage brands": no rows returned by GSC for this page in the window) (GSC, 2026-11-18–2026-12-20, pulled Dec 21, 2026 8:44 AM ET, Dec 19–20 data not yet final) |
 
-Search Console clicks and impressions stay blank until Search Console is connected.
+Search Console connected; GA4 rows still to fill.
 
 ## 60-day check
 

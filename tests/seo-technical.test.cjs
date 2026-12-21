@@ -127,13 +127,20 @@ test("insight snippets rewritten for click-through stay inside the limits", () =
     assert.ok(title.length <= titleLimit, `${title} (${title.length})`);
     if (slug === "campus-brand-activation-agency") {
       assert.equal(post.title, "Campus Activation Agency: On-Campus Brand Activation Checklist");
-      assert.equal(post.metaTitle, post.title);
+      assert.equal(post.metaTitle, "Campus Brand Activation Agency: Turnkey College Pop-Ups");
       assert.equal(title, post.metaTitle);
       assert.equal(
         post.metaDescription,
-        "On-campus activations from a campus brand activation agency: events, sampling, ambassadors, and the recap a brand gets back. Send the schools and goal.",
+        "Hire a campus brand activation agency for permitted college pop-ups, sampling, and student ambassadors. Brands get published pricing and photo recaps.",
       );
       assert.equal(post.faq[1].question, "What does a campus activation agency do?");
+    } else if (slug === "college-marketing-agency") {
+      assert.equal(post.metaTitle, "College Marketing Agency: Compare Pricing & Services (2026)");
+      assert.equal(title, post.metaTitle);
+      assert.equal(
+        post.metaDescription,
+        "Compare a college marketing agency on published pricing, red flags, and a 30-day launch timeline. Brands hiring on campus can see services and costs.",
+      );
     } else {
       assert.equal(title.split("Collegiate Agency").length - 1, 1, title);
     }
@@ -176,7 +183,7 @@ test("second CTR pass snippets name the brand buyer and move lastmod", () => {
     "campus-product-sampling-ideas": "Campus Product Sampling Ideas for Brands",
     "college-festival-sponsorship": "College Festival Sponsorship for Brands",
     "college-brand-ambassador-program": "College Brand Ambassador Program",
-    "student-housing-marketing-agency": "Student Housing Marketing Company & Services",
+    "student-housing-marketing-agency": "Student Housing Marketing Services for Lease-Up",
   };
   const faqBatchThree = new Set([
     "campus-product-sampling-ideas",
@@ -226,7 +233,7 @@ test("second CTR pass snippets name the brand buyer and move lastmod", () => {
         : slug === "campus-field-marketing-agency"
         ? "2026-12-17"
         : slug === "student-housing-marketing-agency"
-        ? "2026-11-23"
+        ? "2026-12-21"
         : campusInfluencerAnchors.has(slug)
         ? "2026-11-22"
         : wave2.has(slug) || samplingCluster.has(slug)
@@ -247,9 +254,13 @@ test("second CTR pass snippets name the brand buyer and move lastmod", () => {
     const titleLimit = slug === "student-housing-marketing-agency" ? 65 : TITLE_LIMIT;
     const title = resolveDocumentTitle(post.metaTitle, titleLimit).text;
     assert.ok(title.length <= titleLimit, `${title} (${title.length})`);
-    assert.equal(title.split("Collegiate Agency").length - 1, 1, title);
+    if (slug === "student-housing-marketing-agency") {
+      assert.equal(title, post.metaTitle);
+    } else {
+      assert.equal(title.split("Collegiate Agency").length - 1, 1, title);
+      assert.ok(title.endsWith("| Collegiate Agency"), title);
+    }
     assert.equal(post.metaTitle.includes("|"), false, post.metaTitle);
-    assert.ok(title.endsWith("| Collegiate Agency"), title);
     assert.ok(
       post.metaDescription.length >= 140 && post.metaDescription.length <= 158,
       `${slug} description ${post.metaDescription.length}`,
@@ -263,10 +274,10 @@ test("second CTR pass snippets name the brand buyer and move lastmod", () => {
       `${slug} missing ${post.primaryKeyword}`,
     );
     if (slug === "student-housing-marketing-agency") {
-      assert.equal(title, "Student Housing Marketing Company & Services | Collegiate Agency");
+      assert.equal(title, "Student Housing Marketing Services for Lease-Up");
       assert.equal(
         post.metaDescription,
-        "Student housing marketing services for lease-up: on-campus tabling, ambassador posts, and move-in events. Brands hire a student housing marketing agency.",
+        "Hire a student housing marketing agency for lease-up tabling, student ambassadors, and move-in events. Brands see pricing, timelines, and deliverables.",
       );
       assert.equal(post.faq[0].question, "What services does a student housing marketing company offer?");
     }
@@ -287,6 +298,16 @@ test("second CTR pass snippets name the brand buyer and move lastmod", () => {
   const insightArticle = fs.readFileSync(path.join(__dirname, "../src/app/insights/[slug]/page.tsx"), "utf8");
   assert.match(insightArticle, /insightTitleLead\(slug, post\.metaTitle \?\? post\.title\)/);
   assert.match(insightArticle, /titleLimit: limit/);
+  const { insightTitleLead } = loadTs("lib/seo.ts");
+  const housingLead = insightTitleLead(
+    "student-housing-marketing-agency",
+    "Student Housing Marketing Services for Lease-Up",
+  );
+  assert.equal(housingLead.lead, "Student Housing Marketing Services for Lease-Up");
+  assert.equal(
+    resolveDocumentTitle(housingLead.lead, housingLead.limit).text,
+    "Student Housing Marketing Services for Lease-Up",
+  );
 
   const hubs = [
     [INSIGHTS_TITLE_LEAD, INSIGHTS_DESCRIPTION, "/insights", "Campus Marketing Insights for Brands | Collegiate Agency"],
@@ -337,7 +358,7 @@ test("second CTR pass snippets name the brand buyer and move lastmod", () => {
         : slug === "campus-field-marketing-agency"
         ? "2026-12-17T00:00:00.000Z"
         : slug === "student-housing-marketing-agency"
-        ? "2026-11-23T00:00:00.000Z"
+        ? "2026-12-21T00:00:00.000Z"
         : campusInfluencerAnchors.has(slug)
         ? "2026-11-22T00:00:00.000Z"
         : wave2.has(slug) || samplingCluster.has(slug)
@@ -620,7 +641,7 @@ test("sitemap uses real dates and omits samples and duplicate insight URLs", () 
   assert.equal(byLoc.has("https://collegiateagency.com/work/nutrl-night-school-tour-product-placement"), true);
 
   const article = byLoc.get("https://collegiateagency.com/insights/college-marketing-agency");
-  assert.equal(article.lastModified.toISOString(), "2026-12-16T00:00:00.000Z");
+  assert.equal(article.lastModified.toISOString(), "2026-12-21T00:00:00.000Z");
   assert.equal(
     byLoc.get("https://collegiateagency.com/insights/campus-influencers").lastModified.toISOString(),
     "2026-12-17T00:00:00.000Z",
@@ -639,7 +660,7 @@ test("sitemap uses real dates and omits samples and duplicate insight URLs", () 
   );
   assert.equal(
     byLoc.get("https://collegiateagency.com/insights/campus-brand-activation-agency").lastModified.toISOString(),
-    "2026-12-17T00:00:00.000Z",
+    "2026-12-21T00:00:00.000Z",
   );
   const { STATIC_ROUTE_UPDATED: homeUpdated } = loadTs("lib/route-updated.ts");
   assert.equal(byLoc.get("https://collegiateagency.com").lastModified.toISOString(), `${homeUpdated["/"]}T00:00:00.000Z`);

@@ -124,7 +124,7 @@ test("services hub FAQ is visible, matches FAQPage JSON-LD, and stays on publish
     ["/build-a-campaign", "builds a campaign"],
     ["/contact", "gets in touch"],
     ["/contact", "contact"],
-    ["/insights/college-marketing-agency", "college marketing agency guide"],
+    ["/insights/college-marketing-agency", "college marketing agency"],
     ["/insights/campus-marketing-agency-rfp", "campus marketing agency RFP"],
     ["/insights/campus-brand-activation-agency", "campus brand activation agency checklist"],
     ["/insights/college-brand-ambassador-program", "college brand ambassador program guide"],
