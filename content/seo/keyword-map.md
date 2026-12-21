@@ -1,6 +1,6 @@
 # SEO Keyword Map
 
-Last updated: 2026-12-19
+Last updated: 2026-12-21
 
 Method: refreshed for brand-buyer inbound after reviewing the live `/insights/` sitemap, local MDX articles, the autopublisher state, and public search results for campus marketing, experiential, activation, sampling, and college agency queries on 2026-10-08. Search volume and numeric difficulty tools were not available in this environment, so volume is omitted and difficulty is qualitative marked ESTIMATE. Competing URLs are observed public search results where parseable. Competing URLs are not endorsed sources.
 
@@ -105,6 +105,41 @@ Method: refreshed for brand-buyer inbound after reviewing the live `/insights/` 
 - 2026-12-16 - `college nightlife marketing` - `/insights/college-nightlife-marketing`
 - 2026-12-18 - `college marketing for edtech brands` - `/insights/college-marketing-for-edtech-brands`
 - 2026-12-19 - `college marketing for retail brands` - `/insights/college-marketing-for-retail-brands`
+- 2026-12-21 - `college marketing for travel brands` - `/insights/college-marketing-for-travel-brands`
+
+## Run 69 research note (2026-12-21)
+
+Primary chosen: `college marketing for travel brands`.
+
+The term is outside the 60-day lockout, not on the reserved pillar list, and not already an article. It was not in `content/blog`, `publish-log.md`, or `keyword-queue.json` before this run. Earlier notes in `keyword-map.md` listed it as a runner-up and did not lock it. The slug matches the keyword and does not contain `agency`. The title is `College Marketing for Travel Brands: Booking Windows, Codes, and Fairs`. The closest existing title, `College Marketing for Retail Brands: Sales, Codes, and Dorm Kits`, scores 0.746 on a sequence match, under the 0.88 duplicate-title threshold. It is outside the ambassador cluster and the other clusters under consolidation in `content/seo/backlog.md`. It does not cannibalize `/insights/spring-break-marketing-agency`, `/insights/college-tour-marketing`, or `/insights/spring-semester-campus-marketing`. Those pages stay the March destination hire, the staffed campus-route hire, and the January return hire. This page is the airline, hotel or hospitality, rail or intercity bus, group-tour, luggage or booking-app, and study-abroad hire: a campus table or fair, a student fare or booking code, and a parent-weekend or graduation stay. `college marketing for hospitality brands` folds into this page without splitting thin intent. No hard conflict, so the runner-ups were not substituted. Difficulty is ESTIMATE. No volume tool was available.
+
+The money-page link uses the anchor `student marketing agency`. Run 68 used `college marketing agency`. Run 67 used `college digital marketing agency`. The phrase `campus marketing agency` is not used as a link anchor. The ambassador-hiring link uses `college brand ambassador agency` and points at `/services/brand-ambassadors`.
+
+The article follows the Dec 18 pricing gates. Event sponsorship is written as `$1,000 to $150,000`. Ambassador programs and product placement are custom quotes. Scoping links go to `/pricing`. The retired ambassador, chapter, campus, UGC, and activation fees are not written. The article does not name Jus College, and it does not name an artist.
+
+The article does not copy competitor performance figures. The Fall 2026 Night School Tour case study was opened on 2026-12-21 and linked. The only figure in the article from that page is the Oct 13 recap line: 13 shows from Aug 17 to Oct 10, 2026, across 12 campus markets in 10 states. That page is not described as a travel-brand result.
+
+Dated pages opened 2026-12-21 and cited:
+
+- University of Florida, "4.006 Commercial Activity; Selling of Merchandise, Activities Involving Off-Campus Vendors," history line amended 12-4-20 (https://policy.ufl.edu/regulation/4-006/).
+- Federal Trade Commission, "Guides Concerning the Use of Endorsements and Testimonials in Advertising," Federal Register, July 26, 2023, effective that day (https://www.govinfo.gov/content/pkg/FR-2023-07-26/html/2023-14795.htm).
+- Collegiate Agency, "Night School Tour, Fall 2026: NÜTRL and BeatBox across 13 college-market shows," dated December 13, 2026 (https://collegiateagency.com/work/night-school-tour-fall-2026-nutrl-beatbox).
+
+Opened the same day and not cited. Result figures were not copied:
+
+- College Marketing Co., travel and hospitality industry page (https://collegemarketing.co/industries/travel-hospitality). No publication date on the page.
+- Youth Marketing Connection, STA Travel student travel team case study (https://youthmarketing.com/case-study/sta-travel/). No publication date on the page.
+- UNiDAYS, 2026 Travel Report download page (https://corporate.myunidays.com/travel-report-2026). No publication date on the landing page.
+- SheerID homepage (https://www.sheerid.com/). A SheerID airline verification story was seen in search results and not cited.
+
+Runner-ups, not locked:
+
+- `college marketing for insurance brands`. High-LTV renters, auto, and health student acquisition, with a competitor vertical on collegemarketing.co. Strong next vertical, with slightly lower immediate Q1 booking urgency than travel. Not chosen.
+- `college marketing for SaaS brands`. Strong campus demand from AI and productivity software, closer to `/insights/college-app-marketing-agency` and `/insights/college-marketing-for-edtech-brands`. Not chosen.
+- `student organization sponsorship for brands`. Already queued in `keyword-queue.json`, closer to `/insights/college-event-sponsorship` and `/insights/greek-life-marketing-agency`. Not chosen.
+- `college marketing for hospitality brands`. Folds cleanly into `college marketing for travel brands` without splitting thin intent. Not chosen as its own page.
+
+Photo supply: 3 owned photos were free under the 4-article window, so this is a low-photo-supply warning. The run still publishes. Hero is two attendees holding a NUTRL can in a campus crowd (crowd/product). Inline frames are attendees wearing branded Dazed hats (crowd) and two attendees holding NUTRL cans at a sponsored show (crowd/product). The previous article's hero, `nutrl-koozies-sunglasses-giveaway.jpg`, was not reused. The slug does not contain `agency`.
 
 ## Run 68 research note (2026-12-19)
 
