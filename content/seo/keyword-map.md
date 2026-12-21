@@ -141,6 +141,8 @@ Runner-ups, not locked:
 
 Photo supply: 3 owned photos were free under the 4-article window, so this is a low-photo-supply warning. The run still publishes. Hero is two attendees holding a NUTRL can in a campus crowd (crowd/product). Inline frames are attendees wearing branded Dazed hats (crowd) and two attendees holding NUTRL cans at a sponsored show (crowd/product). The previous article's hero, `nutrl-koozies-sunglasses-giveaway.jpg`, was not reused. The slug does not contain `agency`.
 
+The live check passed at 2026-12-21T02:54:16-06:00. The clock advanced 36 hours plus 1135 seconds from that check so a resumed routine does not burst a second article.
+
 ## Run 68 research note (2026-12-19)
 
 Primary chosen: `college marketing for retail brands`.
