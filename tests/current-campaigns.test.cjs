@@ -47,9 +47,9 @@ function visibleText(html) {
 }
 
 const MONEY_TITLE = "College Marketing Agency: How to Choose One";
-const MONEY_META_TITLE = "College Marketing Agency: How to Choose";
+const MONEY_META_TITLE = "College Marketing Agency: Compare Pricing & Services (2026)";
 const MONEY_META_DESCRIPTION =
-  "College marketing agency comparison checklist: red flags, what to ask, a timeline, and pricing. Brands hire Collegiate Agency to market to college students.";
+  "Compare a college marketing agency on published pricing, red flags, and a 30-day launch timeline. Brands hiring on campus can see services and costs.";
 const MONEY_QUESTIONS = [
   "What does a college marketing agency do for brands?",
   "How should a brand choose an agency college marketing partner?",
@@ -138,7 +138,7 @@ test("the money page keeps one FAQPage, the same title and H1, and links the liv
   assert.equal(post.metaDescription, MONEY_META_DESCRIPTION);
   assert.equal(post.slug, "college-marketing-agency");
   assert.equal(post.date, "2026-07-29");
-  assert.equal(post.dateModified, "2026-12-16");
+  assert.equal(post.dateModified, "2026-12-21");
   assert.equal(post.author, "Shane Michelon");
   assert.deepEqual(
     post.faq.map((item) => item.question),
@@ -149,7 +149,7 @@ test("the money page keeps one FAQPage, the same title and H1, and links the liv
   assert.equal((insightPage.match(/<FaqPageJsonLd /g) || []).length, 1);
   assert.match(insightPage, /<h1[^>]*>\s*\{post\.title\}\s*<\/h1>/);
   const documentTitle = resolveDocumentTitle(post.metaTitle).text;
-  assert.equal(documentTitle, "College Marketing Agency: How to Choose | Collegiate Agency");
+  assert.equal(documentTitle, "College Marketing Agency: Compare Pricing & Services (2026)");
 
   const faqHtml = renderToStaticMarkup(
     React.createElement(FaqPageJsonLd, {
@@ -182,7 +182,7 @@ test("the money page keeps one FAQPage, the same title and H1, and links the liv
   assert.equal(STATIC_ROUTE_UPDATED["/work"], "2026-12-18");
   assert.equal(
     byLoc.get("https://collegiateagency.com/insights/college-marketing-agency").lastModified.toISOString(),
-    "2026-12-16T00:00:00.000Z",
+    "2026-12-21T00:00:00.000Z",
   );
   assert.equal(byLoc.has("https://collegiateagency.com/insights/topics/campus-marketing-strategy"), false);
   assert.equal(

@@ -250,7 +250,6 @@ const BRAND_TAIL = new RegExp(
  */
 export const INSIGHT_TITLE_CAP = 65;
 const STUDENT_HOUSING_SLUG = "student-housing-marketing-agency";
-const STUDENT_HOUSING_TITLE_SHORT = "Student Housing Marketing Company";
 
 export function resolveDocumentTitle(raw: string, limit: number = TITLE_LIMIT): { text: string } {
   const stripped = raw.replace(BRAND_TAIL, "").replace(/\s+/g, " ").trim();
@@ -260,7 +259,8 @@ export function resolveDocumentTitle(raw: string, limit: number = TITLE_LIMIT): 
 
 /**
  * Title lead and cap for an insight. The student-housing guide may use 65.
- * If that still drops the brand, the shorter lead is the one that keeps it.
+ * If that still drops the brand, publish the requested lead instead of
+ * replacing it with an older short title.
  */
 export function insightTitleLead(slug: string, raw: string): { lead: string; limit: number } {
   if (slug !== STUDENT_HOUSING_SLUG) return { lead: raw, limit: TITLE_LIMIT };
@@ -268,7 +268,7 @@ export function insightTitleLead(slug: string, raw: string): { lead: string; lim
   if (fitted.text.endsWith(BRAND_SUFFIX) && fitted.text.length <= INSIGHT_TITLE_CAP) {
     return { lead: raw, limit: INSIGHT_TITLE_CAP };
   }
-  return { lead: STUDENT_HOUSING_TITLE_SHORT, limit: TITLE_LIMIT };
+  return { lead: raw, limit: INSIGHT_TITLE_CAP };
 }
 
 export function absoluteUrl(path: string): string {

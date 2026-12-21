@@ -16,7 +16,7 @@ const ALLOWED_HREF =
   /^\/(services\/events|services\/brand-ambassadors|services\/product-placement|pricing|build-a-campaign|contact)$/;
 
 const GUIDE_LINKS = [
-  { slug: "college-marketing-agency", anchor: "college marketing agency guide" },
+  { slug: "college-marketing-agency", anchor: "college marketing agency" },
   { slug: "campus-marketing-agency-rfp", anchor: "campus marketing agency RFP" },
   { slug: "campus-brand-activation-agency", anchor: "campus brand activation agency checklist" },
   { slug: "college-brand-ambassador-program", anchor: "college brand ambassador program guide" },

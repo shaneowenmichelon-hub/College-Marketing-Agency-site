@@ -1,5 +1,13 @@
 # SEO changelog
 
+## 2026-12-21 — 30-day brief checks, click-through titles, and money-page anchors
+
+Google Search Console, sc-domain:collegiateagency.com, pulled Dec 21, 2026 8:44 AM ET. Dec 19-20 data was not yet final. Five articles reached the 30-day check: `/insights/spring-semester-campus-marketing` (0 clicks, 10 impressions, position 31.4), `/insights/college-marketing-for-beauty-brands` (1 click, 73 impressions, position 12.7), `/insights/college-marketing-for-beverage-brands` (1 click, 122 impressions, position 9.5), `/insights/college-marketing-for-fintech-brands` (0 clicks, 4 impressions, position 2.8), and `/insights/college-marketing-for-restaurant-brands` (0 clicks, 14 impressions, position 16.3). Each primary query returned no rows for its page in that window. GA4 was not pulled.
+
+Four high-impression insight URLs keep their H1, slug, canonical, and schema. Document titles and meta descriptions now lead with the query and the published offer. `/insights/student-housing-marketing-agency` is `Student Housing Marketing Services for Lease-Up`. That lead is 47 characters. Adding ` | Collegiate Agency` would make 67, past the 65-character cap, so the page publishes the lead without the brand suffix. `/insights/college-marketing-campaigns` is `College Marketing Campaigns: Formats, Costs & Examples (2026)`. `/insights/campus-brand-activation-agency` is `Campus Brand Activation Agency: Turnkey College Pop-Ups`. `/insights/college-marketing-agency` is `College Marketing Agency: Compare Pricing & Services (2026)`. Descriptions name only rates already on the site: event sponsorship from $1,000 to $150,000, and custom quotes for ambassador programs and product placement.
+
+`/insights/college-marketing-agency` already links `/services/brand-ambassadors` in body copy. `/insights/topics/brand-ambassador-programs` still redirects to `/insights/college-brand-ambassador-program`, which already links the hire page. `/work` already uses the exact anchor `college marketing agency` once. `/services` now uses that same exact anchor for `/insights/college-marketing-agency`. No redirect or URL change. `dateModified` on the four retitled articles is 2026-12-21.
+
 ## 2026-12-20 — Ranking-drop cannibalization fix and AEO structure on RFP, content rights, and bookstore placement
 
 Google Search Console, sc-domain:collegiateagency.com, finalized Dec 12-18 vs Dec 5-11, pulled Dec 20, 2026 5:10 PM ET. "on-campus activation" moved from position 4.0 on 5 impressions to 38.8 on 13 impressions. Owner URL `/insights/campus-brand-activation-agency` stays unedited inside its 14-day window.
