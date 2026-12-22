@@ -1,5 +1,33 @@
 # SEO changelog
 
+## 2026-12-22 — Ranking-drop internal links for college recruitment advertising, campus brand ambassador, agency transition process, NCAA event sponsorship opportunities, college marketing group, campus activations, sorority PR, and manage agency agreements for university (9 AM ET run)
+
+Google Search Console, sc-domain:collegiateagency.com, finalized Dec 14-20, 2026 vs Dec 7-13, 2026, pulled Dec 22, 2026 9:07 AM ET. Site totals: Dec 7-13 = 3,788 impressions / 31 clicks; Dec 14-20 = 4,342 impressions / 22 clicks (+14.6% impr).
+
+"college recruitment advertising": 26.4 -> 62.2 (+35.8), 8 -> 23 impr — owner /insights/campus-recruiting-marketing (9i/p25.3; split with / 6i/p90.0 & /insights/college-campus-advertising 6i/p79.8). "campus brand ambassador": 39.3 -> 67.0 (+27.7), 3 -> 4 impr — owner /insights/college-brand-ambassador-program (split across /become-an-ambassador 1i/p83.0, /insights/college-brand-ambassador-program 1i/p62.0, /insights/college-brand-ambassadors 1i/p92.0). "agency transition process": 56.7 -> 80.1 (+23.4), 7 -> 7 impr — owner /insights/switching-campus-marketing-agencies (7i/p80.1). "ncaa event sponsorship opportunities": 31.3 -> 41.5 (+10.3), 4 -> 12 impr — owner /insights/college-event-sponsorship (12i/p41.5).
+
+"college marketing group": 42.6 -> 49.5 (+6.9), 8 -> 19 impr — owner /insights/college-marketing-strategy (7i/p30.9; split with / 6i/p40.7 & /campus-marketing 6i/p80.2). "campus activations": 45.4 -> 50.8 (+5.4), 14 -> 21 impr — owner /insights/campus-brand-activation-agency (8i/p22.3; split with /insights/campus-pop-up-activation 6i/p83.2 & /insights/university-activations 6i/p48.5). "sorority pr": 53.2 -> 57.3 (+4.1), 19 -> 23 impr — owner /insights/greek-life-marketing-agency (16i/p55.6; split with /services/product-placement 13i/p64.8). "manage agency agreements for university": 67.2 -> 70.9 (+3.7), 10 -> 21 impr — owner /insights/switching-campus-marketing-agencies (21i/p70.9).
+
+Head-term consolidation: "campus marketing agency" 46.6 -> 36.0 (63 -> 49 impr) and "college marketing agency" 36.2 -> 33.6 (183 -> 140 impr, 0 -> 1 click). Owner URLs stay unedited. Review date 2027-01-05.
+
+### Which donor pages were edited
+
+The three source articles were last modified 2026-12-16. Dylan audit_article on Dec 22, 2026 scored college marketing for beverage brands 83 (12 pass, 1 warn, 2 fail: meta description 123 characters, 14 of 27 paragraphs over 3 sentences, and 6 paragraphs after the H1), college marketing ROI 87 (13 pass, 0 warn, 2 fail: 16 of 30 over 3 sentences, 6 paragraphs after the H1, and 6 after "How should a report compare schools you ran with schools you left alone?"), and college marketing for fintech brands 87 (13 pass, 0 warn, 2 fail: 14 of 25 over 3 sentences, and 6 paragraphs after the H1).
+
+`/insights/college-marketing-for-beverage-brands` expands the meta description from 123 characters to 149 characters. It adds exact anchors "campus activations" to `/insights/campus-brand-activation-agency`, "NCAA event sponsorship opportunities" to `/insights/college-event-sponsorship`, "sorority PR" to `/insights/greek-life-marketing-agency`, and "college marketing agency" to `/insights/college-marketing-agency`. The existing `/work/nutrl-night-school-tour-product-placement` link stays. The only figures on that sentence are the ones already on the article: 425 total cases, of which 350 were venue case buys.
+
+`/insights/college-marketing-for-fintech-brands` keeps its 142-character meta description. It adds exact anchors "college recruitment advertising" to `/insights/campus-recruiting-marketing`, "campus brand ambassador" to `/insights/college-brand-ambassador-program`, "agency transition process" to `/insights/switching-campus-marketing-agencies`, and "college marketing group" to `/insights/college-marketing-strategy`. The existing `/work/polymarket-night-school-promo-codes` link stays. The only figures on that sentence are the ones already on the article: five promo codes delivered 449 new accounts, and 75% of those accounts placed at least one trade.
+
+`/insights/college-marketing-roi` changes the `/services` anchor from "campus marketing agency" to "campus marketing services" so `/services` does not compete for the head term. It keeps one body link to `/insights/switching-campus-marketing-agencies`, now with "manage agency agreements for university", and the same sentence uses "agency transition process". It adds exact anchors "college recruitment advertising", "campus activations", "campus brand ambassador", and "college marketing group". The existing "student marketing agency" link to `/insights/college-marketing-agency` stays. The existing `/work/polymarket-night-school-promo-codes` link stays. The only figures on that sentence are the ones already on the article: 449 new accounts from five promo codes, and 4,911 trades placed.
+
+### What stayed the same
+
+Paragraphs over 3 sentences were split. New H3s keep every run at 4 paragraphs or fewer. Titles, meta titles, H1s, excerpts, FAQs, and slugs are unchanged. Fintech and ROI meta descriptions stay 142 and 149 characters.
+
+`date` stays 2026-11-18, 2026-11-19, and 2026-12-07. `dateModified` is 2026-12-22 on all three, so those sitemap `lastmod` values and Article JSON-LD `dateModified` values are 2026-12-22. None of the three articles is on a remaining topic hub. `/insights` follows the newest revision to 2026-12-22.
+
+No new statistic, client, result, review, or price. Event sponsorship stays $1,000 to $150,000. Ambassador programs and product placement stay a custom quote based on campuses and scope. Inquiry stays the form. `content/seo/publish-log.md`, `content/seo/autopublish-state.json`, `content/seo/keyword-map.md`, and `scripts/collegiate_seo_autopublish.py` were not edited.
+
 ## 2026-12-21 — Ranking-drop internal links for student marketing agency, student influencer marketing, college ad agency, college marketing company, and campus influencers (9 AM ET run)
 
 Google Search Console, sc-domain:collegiateagency.com, finalized Dec 13-19 vs Dec 6-12, pulled Dec 21, 2026 ~9:10 AM ET. "student marketing agency" moved from position 17.7 on 3 impressions to 56.2 on 13 impressions, split across 6 competing URLs.
