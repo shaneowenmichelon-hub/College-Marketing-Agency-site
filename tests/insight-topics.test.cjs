@@ -210,10 +210,10 @@ test("topic hubs have unique titles, brand copy, and a safe unmapped fallback", 
   assert.throws(() => assertInsightArticleSlug("topics", "topics.mdx"), /reserved slug/);
   assert.equal(posts.some((post) => post.slug === "topics"), false);
   assert.ok(insightTopicLastModified("student-influencers") >= INSIGHT_TOPICS_UPDATED);
-  assert.equal(INSIGHT_TOPIC_CONTENT_UPDATED, "2026-11-16");
+  assert.equal(INSIGHT_TOPIC_CONTENT_UPDATED, "2026-12-22");
   const expectedLastMod = {
-    "campus-events-and-activations": "2026-12-20",
-    "student-influencers": "2026-12-18",
+    "campus-events-and-activations": "2026-12-22",
+    "student-influencers": "2026-12-22",
   };
   for (const topic of insightTopics) {
     assert.equal(insightTopicSitemapLastModified(topic.slug), expectedLastMod[topic.slug], topic.slug);
@@ -227,6 +227,8 @@ test("topic hubs have unique titles, brand copy, and a safe unmapped fallback", 
   assert.match(hubPage, /CollectionPageJsonLd/);
   assert.match(hubPage, /BreadcrumbJsonLd/);
   assert.match(hubPage, /topic\.serviceHref/);
+  assert.match(hubPage, /Explore owner guides/);
+  assert.match(hubPage, /INSIGHT_TOPIC_OWNER_LINKS/);
   const index = fs.readFileSync(path.join(__dirname, "../src/app/insights/page.tsx"), "utf8");
   assert.match(index, /insightTopics\.map/);
   assert.match(index, /insightTopicPath\(topic\.slug\)/);
@@ -477,8 +479,12 @@ test("each topic hub renders one FAQPage that matches the visible FAQ", () => {
   assert.equal(studentTopic.ogTitle, "Student creator guides");
   assert.equal(
     studentTopic.intro,
-    "Collegiate Agency is a college marketing agency brands hire to reach college students. These guides cover student creator programs: finding creators who fit a school, briefing them, and tying their content to a campus moment.",
+    "These guides cover student creator programs that brands hire Collegiate Agency to run for college students. They explain finding creators who fit a school, briefing them, and tying their content to a campus moment.",
   );
+  assert.doesNotMatch(studentTopic.intro, /college marketing agency/i);
+  const eventsTopic = insightTopics.find((topic) => topic.slug === "campus-events-and-activations");
+  assert.doesNotMatch(eventsTopic.intro, /college marketing agency/i);
+  assert.doesNotMatch(eventsTopic.intro, /campus marketing agency/i);
   assert.doesNotMatch(studentTopic.description, /campus influencers/i);
   assert.doesNotMatch(studentTopic.description, /student influencer marketing/i);
   assert.doesNotMatch(studentTopic.intro, /campus influencers/i);
@@ -489,10 +495,10 @@ test("each topic hub renders one FAQPage that matches the visible FAQ", () => {
     studentFaqs.map((item) => item.question),
     [
       "Which guide should a brand read first?",
+      "How do I find educational creators for a brand campaign?",
       "How does a brand hire student creators through Collegiate Agency?",
       "How much does a student creator program cost?",
       "Where does Collegiate Agency run student creator programs?",
-      "What do these guides cover?",
     ],
   );
   for (const topic of insightTopics) {
@@ -507,8 +513,15 @@ test("each topic hub renders one FAQPage that matches the visible FAQ", () => {
     [
       ["campus influencers", "/insights/campus-influencers"],
       ["student influencer marketing", "/insights/student-influencer-marketing"],
+      ["college marketing agency", "/insights/college-marketing-agency"],
     ],
   );
+  assert.doesNotMatch(firstAnswer, /is the college marketing agency/);
+  const educational = studentFaqs.find((item) => item.question === "How do I find educational creators for a brand campaign?");
+  assert.ok(educational);
+  assert.match(educational.answer, /campus creators/);
+  assert.match(educational.answer, /\/insights\/student-influencer-marketing/);
+  assert.match(educational.answer, /\/insights\/college-creator-marketing-agency/);
   const firstHtml = renderToStaticMarkup(React.createElement(ServiceFaq, { items: [studentFaqs[0]] }));
   assert.match(firstHtml, /<a[^>]*href="\/insights\/campus-influencers"[^>]*>campus influencers<\/a>/);
   assert.match(

@@ -1,3 +1,4 @@
+import Link from "next/link";
 import {
   Banknote,
   CalendarClock,
@@ -156,6 +157,28 @@ export default function BecomeAnAmbassadorPage() {
           <div className="mt-10">
             <ApplyForm />
           </div>
+        </div>
+      </Section>
+
+      <Section tone="muted">
+        <div className="mx-auto max-w-3xl rounded-2xl border border-[color:var(--border-on-light)] bg-surface p-6 shadow-soft sm:p-8">
+          <p className="text-xs font-semibold uppercase tracking-wide text-accent">For brands</p>
+          <h2 className="mt-2 font-display text-2xl font-bold text-ink">Hiring ambassadors for a brand?</h2>
+          <p className="mt-3 text-sm leading-relaxed text-[color:var(--muted-on-light)]">
+            This page is the student application. Brands that want ambassador programs for college students should read the{" "}
+            <Link href="/insights/college-brand-ambassador-program" className="font-semibold text-accent hover:underline">
+              campus brand ambassador
+            </Link>{" "}
+            guide, compare a{" "}
+            <Link href="/insights/college-marketing-agency" className="font-semibold text-accent hover:underline">
+              college marketing agency
+            </Link>
+            , or review the{" "}
+            <Link href="/services/brand-ambassadors" className="font-semibold text-accent hover:underline">
+              brand ambassador program
+            </Link>
+            .
+          </p>
         </div>
       </Section>
     </>

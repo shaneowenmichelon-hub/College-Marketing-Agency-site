@@ -14,6 +14,24 @@ import { getStat, siteConfig } from "@/site.config";
 const ALLOWED_HREF =
   /^\/(services|services\/events|services\/brand-ambassadors|services\/product-placement|pricing|contact|build-a-campaign|work|about)$/;
 
+const OWNER_HREF: Record<string, ReadonlySet<string>> = {
+  "student-influencers": new Set([
+    "/insights/campus-influencers",
+    "/insights/student-influencer-marketing",
+    "/insights/college-creator-marketing-agency",
+    "/insights/college-marketing-agency",
+    "/work/polymarket-night-school-promo-codes",
+  ]),
+  "campus-events-and-activations": new Set([
+    "/insights/college-marketing-agency",
+    "/insights/college-street-team-marketing",
+    "/insights/campus-brand-activation-agency",
+    "/insights/college-event-marketing-agency",
+    "/insights/on-campus-product-sampling",
+    "/work/beatbox-austin-takeover-camp-on-west",
+  ]),
+};
+
 function campusCount(): string {
   const listed = String(siteConfig.campuses.length);
   const published = getStat("campuses");
@@ -66,9 +84,7 @@ function assertTopicFaqs(slug: string, items: ServiceFaq[]) {
       if (match[1].trim().length < 4) {
         throw new Error(`${slug} hub FAQ anchor is too short: ${match[1]}`);
       }
-      const ownerArticle =
-        slug === "student-influencers" &&
-        (match[2] === "/insights/campus-influencers" || match[2] === "/insights/student-influencer-marketing");
+      const ownerArticle = OWNER_HREF[slug]?.has(match[2]) ?? false;
       if (!ALLOWED_HREF.test(match[2]) && !ownerArticle) {
         throw new Error(`${slug} hub FAQ link is not an allowed URL: ${match[2]}`);
       }
@@ -104,31 +120,27 @@ const FAQ_TITLES: Record<string, string> = {
 };
 
 function faqsFor(slug: string): ServiceFaq[] {
-  const campuses = campusCount();
-  const noFixedWeeks =
-    "Collegiate Agency does not publish a fixed number of weeks from that reply to event day.";
-
   if (slug === "campus-events-and-activations") {
     return [
       {
         question: "What are campus activations?",
-        answer: `Campus activations are live moments brands hire ${siteConfig.companyName} to plan, staff, and run where college students already gather. These guides cover field plans, staffing, welcome week, accessibility, and what to settle before a brand approves the work.`,
+        answer: `Campus activations are live moments brands hire ${siteConfig.companyName} to plan, staff, and run where college students already gather. The [campus activation agency](/insights/campus-brand-activation-agency) guide covers on-campus activation work, and these articles cover field plans, staffing, welcome week, and accessibility.`,
       },
       {
         question: "What is an on-campus activation?",
-        answer: `An on-campus activation is a campus activation brands hire ${siteConfig.companyName} to place on a college campus. The published network covers ${campuses} campuses, and a brand chooses markets in the [campaign builder](/build-a-campaign) or names the campuses that matter.`,
+        answer: `An on-campus activation is a campus activation brands hire ${siteConfig.companyName} to place on a college campus. A staffed product handoff is [college campus sampling](/insights/on-campus-product-sampling), and a brand chooses markets in the [campaign builder](/build-a-campaign) or names the campuses that matter.`,
       },
       {
         question: "What is college event marketing?",
-        answer: `College event marketing is the campus event work brands hire ${siteConfig.companyName} to plan, staff, and run, from the first permit to the post-event recap. ${siteConfig.companyName} replies within one business day with a custom quote (events $1,000 to $150,000), and it does not publish a fixed number of weeks from that reply to event day.`,
+        answer: `College event marketing is the campus event work brands hire ${siteConfig.companyName} to plan, staff, and run, from the first permit to the post-event recap. The [college event marketing](/insights/college-event-marketing-agency) guide covers that format. ${siteConfig.companyName} replies within one business day with a custom quote (events $1,000 to $150,000), and it does not publish a fixed number of weeks from that reply to event day.`,
       },
       {
         question: "How much does a campus activation cost?",
-        answer: `${siteConfig.companyName} prices event sponsorship from ${eventPackagePhrase().replace(/^event packages from /, "")}, from single activations to full presenting sponsorships. A package inside that range is a custom quote based on campuses and scope.`,
+        answer: `${siteConfig.companyName} prices event sponsorship from ${eventPackagePhrase().replace(/^event packages from /, "")}, from single activations to full presenting sponsorships. A package inside that range is a custom quote based on campuses and scope, and brands comparing agencies can read the [college marketing agency](/insights/college-marketing-agency) guide.`,
       },
       {
         question: "How does a brand start a campus activation?",
-        answer: `${siteConfig.companyName} replies within one business day with a custom quote (events $1,000 to $150,000) after a brand [builds a campaign](/build-a-campaign) or [gets in touch](/contact). ${noFixedWeeks}`,
+        answer: `${siteConfig.companyName} replies within one business day with a custom quote (events $1,000 to $150,000) after a brand [builds a campaign](/build-a-campaign) or [gets in touch](/contact). Field teams for flyering and sampling are covered in the [college street teams](/insights/college-street-team-marketing) guide.`,
       },
     ];
   }
@@ -137,7 +149,11 @@ function faqsFor(slug: string): ServiceFaq[] {
     return [
       {
         question: "Which guide should a brand read first?",
-        answer: `For a brand campaign built on campus creators, start with [campus influencers](/insights/campus-influencers). For vetting, briefs, disclosure, and content rights, read [student influencer marketing](/insights/student-influencer-marketing). ${siteConfig.companyName} is the college marketing agency brands hire to run that work.`,
+        answer: `For a brand campaign built on campus creators, start with [campus influencers](/insights/campus-influencers). For vetting, briefs, disclosure, and content rights, read [student influencer marketing](/insights/student-influencer-marketing). ${siteConfig.companyName} runs that creator work, and brands comparing agencies can read the [college marketing agency](/insights/college-marketing-agency) guide.`,
+      },
+      {
+        question: "How do I find educational creators for a brand campaign?",
+        answer: `A brand finds educational creators by matching school fit, subject, and the campus moment the brief needs. ${siteConfig.companyName} vets campus creators that way, and the [student influencer marketing](/insights/student-influencer-marketing) guide covers the brief. The [college creator marketing agency](/insights/college-creator-marketing-agency) guide covers how brands hire that roster.`,
       },
       {
         question: "How does a brand hire student creators through Collegiate Agency?",
@@ -150,10 +166,6 @@ function faqsFor(slug: string): ServiceFaq[] {
       {
         question: "Where does Collegiate Agency run student creator programs?",
         answer: placeAnswer(),
-      },
-      {
-        question: "What do these guides cover?",
-        answer: `These guides cover campus fit, the brief, a recap, and tying content to a campus moment for brands that hire ${siteConfig.companyName}.`,
       },
     ];
   }

@@ -518,7 +518,7 @@ test("striking-distance articles render one FAQPage whose Q&A matches the visibl
     assert.equal(insightTopicLastModified(topic), stamp, topic);
     assert.equal(
       byLoc.get(`https://collegiateagency.com/insights/topics/${topic}`).lastModified.toISOString(),
-      `${stamp > "2026-11-16" ? stamp : "2026-11-16"}T00:00:00.000Z`,
+      `${stamp > "2026-12-22" ? stamp : "2026-12-22"}T00:00:00.000Z`,
       topic,
     );
   }
@@ -644,7 +644,7 @@ test("next striking-distance articles render one FAQPage from the rewritten FAQ"
     assert.equal(insightTopicLastModified(topic), stamp, topic);
     assert.equal(
       byLoc.get(`https://collegiateagency.com/insights/topics/${topic}`).lastModified.toISOString(),
-      `${stamp > "2026-11-16" ? stamp : "2026-11-16"}T00:00:00.000Z`,
+      `${stamp > "2026-12-22" ? stamp : "2026-12-22"}T00:00:00.000Z`,
       topic,
     );
   }
@@ -792,7 +792,7 @@ test("third striking-distance batch renders one FAQPage from the rewritten FAQ",
     assert.equal(insightTopicLastModified(topic), stamp, topic);
     assert.equal(
       byLoc.get(`https://collegiateagency.com/insights/topics/${topic}`).lastModified.toISOString(),
-      `${stamp > "2026-11-16" ? stamp : "2026-11-16"}T00:00:00.000Z`,
+      `${stamp > "2026-12-22" ? stamp : "2026-12-22"}T00:00:00.000Z`,
       topic,
     );
   }
