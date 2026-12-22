@@ -549,10 +549,10 @@ test("street-team and on-campus activation links consolidate outside the review 
       slug,
     );
   }
-  assert.equal(insightTopicSitemapLastModified("campus-events-and-activations"), "2026-12-20");
+  assert.equal(insightTopicSitemapLastModified("campus-events-and-activations"), "2026-12-22");
   assert.equal(
     byLoc.get("https://collegiateagency.com/insights/topics/campus-events-and-activations").lastModified.toISOString(),
-    "2026-12-20T00:00:00.000Z",
+    "2026-12-22T00:00:00.000Z",
   );
 });
 
@@ -828,10 +828,10 @@ test("December 19 5 PM ranking-drop articles reinforce campus advertising, recru
   assert.equal(getPost("college-campus-advertising").dateModified, "2026-12-13");
   assert.equal(getPost("campus-influencers").dateModified, "2026-12-17");
   assert.equal(getPost("college-marketing-agency").dateModified, "2026-12-16");
-  assert.equal(insightTopicSitemapLastModified("campus-events-and-activations"), "2026-12-20");
+  assert.equal(insightTopicSitemapLastModified("campus-events-and-activations"), "2026-12-22");
   assert.equal(
     byLoc.get("https://collegiateagency.com/insights/topics/campus-events-and-activations").lastModified.toISOString(),
-    "2026-12-20T00:00:00.000Z",
+    "2026-12-22T00:00:00.000Z",
   );
   assert.equal(byLoc.get("https://collegiateagency.com/insights").lastModified.toISOString(), "2026-12-22T00:00:00.000Z");
 });
@@ -979,7 +979,7 @@ test("December 20 ranking-drop articles defend agency, campaign, ambassador, and
   assert.equal(getPost("college-marketing-campaigns").dateModified, "2026-12-13");
   assert.equal(getPost("college-brand-ambassador-program").dateModified, "2026-12-17");
   assert.equal(getPost("campus-field-marketing-agency").dateModified, "2026-12-17");
-  assert.equal(insightTopicSitemapLastModified("campus-events-and-activations"), "2026-12-20");
+  assert.equal(insightTopicSitemapLastModified("campus-events-and-activations"), "2026-12-22");
   assert.equal(insightTopicSitemapLastModified("student-influencers"), "2026-12-18");
   assert.equal(byLoc.get("https://collegiateagency.com/insights").lastModified.toISOString(), "2026-12-22T00:00:00.000Z");
 });
@@ -1136,7 +1136,7 @@ test("December 20 evening ranking-drop articles defend activation, influencer, a
   assert.equal(getPost("college-marketing-agency").dateModified, "2026-12-16");
   assert.equal(getPost("campus-brand-activation-agency").dateModified, "2026-12-17");
   assert.equal(getPost("college-brand-ambassador-program").dateModified, "2026-12-17");
-  assert.equal(insightTopicSitemapLastModified("campus-events-and-activations"), "2026-12-20");
+  assert.equal(insightTopicSitemapLastModified("campus-events-and-activations"), "2026-12-22");
   assert.equal(insightTopicSitemapLastModified("student-influencers"), "2026-12-18");
   assert.equal(byLoc.get("https://collegiateagency.com/insights").lastModified.toISOString(), "2026-12-22T00:00:00.000Z");
 });

@@ -1,5 +1,29 @@
 # SEO changelog
 
+## 2026-12-22 — Ranking-drop AEO cleanup on college app, experiential, and event marketing agency guides (5 PM ET run)
+
+Google Search Console, sc-domain:collegiateagency.com, finalized Dec 14-20 vs Dec 7-13, pulled Dec 22, 2026 1:06 PM and 5:06 PM ET. "student marketing agency" moved from 17.7 to 56.2. "agency college marketing" moved from 10.8 to 39.8. "campus brand ambassador" moved from 39.3 to 67.0. "college sports event marketing" moved from 34.4 to 47.6. "ncaa event sponsorship opportunities" moved from 31.3 to 41.5. "campus activations" moved from 45.4 to 50.8. "college marketing company" moved from 26.4 to 31.7. "college street teams" had 20 impressions at 50.0 in the prior window and no current rows. Head terms "college marketing agency" (140 impressions) and "campus marketing agency" (49 impressions) belong to `/insights/college-marketing-agency`. `/insights/college-event-marketing-agency` stole 8 impressions at 18.9 for "campus marketing agency".
+
+Owner URLs stay unedited: `/insights/college-marketing-agency`, `/insights/college-brand-ambassador-program`, `/insights/college-sports-marketing-agency`, `/insights/college-event-sponsorship`, `/insights/campus-brand-activation-agency`, and `/insights/college-street-team-marketing`.
+
+### Which donor pages were edited
+
+Dylan audit_article on Dec 22, 2026 scored college app marketing agency 83 (18 of 24 paragraphs over 3 sentences, and 5 paragraphs after "What do you send before anyone shares the app?"), college experiential marketing agency 87 (15 of 28 over 3 sentences, and 5-paragraph runs after the H1, "Specify the guest action and the product path", and "Require a recap you can audit"), and college event marketing agency 83 (10 of 20 over 3 sentences, 5 paragraphs after "What do you send, and what do you turn away?", and a 125-character meta description).
+
+`/insights/college-app-marketing-agency` changes the money-page anchor to exact "college marketing agency". It adds "campus brand ambassador" and "college street teams". It links `/work/polymarket-night-school-promo-codes`. The only figures are the ones on that page: 449 new Polymarket accounts, 75% signed up and placed a trade, 4,911 trades placed, and 5 promo codes, from Polymarket partner dashboard exports, data through Oct 8, 2026.
+
+`/insights/college-experiential-marketing-agency` changes the `/services` anchor from "campus marketing agency" to "campus marketing services". It keeps a money-page link and adds exact "campus marketing agency" to `/insights/college-marketing-agency`. It adds "campus activations", "college street teams", and "NCAA event sponsorship opportunities". It links `/work/beatbox-austin-takeover-camp-on-west`. The only figures are the ones on that page: 246 BeatBox items sold in one night, 233 all-flavors units, 13 BeatBox cocktails, and 13 pieces of content (3 feed posts and 10 stories), from the CAMP on West POS export for Oct 23, 2026.
+
+`/insights/college-event-marketing-agency` adds exact "campus marketing agency" to `/insights/college-marketing-agency`. It keeps the existing Night School Tour case-study link. It adds "NCAA event sponsorship opportunities", "college sports event marketing", "campus activations", and "college street teams". The meta description is now 146 characters. The broken ambassador-program sentence now says the program is a custom quote based on campuses and scope. Event sponsorship stays $1,000 to $150,000, matching `/pricing`.
+
+### What stayed the same
+
+Paragraphs over 3 sentences were split. New H3s keep every run at 4 paragraphs or fewer. Titles, meta titles, H1s, and slugs are unchanged. App and experiential meta descriptions stay 141 and 149 characters.
+
+`date` stays 2026-11-13, 2026-10-20, and 2026-11-02. `dateModified` is 2026-12-22 on all three. Experiential and event sit on the campus-events hub, which follows the newest revision to 2026-12-22. `/insights` was already 2026-12-22.
+
+No new statistic, client, result, review, or price. Event sponsorship stays $1,000 to $150,000. Ambassador programs and product placement stay a custom quote based on campuses and scope. Inquiry stays the form. `content/seo/publish-log.md`, `content/seo/autopublish-state.json`, `content/seo/keyword-map.md`, and `scripts/collegiate_seo_autopublish.py` were not edited.
+
 ## 2026-12-21 — Ranking-drop internal links for student marketing agency, student influencer marketing, college ad agency, college marketing company, and campus influencers (9 AM ET run)
 
 Google Search Console, sc-domain:collegiateagency.com, finalized Dec 13-19 vs Dec 6-12, pulled Dec 21, 2026 ~9:10 AM ET. "student marketing agency" moved from position 17.7 on 3 impressions to 56.2 on 13 impressions, split across 6 competing URLs.
