@@ -73,3 +73,4 @@
 | 67 | 2026-12-18 | 02:39 CST | college-marketing-for-edtech-brands | college marketing for edtech brands | 1698 | prepared; live receipt in publisher state |
 | 68 | 2026-12-19 | 14:49 CST | college-marketing-for-retail-brands | college marketing for retail brands | 1684 | published; live receipt in publisher state |
 | 69 | 2026-12-21 | 02:54 CST | college-marketing-for-travel-brands | college marketing for travel brands | 1673 | published; live receipt in publisher state |
+| 70 | 2026-12-22 | pending live check | college-marketing-for-insurance-brands | college marketing for insurance brands | 1680 | prepared; live receipt in publisher state |

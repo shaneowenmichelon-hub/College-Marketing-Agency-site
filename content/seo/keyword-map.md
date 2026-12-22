@@ -1,6 +1,6 @@
 # SEO Keyword Map
 
-Last updated: 2026-12-21
+Last updated: 2026-12-22
 
 Method: refreshed for brand-buyer inbound after reviewing the live `/insights/` sitemap, local MDX articles, the autopublisher state, and public search results for campus marketing, experiential, activation, sampling, and college agency queries on 2026-10-08. Search volume and numeric difficulty tools were not available in this environment, so volume is omitted and difficulty is qualitative marked ESTIMATE. Competing URLs are observed public search results where parseable. Competing URLs are not endorsed sources.
 
@@ -106,6 +106,40 @@ Method: refreshed for brand-buyer inbound after reviewing the live `/insights/` 
 - 2026-12-18 - `college marketing for edtech brands` - `/insights/college-marketing-for-edtech-brands`
 - 2026-12-19 - `college marketing for retail brands` - `/insights/college-marketing-for-retail-brands`
 - 2026-12-21 - `college marketing for travel brands` - `/insights/college-marketing-for-travel-brands`
+- 2026-12-22 - `college marketing for insurance brands` - `/insights/college-marketing-for-insurance-brands`
+
+## Run 70 research note (2026-12-22)
+
+Primary chosen: `college marketing for insurance brands`.
+
+The term is outside the 60-day lockout, not on the reserved pillar list, and not already an article. It was not in `content/blog`, `publish-log.md`, or `keyword-queue.json` before this run. Earlier notes in `keyword-map.md` listed it as a runner-up, including the Run 69 note, and did not lock it. It is not in the 60-day lockout, the reserved pillar list, or any cluster under consolidation in `content/seo/backlog.md`. The slug matches the keyword and does not contain `agency`. The title is `College Marketing for Insurance Brands: Lease-Up Timing, Disclosures, and Quotes`. The closest existing title, `College Marketing for CPG Brands: Samples, Stores, and Codes`, scores 0.729 on a sequence match, under the 0.88 duplicate-title threshold. It does not cannibalize `/insights/college-marketing-for-fintech-brands` or `/insights/student-housing-marketing-agency`. Those pages stay the bank, card, and payments hire, and the property pre-leasing and occupancy hire. This page is the renters, auto, personal-property or dorm, pet, health, or life carrier or insurtech hire: a lease-up or move-in drive, a tracked quote-start code, peer posts with disclosure controls, and a campus table or event sponsorship. No hard conflict, so the runner-ups were not substituted. Difficulty is ESTIMATE. No volume tool was available.
+
+The money-page link uses the anchor `college advertising agency`. Run 69 used `student marketing agency`. Run 68 used `college marketing agency`. Run 67 used `college digital marketing agency`. The phrase `campus marketing agency` is not used as a link anchor. The ambassador-hiring link uses `college brand ambassador agency` and points at `/services/brand-ambassadors`.
+
+The article follows the Dec 18 pricing gates. Event sponsorship is written as `$1,000 to $150,000`. Ambassador programs and product placement are custom quotes. Scoping links go to `/pricing`. The retired ambassador, chapter, campus, UGC, and activation fees are not written. The article does not name Jus College, and it does not name an artist.
+
+The article does not copy competitor performance figures. The Polymarket Night School promo-code case study was opened on 2026-12-22 and linked. Polymarket is a prediction-market partner, not an insurance brand. The only figures in the article from that page are: through Oct 8, 2026, the five codes delivered 449 new Polymarket accounts; 336 of them (75%) placed at least one trade, for 4,911 trades in total. Funnel: 449 signed up (100%), 379 completed identity verification (84%), 345 made a deposit (77%), 336 placed at least one trade (75%).
+
+Dated pages opened 2026-12-22 and cited:
+
+- National Association of Insurance Commissioners, "Do I Need Renters Insurance For College?", Consumer Insight, August 28, 2024 (https://content.naic.org/article/do-i-need-renters-insurance-college).
+- Federal Trade Commission, "Guides Concerning the Use of Endorsements and Testimonials in Advertising," Federal Register, July 26, 2023, effective that day (https://www.govinfo.gov/content/pkg/FR-2023-07-26/html/2023-14795.htm).
+- University of Florida, "4.006 Commercial Activity; Selling of Merchandise, Activities Involving Off-Campus Vendors," amended December 4, 2020 (https://policy.ufl.edu/regulation/4-006/).
+- Collegiate Agency, "Polymarket at Night School shows: 449 new accounts from five promo codes," dated December 13, 2026 (https://collegiateagency.com/work/polymarket-night-school-promo-codes).
+
+Opened the same day and not cited. Result figures were not copied:
+
+- College Marketing Co., insurance industry page (https://collegemarketing.co/industries/insurance). No publication date on the page.
+
+Runner-ups, not locked:
+
+- `college marketing for saas brands`. Strong productivity and AI software demand, adjacent to `/insights/college-app-marketing-agency` and `/insights/college-marketing-for-edtech-brands`. Not chosen.
+- `how do i find educational creators for a brand campaign?`. GSC signal (31 impressions, pos 9.5 per Dec 20 GSC check through Dec 18). Overlaps somewhat with `college-creator-marketing-agency` and the `student-influencer-marketing` cluster under review. Not chosen.
+- `college marketing for pet brands`. Emerging campus and vet-student ambassador activity. Narrower buyer search signal than insurance. Not chosen.
+- `student organization sponsorship for brands`. Already queued in `keyword-queue.json`, closer to `/insights/college-event-sponsorship` and `/insights/greek-life-marketing-agency`. Not chosen.
+- `college recruitment marketing agency`. GSC signal (26 impressions, pos 61.6 per Dec 20 GSC check through Dec 18). Overlaps `/insights/campus-recruiting-marketing`, published Dec 9, 2026. Not chosen.
+
+Photo supply: 3 owned photos were free under the 4-article window, so this is a low-photo-supply warning. The run still publishes. Hero is one attendee holding a NUTRL can at a night campus event (product/crowd). Inline frames are three attendees holding BEATBOX cartons at a sponsored venue (crowd/product) and two BEATBOX cartons poured into a glass (setup/product). The previous article's hero, `nutrl-crowd-campus-event.jpg`, was not reused. The slug does not contain `agency`.
 
 ## Run 69 research note (2026-12-21)
 
