@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { PackageOpen } from "lucide-react";
 import { ServicePage } from "@/components/services/ServicePage";
 import { getStat } from "@/site.config";
@@ -72,6 +73,32 @@ export default function ProductPlacementPage() {
         { value: getStat("campuses"), label: "campuses in the network" },
         { value: "Custom", label: "quote per sorority (chapter)" },
       ]}
+      afterHero={
+        <div className="rounded-2xl border border-[color:var(--border-on-light)] bg-surface p-6 shadow-soft">
+          <h2 className="font-display text-xl font-bold text-ink">Greek life product placement for brands.</h2>
+          <p className="mt-3 text-sm leading-relaxed text-[color:var(--muted-on-light)] sm:text-base">
+            This page is the product placement service: product goes to a sorority (chapter) with dedicated media deliverables. Brands looking for sorority PR or a{" "}
+            <Link href="/insights/greek-life-marketing-agency" className="font-semibold text-accent hover:underline">
+              Greek life marketing agency
+            </Link>{" "}
+            should start with that guide.
+          </p>
+          <p className="mt-3 text-sm leading-relaxed text-[color:var(--muted-on-light)] sm:text-base">
+            Brands comparing a{" "}
+            <Link href="/insights/college-marketing-agency" className="font-semibold text-accent hover:underline">
+              college marketing agency
+            </Link>{" "}
+            can use that checklist. A published example is the{" "}
+            <Link
+              href="/work/nutrl-night-school-tour-product-placement"
+              className="font-semibold text-accent hover:underline"
+            >
+              NÜTRL Night School Tour product placement
+            </Link>{" "}
+            case study.
+          </p>
+        </div>
+      }
       secondaryCta={{ label: "See pricing", href: "/pricing" }}
       hidePedigree
     />

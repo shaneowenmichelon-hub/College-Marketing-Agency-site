@@ -13,6 +13,7 @@ import { Badge } from "@/components/ui/Badge";
 import { Section } from "@/components/ui/Section";
 import { formatDate } from "@/lib/content";
 import {
+  INSIGHT_TOPIC_OWNER_LINKS,
   insightTopicBySlug,
   insightTopicPath,
   insightTopics,
@@ -48,6 +49,7 @@ export default async function InsightTopicPage({ params }: { params: Params }) {
   const path = insightTopicPath(topic.slug);
   const documentTitle = resolveDocumentTitle(topic.title).text;
   const faqs = insightTopicFaqs(topic.slug);
+  const ownerLinks = INSIGHT_TOPIC_OWNER_LINKS[topic.slug] ?? [];
 
   return (
     <>
@@ -87,6 +89,27 @@ export default async function InsightTopicPage({ params }: { params: Params }) {
             </>
           }
         />
+
+        {ownerLinks.length > 0 ? (
+          <nav
+            aria-label="Explore owner guides"
+            className="mt-8 rounded-2xl border border-[color:var(--border-on-light)] bg-surface p-6 shadow-soft"
+          >
+            <h2 className="font-display text-lg font-bold text-ink">Explore owner guides</h2>
+            <p className="mt-2 text-sm leading-relaxed text-[color:var(--muted-on-light)]">
+              These articles own the queries this hub supports. Start with the guide that matches the brief.
+            </p>
+            <ul className="mt-4 flex list-none flex-wrap gap-x-4 gap-y-2 p-0">
+              {ownerLinks.map((link) => (
+                <li key={link.href}>
+                  <Link href={link.href} className="text-sm font-semibold text-accent hover:underline">
+                    {link.anchor}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </nav>
+        ) : null}
 
         {articles.length > 0 ? (
           <ul className="mt-12 grid list-none gap-6 p-0 md:grid-cols-2">

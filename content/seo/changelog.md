@@ -1,5 +1,31 @@
 # SEO changelog
 
+## 2026-12-22 (1 PM ET) — Hub cannibalization and dropped-query internal links on four non-article pages
+
+Google Search Console, sc-domain:collegiateagency.com, finalized Dec 14-20 vs Dec 7-13, pulled Dec 22, 2026 1:06 PM ET. Site totals moved from 3,788 impressions / 31 clicks (Dec 7-13) to 4,342 impressions / 22 clicks (Dec 14-20). Dec 21 preliminary is 651 impressions, 5 clicks, position 20.3.
+
+"on-campus activation" recovered from position 33.7 to 5.3 on 3 impressions, so that query was not chased. "college street teams" dropped from 20 impressions at position 50.0 to 0 impressions. "campus creators" dropped from 7 impressions at position 26.3 to 0 impressions.
+
+"college marketing agency" moved from 183 impressions at 36.2 to 140 impressions at 33.6, split across `/`, `/insights/college-creator-marketing-agency`, and `/work`. Owner URL `/insights/college-marketing-agency`. "campus marketing agency" moved from 63 impressions at 46.6 to 49 impressions at 36.0, split across `/insights/campus-field-marketing-agency` (16 impressions at 38.1), `/insights/college-event-marketing-agency` (8 at 18.9), and `/insights/topics/campus-events-and-activations` (7 at 35.0).
+
+"student influencer marketing" moved from 25.6 to 47.6 on 5 impressions. Owner URL `/insights/student-influencer-marketing`. "campus influencers" moved from 10.6 to 19.3, 5 to 12 impressions. Owner URL `/insights/campus-influencers`. "campus brand ambassador" moved from 39.3 to 67.0, 3 to 4 impressions. "ambassador programs for college students" moved from 27.9 to 45.4, 7 to 10 impressions. Owner URL `/insights/college-brand-ambassador-program`. Both queries leak onto `/become-an-ambassador` (1 impression at 83.0 and 2 impressions at 86.5). "sorority pr" moved from 53.2 to 57.3, 19 to 23 impressions. Owner URL `/insights/greek-life-marketing-agency` holds 16 impressions at 55.6, while `/services/product-placement` splits 13 impressions at 64.8. "how do i find educational creators for a brand campaign?" holds 31 impressions at 9.5 on `/insights/topics/student-influencers`.
+
+### Which pages were edited
+
+The four pages were last content-edited Nov 16, Nov 18, Oct 20, and Dec 8 / Dec 18 pricing scrub, outside every 14-day SEO review window, and none of them is touched by open PRs #156, #155, #154, #152, or #102. Live Dylan audit_url on Dec 22, 2026 scored the campus-events hub, product placement, and become-an-ambassador 17 pass / 0 warn / 0 fail. Technical checks already pass. The work is query intent and routing authority to owner pages.
+
+`/insights/topics/campus-events-and-activations` and `/insights/topics/student-influencers` drop the shared intro sentence that claimed the college marketing agency identity. Titles and H1s stay. Each hub now has an "Explore owner guides" block under the intro. The events hub links college marketing agency, college street teams, campus activation agency, college event marketing, college campus sampling, and the BeatBox Austin takeover at CAMP on West. The student hub links college marketing agency, campus creators, student influencer marketing, campus influencers, and Polymarket Night School promo codes. Case-study anchors stay descriptive.
+
+Student-influencer FAQs drop "is the college marketing agency" from the first answer and add "How do I find educational creators for a brand campaign?" The hub still has 5 FAQs. Campus-events FAQs stay at 5, name Collegiate Agency, stay within 3 sentences, use no em dashes, and link the owner guides.
+
+`/become-an-ambassador` keeps the student title, H1, and form-only application. A brand-buyer callout under the application separates student-job intent from brand-buyer intent and links the campus brand ambassador guide, the college marketing agency guide, and the brand ambassador program.
+
+`/services/product-placement` keeps its title and H1. A routing note under the hero sends sorority PR and Greek life marketing agency to `/insights/greek-life-marketing-agency`, college marketing agency to `/insights/college-marketing-agency`, and the published NÜTRL Night School Tour product placement case study.
+
+### What stayed the same
+
+No article MDX was edited. Owner money pages inside 14-day windows were not edited. No new statistic, client, result, review, or price. Event sponsorship stays a custom quote (events $1,000 to $150,000). Ambassador programs and product placement stay a custom quote based on campuses and scope. Inquiry stays the form. `content/seo/publish-log.md`, `content/seo/autopublish-state.json`, `content/seo/keyword-map.md`, and `scripts/collegiate_seo_autopublish.py` were not edited.
+
 ## 2026-12-21 — Ranking-drop internal links for student marketing agency, student influencer marketing, college ad agency, college marketing company, and campus influencers (9 AM ET run)
 
 Google Search Console, sc-domain:collegiateagency.com, finalized Dec 13-19 vs Dec 6-12, pulled Dec 21, 2026 ~9:10 AM ET. "student marketing agency" moved from position 17.7 on 3 impressions to 56.2 on 13 impressions, split across 6 competing URLs.

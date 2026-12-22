@@ -1,4 +1,4 @@
-import { posts, type Post } from "@/lib/content";
+import { getCaseStudy, posts, type Post } from "@/lib/content";
 import { articleSchemaDateModified } from "@/lib/seo";
 
 /**
@@ -24,7 +24,7 @@ export const INSIGHT_TOPICS_UPDATED = "2026-10-30";
  * Sitemap lastmod is at least this day so IndexNow sees the edit. A newer
  * article revision still wins.
  */
-export const INSIGHT_TOPIC_CONTENT_UPDATED = "2026-11-16";
+export const INSIGHT_TOPIC_CONTENT_UPDATED = "2026-12-22";
 
 /**
  * Hubs retired on 2026-11-25. Values are the owner articles.
@@ -71,6 +71,36 @@ export type InsightTopic = {
   ogAccent: string;
 };
 
+/** Contextual links from a hub into the article that owns each query. */
+export type InsightTopicOwnerLink = {
+  href: string;
+  anchor: string;
+};
+
+export const INSIGHT_TOPIC_OWNER_LINKS: Record<string, readonly InsightTopicOwnerLink[]> = {
+  "campus-events-and-activations": [
+    { href: "/insights/college-marketing-agency", anchor: "college marketing agency" },
+    { href: "/insights/college-street-team-marketing", anchor: "college street teams" },
+    { href: "/insights/campus-brand-activation-agency", anchor: "campus activation agency" },
+    { href: "/insights/college-event-marketing-agency", anchor: "college event marketing" },
+    { href: "/insights/on-campus-product-sampling", anchor: "college campus sampling" },
+    {
+      href: "/work/beatbox-austin-takeover-camp-on-west",
+      anchor: "BeatBox Austin takeover at CAMP on West",
+    },
+  ],
+  "student-influencers": [
+    { href: "/insights/college-marketing-agency", anchor: "college marketing agency" },
+    { href: "/insights/college-creator-marketing-agency", anchor: "campus creators" },
+    { href: "/insights/student-influencer-marketing", anchor: "student influencer marketing" },
+    { href: "/insights/campus-influencers", anchor: "campus influencers" },
+    {
+      href: "/work/polymarket-night-school-promo-codes",
+      anchor: "Polymarket Night School promo codes",
+    },
+  ],
+};
+
 export const insightTopics: InsightTopic[] = [
   {
     slug: "campus-events-and-activations",
@@ -81,7 +111,7 @@ export const insightTopics: InsightTopic[] = [
     breadcrumb: "Campus events and activations",
     navLabel: "Campus events and activations",
     intro:
-      "Collegiate Agency is a college marketing agency brands hire to reach college students. These articles cover campus activations and on-campus activation work: field plans, staffing, welcome week, college event marketing, accessibility, and what to settle before a brand approves the work.",
+      "These articles cover campus activations and on-campus activation work that brands hire Collegiate Agency to run for college students. The hub groups field plans, staffing, welcome week, college event marketing, accessibility, and what to settle before a brand approves the work.",
     serviceHref: "/services/events",
     serviceLabel: "See campus events",
     ogTitle: "Campus activations",
@@ -96,7 +126,7 @@ export const insightTopics: InsightTopic[] = [
     breadcrumb: "Student influencers and content",
     navLabel: "Student influencers and content",
     intro:
-      "Collegiate Agency is a college marketing agency brands hire to reach college students. These guides cover student creator programs: finding creators who fit a school, briefing them, and tying their content to a campus moment.",
+      "These guides cover student creator programs that brands hire Collegiate Agency to run for college students. They explain finding creators who fit a school, briefing them, and tying their content to a campus moment.",
     serviceHref: "/services/brand-ambassadors",
     serviceLabel: "See the brand ambassador program",
     ogTitle: "Student creator guides",
@@ -227,6 +257,29 @@ function assertInsightTopics(): void {
     }
     if (topic.slug in RETIRED_INSIGHT_TOPIC_OWNERS) {
       throw new Error(`Insight topic ${topic.slug} was retired`);
+    }
+    const ownerLinks = INSIGHT_TOPIC_OWNER_LINKS[topic.slug];
+    if (!ownerLinks?.length) {
+      throw new Error(`Insight topic ${topic.slug} is missing owner-guide links`);
+    }
+    for (const link of ownerLinks) {
+      if (link.anchor.trim().length < 4) {
+        throw new Error(`Insight topic ${topic.slug} owner anchor is too short: ${link.anchor}`);
+      }
+      if (link.href.startsWith("/insights/")) {
+        const articleSlug = link.href.slice("/insights/".length);
+        if (!articleSlug || articleSlug.includes("/") || !knownArticles.has(articleSlug)) {
+          throw new Error(`Insight topic ${topic.slug} owner link is not a published article: ${link.href}`);
+        }
+      } else if (link.href.startsWith("/work/")) {
+        const studySlug = link.href.slice("/work/".length);
+        const study = studySlug && !studySlug.includes("/") ? getCaseStudy(studySlug) : undefined;
+        if (!study || study.sample) {
+          throw new Error(`Insight topic ${topic.slug} owner link is not a published case study: ${link.href}`);
+        }
+      } else {
+        throw new Error(`Insight topic ${topic.slug} owner link is not an allowed path: ${link.href}`);
+      }
     }
   }
   for (const [slug, destination] of Object.entries(RETIRED_INSIGHT_TOPIC_OWNERS)) {
