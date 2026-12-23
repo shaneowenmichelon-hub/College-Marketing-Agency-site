@@ -532,7 +532,7 @@ test("street-team and on-campus activation links consolidate outside the review 
   }
 
   const street = getPost("college-street-team-marketing");
-  assert.equal(street.dateModified, "2026-12-13");
+  assert.equal(street.dateModified, "2026-12-23");
   assert.match(
     street.body.map((block) => block.html || "").join("\n"),
     /<a href="\/insights\/campus-event-staffing-agency">campus event staffing agency guide<\/a>/,

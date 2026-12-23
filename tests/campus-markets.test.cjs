@@ -170,7 +170,7 @@ test("campus markets publish only cities with at least one activation", async ()
   const byLoc = new Map(sitemap().map((entry) => [entry.url, entry]));
   assert.equal(
     byLoc.get("https://collegiateagency.com/campus-marketing").lastModified.toISOString(),
-    "2026-12-17T00:00:00.000Z",
+    "2026-12-23T00:00:00.000Z",
   );
   for (const slug of PUBLISHED) {
     assert.equal(

@@ -1,5 +1,25 @@
 # SEO changelog
 
+## 2026-12-23 — Ranking-drop fix & AEO cleanup: college street teams + /campus-marketing link (1 PM ET run)
+
+Google Search Console, sc-domain:collegiateagency.com, finalized Dec 15-21 vs Dec 8-14, pulled Dec 23, 2026 1:05 PM ET. "college street teams" moved from 20 impressions at position 50.0 on Dec 8-14 to 0 impressions on Dec 15-21. The earlier Dec 10-16 drop was 5.0 to 55.2. Dec 8-14 impressions were split across `/` (6 at 52.5), `/insights/college-street-team-marketing` (5 at 2.0), `/contact` (4 at 66.5), `/work` (4 at 84.8), and `/campus-marketing` (1 at 77.0). The owner article had 0 uses of the exact plural "college street teams".
+
+"college recruitment advertising" moved from 26.4 to 63.6 on 8 to 26 impressions. Owner URL `/insights/campus-recruiting-marketing` holds 10 impressions at 27.4. "college marketing agencies" moved from 45.3 to 56.2 on 18 to 22 impressions. `/campus-marketing` holds 6 impressions at 90.8 and `/campus-marketing/dallas` holds 6 at 83.5, while owner URL `/insights/college-marketing-agency` dropped to 0 impressions from 3 at 15.7. "college sports event marketing" moved from 33.3 to 46.5 on 16 to 17 impressions. Owner URL `/insights/college-sports-marketing-agency` holds 16 impressions at 43.6. "campus influencers" moved from 11.6 to 20.4 on 7 to 10 impressions. Owner URL `/insights/campus-influencers` holds 8 impressions at 9.6.
+
+### Which pages were edited
+
+Dylan audit_article on Dec 23, 2026 about 1:07 PM ET scored `/insights/college-street-team-marketing` 80 (11 pass, 2 warn, 2 fail): 13 of 23 paragraphs over 3 sentences, including a 9-sentence paragraph; 5 paragraphs after the H1 and 5 after "What permission and what script come before the team starts?"; meta description 134 characters. Title stayed 49 characters.
+
+`/insights/college-street-team-marketing` keeps slug, title, metaTitle, and H1. The meta description is now `College street team marketing hires college street teams for one named shift, a script, and a campus yes. Brands hire Collegiate Agency to set the count.` (153 characters). The opening answer is 39 words and uses "college street teams". The plural also appears in the body and in FAQ 1. Paragraphs over 3 sentences were split. New H3s keep every run at 4 paragraphs or fewer, including the excerpt and figure captions. Existing links stay, including `/services/events`, `/services/brand-ambassadors`, `/services/product-placement`, `/pricing`, `/contact`, `/build-a-campaign`, `/insights/campus-field-marketing-agency`, `/insights/campus-event-staffing-agency`, `/insights/college-marketing-for-telehealth-brands`, the American University tabling-policy PDF, and the FTC Federal Register guides. The existing "student marketing agency" anchor stays. New exact anchors: "college marketing agencies" to `/insights/college-marketing-agency`, "college recruitment advertising" to `/insights/campus-recruiting-marketing`, "college sports event marketing" to `/insights/college-sports-marketing-agency`, and "campus influencers" to `/insights/campus-influencers`. The article links `/work/beatbox-austin-takeover-camp-on-west` as a single-night campus-weekend bar takeover, not as a street-team shift. The only figures are the ones on that page: CAMP on West's POS recorded 246 BeatBox items sold that night: 233 all-flavors units and 13 BeatBox cocktails.
+
+`/campus-marketing` keeps HUB_TITLE_LEAD, HUB_H1, HUB_DESCRIPTION, the city cards, and the existing "college marketing agency" link. One sentence now links exact anchor "college street teams" to `/insights/college-street-team-marketing`. City pages and `src/lib/campus-markets.ts` were not edited. The hub sentence has no case-study result and no dollar figure.
+
+### What stayed the same
+
+Canonical pricing stays: events `$1,000 to $150,000`, ambassador and product-placement lines stay a custom quote based on campuses and scope, 7 days from a signed SOW, 21 published campuses, and a 1-business-day reply. No old removed rates returned. `date` stays 2026-11-24. `dateModified` is 2026-12-23, so sitemap `lastmod` and Article JSON-LD `dateModified` are 2026-12-23. The article is not on a remaining topic hub. `/insights` follows the newest revision to 2026-12-23.
+
+No new statistic, client, result, review, or price. Inquiry stays the form. `content/seo/publish-log.md`, `content/seo/autopublish-state.json`, `content/seo/keyword-map.md`, and `scripts/collegiate_seo_autopublish.py` were not edited.
+
 ## 2026-12-21 — Ranking-drop internal links for student marketing agency, student influencer marketing, college ad agency, college marketing company, and campus influencers (9 AM ET run)
 
 Google Search Console, sc-domain:collegiateagency.com, finalized Dec 13-19 vs Dec 6-12, pulled Dec 21, 2026 ~9:10 AM ET. "student marketing agency" moved from position 17.7 on 3 impressions to 56.2 on 13 impressions, split across 6 competing URLs.
