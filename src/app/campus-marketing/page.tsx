@@ -47,6 +47,16 @@ export default function CampusMarketingPage() {
           </Link>{" "}
           guide, then open a city for the activations already run there.
         </p>
+        <p className="mt-4 max-w-3xl text-base leading-relaxed text-[color:var(--muted-on-light)] sm:text-lg">
+          Planning staffed tables, routes, or handouts in one of these cities? Read how brands scope{" "}
+          <Link
+            href="/insights/college-street-team-marketing"
+            className="font-semibold text-accent underline decoration-accent/30 underline-offset-2"
+          >
+            college street teams
+          </Link>{" "}
+          before choosing a market.
+        </p>
         <ul className="mt-10 grid gap-4 sm:grid-cols-2">
           {markets.map((market) => (
             <li key={market.slug}>
