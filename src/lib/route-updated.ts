@@ -95,6 +95,6 @@ export const STATIC_ROUTE_UPDATED: Record<string, string> = {
   "/insights": "2026-12-18",
   "/contact": "2026-12-18",
   "/become-an-ambassador": "2026-10-20",
-  "/campus-marketing": "2026-12-17",
+  "/campus-marketing": "2026-12-23",
   "/llm-info": "2026-12-18",
 };
