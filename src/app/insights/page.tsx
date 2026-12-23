@@ -17,6 +17,9 @@ export const metadata = pageMetadata({
   path: "/insights",
 });
 
+const guideLink =
+  "font-semibold text-accent underline decoration-accent/30 underline-offset-2 hover:decoration-accent";
+
 export default function InsightsPage() {
   const [featured, ...rest] = posts;
   const documentTitle = resolveDocumentTitle(INSIGHTS_TITLE_LEAD).text;
@@ -61,6 +64,59 @@ export default function InsightsPage() {
             ))}
           </ul>
         </nav>
+
+        <div className="mt-10 rounded-2xl border border-[color:var(--border-on-light)] bg-surface p-6 shadow-soft sm:p-8">
+          <h2 className="font-display text-xl font-bold text-ink sm:text-2xl">
+            Start with the buyer guides
+          </h2>
+          <div className="mt-4 max-w-3xl space-y-3 text-base leading-relaxed text-[color:var(--muted-on-light)]">
+            <p>
+              Start with the{" "}
+              <Link href="/insights/college-marketing-agency" className={guideLink}>
+                college marketing agency
+              </Link>{" "}
+              guide, then the{" "}
+              <Link href="/insights/campus-product-launch" className={guideLink}>
+                campus brand rollout
+              </Link>{" "}
+              and{" "}
+              <Link href="/insights/campus-recruiting-marketing" className={guideLink}>
+                college recruitment advertising
+              </Link>{" "}
+              pages. A brand leaving a current partner can read the{" "}
+              <Link href="/insights/switching-campus-marketing-agencies" className={guideLink}>
+                agency transition process
+              </Link>{" "}
+              next.
+            </p>
+            <p>
+              Street and game-day programs are in the{" "}
+              <Link href="/insights/college-street-team-marketing" className={guideLink}>
+                college street teams
+              </Link>{" "}
+              and{" "}
+              <Link href="/insights/college-sports-marketing-agency" className={guideLink}>
+                college sports event marketing
+              </Link>{" "}
+              guides. Planning and sponsorship are in{" "}
+              <Link href="/insights/college-marketing-strategy" className={guideLink}>
+                college marketing strategies
+              </Link>{" "}
+              and{" "}
+              <Link href="/insights/college-event-sponsorship" className={guideLink}>
+                ncaa event sponsorship opportunities
+              </Link>
+              .
+            </p>
+            <p>
+              The{" "}
+              <Link href="/work/beatbox-austin-takeover-camp-on-west" className={guideLink}>
+                BeatBox Austin takeover at CAMP on West
+              </Link>{" "}
+              is a published events example: CAMP on West&rsquo;s POS recorded 246 BeatBox items sold that night, 233 all-flavors units and 13 BeatBox cocktails.
+            </p>
+          </div>
+        </div>
 
         {/* Featured */}
         <Reveal className="mt-12">
