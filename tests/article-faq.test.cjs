@@ -297,6 +297,11 @@ test("commercial articles render one FAQPage whose text matches the visible FAQ"
       "college-marketing-for-beverage-brands",
       "college-event-marketing-agency",
     ]);
+    const rankingDefenseDec23 = new Set([
+      "campus-recruiting-marketing",
+      "college-event-sponsorship",
+      "back-to-school-campus-activation",
+    ]);
     const rankingDefenseDec21 = new Set([
       "campus-product-sampling-agency",
       "college-marketing-for-cpg-brands",
@@ -336,7 +341,9 @@ test("commercial articles render one FAQPage whose text matches the visible FAQ"
       "student-brand-reps",
       "college-marketing-for-streaming-brands",
     ]);
-    const revisedOn = rankingDefenseDec21.has(slug)
+    const revisedOn = rankingDefenseDec23.has(slug)
+      ? "2026-12-23"
+      : rankingDefenseDec21.has(slug)
       ? "2026-12-21"
       : rankingDefenseDec20.has(slug)
       ? "2026-12-20"
@@ -512,11 +519,11 @@ test("striking-distance articles render one FAQPage whose Q&A matches the visibl
   };
   const hubs = {
     "student-influencers": "2026-12-18",
-    "campus-events-and-activations": "2026-12-20",
+    "campus-events-and-activations": "2026-12-23",
   };
 
   const byLoc = new Map(sitemap().map((entry) => [entry.url, entry]));
-  assert.equal(byLoc.get("https://collegiateagency.com/insights").lastModified.toISOString(), "2026-12-22T00:00:00.000Z");
+  assert.equal(byLoc.get("https://collegiateagency.com/insights").lastModified.toISOString(), "2026-12-23T00:00:00.000Z");
   for (const [topic, stamp] of Object.entries(hubs)) {
     assert.equal(insightTopicLastModified(topic), stamp, topic);
     assert.equal(
@@ -545,7 +552,7 @@ test("striking-distance articles render one FAQPage whose Q&A matches the visibl
           : slug === "campus-influencers"
             ? "2026-12-17"
             : slug === "college-event-sponsorship"
-            ? "2026-12-16"
+            ? "2026-12-23"
             : slug === "campus-product-launch"
               ? "2026-12-18"
               : "2026-11-18";
@@ -637,12 +644,12 @@ test("next striking-distance articles render one FAQPage from the rewritten FAQ"
     "college-tour-marketing": "2026-08-14",
   };
   const hubs = {
-    "campus-events-and-activations": "2026-12-20",
+    "campus-events-and-activations": "2026-12-23",
     "student-influencers": "2026-12-18",
   };
 
   const byLoc = new Map(sitemap().map((entry) => [entry.url, entry]));
-  assert.equal(byLoc.get("https://collegiateagency.com/insights").lastModified.toISOString(), "2026-12-22T00:00:00.000Z");
+  assert.equal(byLoc.get("https://collegiateagency.com/insights").lastModified.toISOString(), "2026-12-23T00:00:00.000Z");
   for (const [topic, stamp] of Object.entries(hubs)) {
     assert.equal(insightTopicLastModified(topic), stamp, topic);
     assert.equal(
@@ -781,12 +788,12 @@ test("third striking-distance batch renders one FAQPage from the rewritten FAQ",
     "college-brand-ambassador-program": "2026-08-24",
   };
   const hubs = {
-    "campus-events-and-activations": "2026-12-20",
+    "campus-events-and-activations": "2026-12-23",
     "student-influencers": "2026-12-18",
   };
 
   const byLoc = new Map(sitemap().map((entry) => [entry.url, entry]));
-  assert.equal(byLoc.get("https://collegiateagency.com/insights").lastModified.toISOString(), "2026-12-22T00:00:00.000Z");
+  assert.equal(byLoc.get("https://collegiateagency.com/insights").lastModified.toISOString(), "2026-12-23T00:00:00.000Z");
   assert.equal(
     byLoc.get("https://collegiateagency.com/services/events").lastModified.toISOString(),
     `${loadTs("lib/route-updated.ts").STATIC_ROUTE_UPDATED["/services/events"]}T00:00:00.000Z`,

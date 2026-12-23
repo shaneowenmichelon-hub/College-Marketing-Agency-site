@@ -1,5 +1,31 @@
 # SEO changelog
 
+## 2026-12-23 — Ranking-drop fix and AEO structure on campus recruiting marketing, college event sponsorship, and back-to-school campus activation (9 AM ET run)
+
+Google Search Console, sc-domain:collegiateagency.com, finalized Dec 15-21 vs Dec 8-14, pulled Dec 23, 2026 9:08 AM ET. "college recruitment advertising" moved from position 26.4 on 8 impressions to 63.6 on 26 impressions, split across 7 URLs. Owner URL `/insights/campus-recruiting-marketing` holds 10 impressions at 27.4. `/`, `/insights/college-campus-advertising`, `/insights/college-marketing-campaigns`, `/insights/college-app-marketing-agency`, `/insights/college-creator-marketing-agency`, and `/services` steal 16 impressions at positions 79-99.
+
+"ncaa event sponsorship opportunities" moved from 32.0 on 3 impressions to 40.0 on 14 impressions, 100% on `/insights/college-event-sponsorship`. "campus influencers" moved from 11.6 to 20.4. "college sports event marketing" moved from 33.3 on 16 impressions to 46.5 on 17 impressions. "college marketing agencies" moved from 45.3 on 18 impressions to 56.2 on 22 impressions.
+
+"agency college marketing" moved from 11.0 on 11 impressions to 29.5 on 15 impressions. "campus brand ambassador" moved from 39.3 on 3 impressions to 67.0 on 4 impressions. "college marketing strategies" moved from 43.5 on 12 impressions to 55.8 on 13 impressions. "campus brand rollout" moved from 3.3 on 4 impressions to 12.3 on 6 impressions. "college street teams" held 20 impressions at 50.0 the prior week and dropped off Dec 15-21.
+
+### Which pages were edited
+
+Dylan audit_article on Dec 23, 2026 scored campus recruiting marketing 83 (title 47 characters, 15 of 27 paragraphs over 3 sentences, and 5-paragraph runs after the H1 and after "What should you buy before campus recruiting week?"), college event sponsorship 87 (11 of 35 over 3 sentences, and runs of 6, 6, 5, and 6), and back-to-school campus activation 83 (meta description 133 characters, 13 of 19 over 3 sentences, and 5 paragraphs after "What do you send the term before?").
+
+`/insights/campus-recruiting-marketing` changes `metaTitle` from Campus Recruiting Marketing to Campus Recruiting Marketing Guide, so the rendered title is 53 characters. The H1 stays. The opening now names "college recruitment advertising". A buyer-guide section separates paid awareness, campus staffing, and flyers or placements before a career fair from ATS and recruiting operations. The `/services` anchor changes from "campus marketing agency" to "campus marketing services". Two FAQs replace the career-fair staffing and sign-claim questions, keeping five FAQ items: "What is college recruitment advertising?" and "How does college recruitment advertising work alongside career services?". The page links `/work/night-school-tour-fall-2026-nutrl-beatbox`. The only figures are the ones on that page: 13 shows from Aug 17 to Oct 10, 2026, across 12 campus markets in 10 states.
+
+`/insights/college-event-sponsorship` replaces secondary keywords campus marketing agency, college brand ambassadors, campus influencers, and university activations with ncaa event sponsorship opportunities, college sponsorship activation, campus event sponsors, and student event sponsorship. The `/services` anchor "campus influencers" now points to `/insights/campus-influencers`. A new H2 covers NCAA event sponsorship opportunities and separates official university, conference, and athletics-department rights from third-party campus-adjacent events. The page does not claim Collegiate Agency sells official NCAA sponsorships. FAQ "How should a brand staff college event sponsorship?" is replaced by "How should brands evaluate NCAA event sponsorship opportunities?", keeping five FAQ items. Body links add "college sports event marketing" to `/insights/college-sports-marketing-agency`, "college marketing agencies" to `/insights/college-marketing-agency`, and "college recruitment advertising" to `/insights/campus-recruiting-marketing`. The existing Night School Tour link stays. The only figures are the ones on that page: 13 shows from Aug 17 to Oct 10, 2026, across 12 campus markets in 10 states, and 3,232,103 views across 91 Instagram posts and 16 TikTok videos.
+
+`/insights/back-to-school-campus-activation` rewrites `metaDescription` to 154 characters and keeps "back-to-school campus activation" early. It adds contextual anchors "agency college marketing", "campus brand ambassador", "college marketing strategies", "campus brand rollout", "college street teams", and "college recruitment advertising". It links `/work/beatbox-austin-takeover-camp-on-west`. The only sales figures are the ones on that page: CAMP on West's POS recorded 246 BeatBox items sold that night, 233 all-flavors units and 13 BeatBox cocktails.
+
+### What stayed the same
+
+Paragraphs over 3 sentences were split. New H3s keep every run at 4 paragraphs or fewer, including the excerpt and, on sponsorship, the short answer. Recruiting H1, sponsorship title, meta title, meta description, H1, and back-to-school title, meta title, and H1 are unchanged. Slugs are unchanged.
+
+`date` stays 2026-12-09, 2026-08-05, and 2026-10-28. `dateModified` is 2026-12-23 on all three, so those sitemap `lastmod` values and Article JSON-LD `dateModified` values are 2026-12-23. Back-to-school sits on the campus-events hub, which follows the newest revision to 2026-12-23. `/insights` follows the newest revision to 2026-12-23.
+
+No new statistic, client, result, review, or price. Event sponsorship stays $1,000 to $150,000. Ambassador programs and product placement stay a custom quote based on campuses and scope. Inquiry stays the form. `content/seo/publish-log.md`, `content/seo/autopublish-state.json`, `content/seo/keyword-map.md`, and `scripts/collegiate_seo_autopublish.py` were not edited.
+
 ## 2026-12-21 — Ranking-drop internal links for student marketing agency, student influencer marketing, college ad agency, college marketing company, and campus influencers (9 AM ET run)
 
 Google Search Console, sc-domain:collegiateagency.com, finalized Dec 13-19 vs Dec 6-12, pulled Dec 21, 2026 ~9:10 AM ET. "student marketing agency" moved from position 17.7 on 3 impressions to 56.2 on 13 impressions, split across 6 competing URLs.
