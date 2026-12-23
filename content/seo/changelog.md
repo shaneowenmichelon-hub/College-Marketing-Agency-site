@@ -1,5 +1,37 @@
 # SEO changelog
 
+## 2026-12-23 — Ranking-drop buyer-guide routing from the homepage, Insights hub, and campaign builder (5 PM ET)
+
+Google Search Console, sc-domain:collegiateagency.com, finalized Dec 15-21 vs Dec 8-14, pulled Dec 23, 2026 5:10 PM ET. "college recruitment advertising" moved from position 26.4 on 8 impressions to 63.6 on 26 impressions. Homepage `/` took 7 impressions at 88.9. Owner URL is `/insights/campus-recruiting-marketing`.
+
+"agency transition process" moved from 55.9 on 8 impressions to 87.1 on 7 impressions. Owner URL is `/insights/switching-campus-marketing-agencies`. "campus brand ambassador" moved from 39.3 on 3 impressions to 67.0 on 4 impressions. Owner URL is `/insights/college-brand-ambassador-program`. "student influencer marketing" moved from 26.5 on 4 impressions to 47.6 on 5 impressions. Owner URL is `/insights/student-influencer-marketing`. "college advertising campaign management" moved from 16.5 on 4 impressions to 35.5 on 6 impressions. Owner URL is `/insights/college-marketing-campaigns`.
+
+"college sports event marketing" moved from 33.3 on 16 impressions to 46.5 on 17 impressions. Owner URL is `/insights/college-sports-marketing-agency`. "college marketing strategies" moved from 43.5 on 12 impressions to 55.8 on 13 impressions. "college marketing group" moved from 40.8 to 50.7, and `/` took 7 impressions at 40.6. Owner URL is `/insights/college-marketing-strategy`. "campus brand rollout" moved from 3.3 on 4 impressions to 12.3 on 6 impressions. `/insights` took 1 impression at 29.0. Owner URL is `/insights/campus-product-launch`. "campus influencers" moved from 11.6 on 7 impressions to 20.4 on 10 impressions. Owner URL is `/insights/campus-influencers`. "ncaa event sponsorship opportunities" moved from 32.0 on 3 impressions to 40.0 on 14 impressions. Owner URL is `/insights/college-event-sponsorship`.
+
+Starting-list drop: "college street teams" moved from 5.0 (Dec 3-9) to 55.2 (Dec 10-16). Dec 8-14 held 20 impressions at 50.0, with `/` taking 6 impressions at 52.5. Dec 15-21 returned 0 impressions. Owner URL is `/insights/college-street-team-marketing`.
+
+Head-term consolidation: "college marketing agency" moved from 181 impressions at 35.2 to 154 impressions at 32.9. `/` still holds 73 impressions at 15.9, and owner `/insights/college-marketing-agency` holds 28 impressions at 15.5. `/` also pulls "college marketing agencies" (9 impressions at 30.4), "agency college marketing" (3 at 7.7), "college marketing company" (4 at 14.5), and "college ad agency" (5 at 4.4). `/insights` nearly doubled from 41 impressions to 77 impressions, with 0 clicks, and pulled "campus marketing agency" (2 impressions at 93.0). `/build-a-campaign` improved from 9 impressions at 39.4 to 7 impressions at 11.6.
+
+### Live audit notes
+
+Dylan audit_url on Dec 23, 2026 about 5:15 PM ET scored `/`, `/insights`, and `/build-a-campaign` at 17 pass, 0 warn, 0 fail. audit_interlinks crawled 25 of 97 sitemap URLs. `/insights/college-marketing-agency` had 18 inbound links on that crawl (19 on the later recrawl the same evening). `/insights/campus-recruiting-marketing`, `/insights/college-street-team-marketing`, `/insights/college-sports-marketing-agency`, and `/insights/switching-campus-marketing-agencies` each had 2 inbound links, below the 5-link floor.
+
+### Which routes were edited
+
+All 70 articles under `content/blog/` were either inside open unmerged PRs or edited on the default branch within the last 14 days. The three static pages had not been edited since Nov 16-18, 2026 and had no overlap with those open PRs.
+
+`/` keeps the title, H1, metadata, hero, service cards, campus grid, work teaser, testimonials, lead magnet, FAQ, and form-only inquiry flow. A muted "Buyer guides for brands" section sits immediately before the FAQ. It routes exact anchors one way: "college marketing agency" to `/insights/college-marketing-agency`, "college recruitment advertising" to `/insights/campus-recruiting-marketing`, "agency transition process" to `/insights/switching-campus-marketing-agencies`, "college street teams" to `/insights/college-street-team-marketing`, "college sports event marketing" to `/insights/college-sports-marketing-agency`, "campus brand ambassador" to `/insights/college-brand-ambassador-program`, "student influencer marketing" to `/insights/student-influencer-marketing`, "college advertising campaign management" to `/insights/college-marketing-campaigns`, "campus brand rollout" to `/insights/campus-product-launch`, "college marketing strategies" to `/insights/college-marketing-strategy`, "campus influencers" to `/insights/campus-influencers`, and "ncaa event sponsorship opportunities" to `/insights/college-event-sponsorship`. It links `/work/polymarket-night-school-promo-codes`. The only figures are the ones on that page: through Oct 8, 2026, the five codes delivered 449 new Polymarket accounts, and 336 of them (75%) placed at least one trade, for 4,911 trades in total.
+
+`/insights` keeps the H1, metadata, CollectionPageJsonLd, BreadcrumbJsonLd, topic pills, and post grid. A compact "Start with the buyer guides" card sits below the topic pills and above the featured article. It routes exact anchors to `/insights/college-marketing-agency`, `/insights/campus-product-launch`, `/insights/campus-recruiting-marketing`, `/insights/switching-campus-marketing-agencies`, `/insights/college-street-team-marketing`, `/insights/college-sports-marketing-agency`, `/insights/college-marketing-strategy`, and `/insights/college-event-sponsorship`. It links `/work/beatbox-austin-takeover-camp-on-west`. The only sales figures are the ones on that page: CAMP on West's POS recorded 246 BeatBox items sold that night, 233 all-flavors units and 13 BeatBox cocktails.
+
+`/build-a-campaign` keeps the H1, metadata, CampaignBuilder, table, buildLead, buildStepsIntro, buildGets, and FAQ. A two-sentence paragraph below `buildGets()` routes exact anchors to `/insights/college-marketing-agency`, `/insights/college-marketing-campaigns`, `/insights/campus-recruiting-marketing`, `/insights/college-street-team-marketing`, `/insights/college-sports-marketing-agency`, and `/insights/switching-campus-marketing-agencies`. It links `/work/nutrl-night-school-tour-product-placement`. The only figures are the ones on that page: 350 venue case buys, 75 additional cases through local organization partners, roughly 5M social insights, and an estimated $175,000 in paid media value.
+
+### What stayed the same
+
+No file under `content/blog/` was edited. Homepage title still leads with college marketing agency. Sitemap `lastmod` for `/`, `/insights`, and `/build-a-campaign` is 2026-12-23. Review date is 2027-01-06.
+
+No new statistic, client, result, review, or price. Event sponsorship stays $1,000 to $150,000. Ambassador programs and product placement stay a custom quote based on campuses and scope. Inquiry stays the form. `content/seo/publish-log.md`, `content/seo/autopublish-state.json`, `content/seo/keyword-map.md`, and `scripts/collegiate_seo_autopublish.py` were not edited.
+
 ## 2026-12-21 — Ranking-drop internal links for student marketing agency, student influencer marketing, college ad agency, college marketing company, and campus influencers (9 AM ET run)
 
 Google Search Console, sc-domain:collegiateagency.com, finalized Dec 13-19 vs Dec 6-12, pulled Dec 21, 2026 ~9:10 AM ET. "student marketing agency" moved from position 17.7 on 3 impressions to 56.2 on 13 impressions, split across 6 competing URLs.

@@ -83,16 +83,16 @@ export const STATIC_ROUTE_SOURCES: Record<string, readonly string[]> = {
 
 /** Newest `git log -1 --format=%cs` date of {@link STATIC_ROUTE_SOURCES}. */
 export const STATIC_ROUTE_UPDATED: Record<string, string> = {
-  "/": "2026-12-18",
+  "/": "2026-12-23",
   "/services": "2026-12-18",
   "/services/events": "2026-12-18",
   "/services/brand-ambassadors": "2026-12-20",
   "/services/product-placement": "2026-12-18",
   "/pricing": "2026-12-18",
-  "/build-a-campaign": "2026-12-18",
+  "/build-a-campaign": "2026-12-23",
   "/work": "2026-12-18",
   "/about": "2026-12-18",
-  "/insights": "2026-12-18",
+  "/insights": "2026-12-23",
   "/contact": "2026-12-18",
   "/become-an-ambassador": "2026-10-20",
   "/campus-marketing": "2026-12-17",

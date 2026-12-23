@@ -93,6 +93,9 @@ const process = [
   },
 ];
 
+const guideLink =
+  "font-semibold text-accent underline decoration-accent/30 underline-offset-2 hover:decoration-accent";
+
 const whyUs = [
   {
     title: "Culturally native",
@@ -392,6 +395,81 @@ export default function HomePage() {
 
       {/* Lead magnet */}
       <LeadMagnet />
+
+      {/* Buyer guides: one-way exact anchors to the ranking owner pages. */}
+      <Section tone="muted">
+        <SectionHeading
+          eyebrow="Buyer guides"
+          title="Buyer guides for brands"
+          intro="These Insights pages are the buyer guides. This homepage is where a brand sees why Collegiate Agency exists and starts a campaign."
+        />
+        <div className="mt-8 max-w-3xl space-y-4 text-base leading-relaxed text-[color:var(--muted-on-light)] sm:text-lg">
+          <p>
+            A brand still choosing a{" "}
+            <Link href="/insights/college-marketing-agency" className={guideLink}>
+              college marketing agency
+            </Link>{" "}
+            can read that guide first. The same set covers{" "}
+            <Link href="/insights/campus-recruiting-marketing" className={guideLink}>
+              college recruitment advertising
+            </Link>
+            , the{" "}
+            <Link href="/insights/switching-campus-marketing-agencies" className={guideLink}>
+              agency transition process
+            </Link>
+            , and{" "}
+            <Link href="/insights/college-street-team-marketing" className={guideLink}>
+              college street teams
+            </Link>
+            .
+          </p>
+          <p>
+            Event and ambassador programs have guides for{" "}
+            <Link href="/insights/college-sports-marketing-agency" className={guideLink}>
+              college sports event marketing
+            </Link>{" "}
+            and a{" "}
+            <Link href="/insights/college-brand-ambassador-program" className={guideLink}>
+              campus brand ambassador
+            </Link>{" "}
+            roster. Creator and campaign work sits in{" "}
+            <Link href="/insights/student-influencer-marketing" className={guideLink}>
+              student influencer marketing
+            </Link>{" "}
+            and{" "}
+            <Link href="/insights/college-marketing-campaigns" className={guideLink}>
+              college advertising campaign management
+            </Link>
+            .
+          </p>
+          <p>
+            Launch planning is in the{" "}
+            <Link href="/insights/campus-product-launch" className={guideLink}>
+              campus brand rollout
+            </Link>{" "}
+            guide, and channel planning is in{" "}
+            <Link href="/insights/college-marketing-strategy" className={guideLink}>
+              college marketing strategies
+            </Link>
+            . Creator discovery is covered under{" "}
+            <Link href="/insights/campus-influencers" className={guideLink}>
+              campus influencers
+            </Link>
+            , and sponsorship questions sit with{" "}
+            <Link href="/insights/college-event-sponsorship" className={guideLink}>
+              ncaa event sponsorship opportunities
+            </Link>
+            .
+          </p>
+          <p>
+            One published campus signup write-up is{" "}
+            <Link href="/work/polymarket-night-school-promo-codes" className={guideLink}>
+              Polymarket Night School promo codes
+            </Link>
+            . Through Oct 8, 2026, the five codes delivered 449 new Polymarket accounts, and 336 of them (75%) placed at least one trade, for 4,911 trades in total.
+          </p>
+        </div>
+      </Section>
 
       <Section id="faq" tone="light" className="scroll-mt-24">
         <SectionHeading
