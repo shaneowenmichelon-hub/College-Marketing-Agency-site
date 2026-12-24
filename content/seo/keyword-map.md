@@ -1,6 +1,6 @@
 # SEO Keyword Map
 
-Last updated: 2026-12-22
+Last updated: 2026-12-24
 
 Method: refreshed for brand-buyer inbound after reviewing the live `/insights/` sitemap, local MDX articles, the autopublisher state, and public search results for campus marketing, experiential, activation, sampling, and college agency queries on 2026-10-08. Search volume and numeric difficulty tools were not available in this environment, so volume is omitted and difficulty is qualitative marked ESTIMATE. Competing URLs are observed public search results where parseable. Competing URLs are not endorsed sources.
 
@@ -107,6 +107,36 @@ Method: refreshed for brand-buyer inbound after reviewing the live `/insights/` 
 - 2026-12-19 - `college marketing for retail brands` - `/insights/college-marketing-for-retail-brands`
 - 2026-12-21 - `college marketing for travel brands` - `/insights/college-marketing-for-travel-brands`
 - 2026-12-22 - `college marketing for insurance brands` - `/insights/college-marketing-for-insurance-brands`
+- 2026-12-24 - `college marketing for saas brands` - `/insights/college-marketing-for-saas-brands`
+
+## Run 71 research note (2026-12-24)
+
+Primary chosen: `college marketing for saas brands`.
+
+The term is outside the 60-day lockout, not on the reserved pillar list, and not already an article. It was not in `content/blog`, `publish-log.md`, or `keyword-queue.json` before this run. Earlier notes in `keyword-map.md` listed it as a runner-up, including the Run 70 note as Runner-up #1, and did not lock it. It is not in the 60-day lockout, the reserved pillar list, or any cluster under consolidation in `content/seo/backlog.md`. The slug matches the keyword and does not contain `agency`. The title is `College Marketing for SaaS Brands: Promo Codes, Clubs, and Verified Signups`. The closest existing title, `College Marketing for Restaurant Brands: Permits, Codes, and Dining`, scores 0.732 on a sequence match, under the 0.88 duplicate-title threshold. It does not cannibalize `/insights/college-marketing-for-edtech-brands` or `/insights/college-app-marketing-agency`. Those pages stay the study-app, tutor, and career-tool hire, and the general mobile-app install hire. A local check found 0 mentions of `saas` or `software` on the EdTech page, and 0 mentions of `saas`, `software`, `hackathon`, `workspace`, `seat`, `developer`, or `b2b` on the app-install page. This page is the product-led SaaS, AI tool, developer tool, collaboration or productivity workspace, and academic-discount software hire: a Spring 2027 club workshop or hackathon, a tracked signup code, a verified school-email or enrollment check, peer posts with disclosure controls, and a campus demo table. No hard conflict, so the runner-ups were not substituted. Difficulty is ESTIMATE. No volume tool was available.
+
+The money-page link uses the anchor `college digital marketing agency`. Run 70 used `college advertising agency`. Run 69 used `student marketing agency`. Run 68 used `college marketing agency`. The phrase `campus marketing agency` is not used as a link anchor. The ambassador-hiring link uses `college brand ambassador agency` and points at `/services/brand-ambassadors`.
+
+The article follows the Dec 18 pricing gates. Event sponsorship is written as `$1,000 to $150,000`. Ambassador programs and product placement are custom quotes. Scoping links go to `/pricing`. The retired ambassador, chapter, campus, UGC, and activation fees are not written. The article does not name Jus College, and it does not name an artist.
+
+The article does not copy competitor performance figures. The Polymarket Night School promo-code case study was opened on 2026-12-24 and linked. Polymarket is a prediction-market partner, not a SaaS brand. The only figures in the article from that page are: through Oct 8, 2026, the five codes delivered 449 new Polymarket accounts; 336 of them (75%) placed at least one trade, for 4,911 trades in total. Funnel: 449 signed up (100%), 379 completed identity verification (84%), 345 made a deposit (77%), 336 placed at least one trade (75%).
+
+Dated pages opened 2026-12-24 and cited:
+
+- Proxi.id, "How to Launch a Student Discount Program: A Step-by-Step Guide for Software Companies," March 2, 2026 (https://www.proxi.id/blog/student-discount-program-guide/).
+- Federal Trade Commission, "Guides Concerning the Use of Endorsements and Testimonials in Advertising," Federal Register, July 26, 2023, effective that day (https://www.govinfo.gov/content/pkg/FR-2023-07-26/html/2023-14795.htm).
+- University of Florida, "4.006 Commercial Activity; Selling of Merchandise, Activities Involving Off-Campus Vendors," amended December 4, 2020 (https://policy.ufl.edu/regulation/4-006/).
+- Collegiate Agency, "Polymarket at Night School shows: 449 new accounts from five promo codes," dated December 13, 2026 (https://collegiateagency.com/work/polymarket-night-school-promo-codes).
+
+Runner-ups, not locked:
+
+- `college marketing for pet brands`. Zero overlap on site, narrower buyer search signal than SaaS. Not chosen.
+- `college marketing for alcohol brands`. Active 2026 DISCUS/NCAA policy news, but overlaps `/insights/college-marketing-for-beverage-brands` and `/insights/college-nightlife-marketing`. Not chosen.
+- `college marketing for supplement brands`. Overlaps `/insights/college-marketing-for-fitness-brands`, which already covers supplements and protein. Not chosen.
+- `college marketing for nonprofit brands`. Distinct advocacy lens, lower commercial agency search signal than SaaS. Not chosen.
+- `student organization sponsorship for brands`. Already queued in `keyword-queue.json`; overlaps `/insights/college-event-sponsorship` and `/insights/greek-life-marketing-agency`. Not chosen.
+
+Photo supply: 3 owned photos were free under the 4-article window, so this is a low-photo-supply warning. The run still publishes. Hero is a hand holding a BEATBOX carton toward a lit stage (crowd/product). Inline frames are a bartender holding a NUTRL can at a branded bar (setup) and one attendee holding a Bloom can at a nightlife event (product/crowd). The previous article's hero, `nutrl-outdoor-campus-event.jpg`, was not reused. The slug does not contain `agency`.
 
 ## Run 70 research note (2026-12-22)
 
