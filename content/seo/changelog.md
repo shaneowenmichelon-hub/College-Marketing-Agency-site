@@ -24,7 +24,7 @@ Dylan Ander MCP audit on Dec 24, 2026 ~9:10-9:12 AM ET found `/services`, `/serv
 
 ### What stayed the same
 
-No new article. No title, H1, meta description, FAQ, table, canonical, or JSON-LD change on the three donor pages. Canonical pricing stays: events run $1,000 to $150,000, and everything else is a custom quote. Inquiry stays the form. `src/lib/route-updated.ts`, `src/lib/seo.ts`, `src/lib/services-hub-faq.ts`, `src/app/campus-marketing/page.tsx`, `content/blog/`, `content/seo/publish-log.md`, `content/seo/autopublish-state.json`, `content/seo/keyword-map.md`, and `scripts/collegiate_seo_autopublish.py` were not edited.
+No new article. No title, H1, meta description, FAQ, table, canonical, or JSON-LD change on the three donor pages. Canonical pricing stays: events run $1,000 to $150,000, and everything else is a custom quote. Inquiry stays the form. Sitemap `lastmod` for `/services`, `/services/events`, and `/about` is `2026-12-24` because those source files changed. `src/lib/seo.ts`, `src/lib/services-hub-faq.ts`, `src/app/campus-marketing/page.tsx`, `content/blog/`, `content/seo/publish-log.md`, `content/seo/autopublish-state.json`, `content/seo/keyword-map.md`, and `scripts/collegiate_seo_autopublish.py` were not edited.
 
 ## 2026-12-21 — Ranking-drop internal links for student marketing agency, student influencer marketing, college ad agency, college marketing company, and campus influencers (9 AM ET run)
 
