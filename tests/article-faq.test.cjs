@@ -515,7 +515,7 @@ test("striking-distance articles render one FAQPage whose Q&A matches the visibl
   };
   const hubs = {
     "student-influencers": "2026-12-18",
-    "campus-events-and-activations": "2026-12-20",
+    "campus-events-and-activations": "2026-12-24",
   };
 
   const byLoc = new Map(sitemap().map((entry) => [entry.url, entry]));
@@ -640,7 +640,7 @@ test("next striking-distance articles render one FAQPage from the rewritten FAQ"
     "college-tour-marketing": "2026-08-14",
   };
   const hubs = {
-    "campus-events-and-activations": "2026-12-20",
+    "campus-events-and-activations": "2026-12-24",
     "student-influencers": "2026-12-18",
   };
 
@@ -784,7 +784,7 @@ test("third striking-distance batch renders one FAQPage from the rewritten FAQ",
     "college-brand-ambassador-program": "2026-08-24",
   };
   const hubs = {
-    "campus-events-and-activations": "2026-12-20",
+    "campus-events-and-activations": "2026-12-24",
     "student-influencers": "2026-12-18",
   };
 
