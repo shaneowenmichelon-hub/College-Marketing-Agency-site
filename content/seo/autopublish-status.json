@@ -1,6 +1,6 @@
 {
   "keyword": "college marketing for saas brands",
-  "next_run_at": "2026-12-22T15:13:11-06:00",
+  "next_run_at": "2026-12-25T14:59:57-06:00",
   "photo_supply": {
     "chosen": 3,
     "detail": "3 owned photos are free under a 4-article rotation (low-photo-supply warning). Publishing continues. Hero /images/blog/beatbox-stage-crowd-festival.jpg.",
@@ -12,9 +12,9 @@
   "reason": "low-photo-supply",
   "retry_at": null,
   "run_no": 71,
-  "schedule_repair": "Run 71 is prepared. The publish clock stays on the last verified live check until this article is confirmed live.",
+  "schedule_repair": "Run 71 advanced the clock 36 hours plus 559 seconds from the live check so a resumed routine does not burst a second article.",
   "skipped_keywords": [],
   "slug": "college-marketing-for-saas-brands",
   "status": "ok",
-  "updated_at": "2026-12-24T08:34:00-06:00"
+  "updated_at": "2026-12-24T02:50:38-06:00"
 }
