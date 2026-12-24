@@ -15,5 +15,13 @@
   "schedule_anchor": "2026-12-21T02:54:16-06:00",
   "schedule_jitter_seconds": 1135,
   "schedule_policy": "36 elapsed hours + uniform integer 0..1800 seconds; first watchdog tick at/after eligibility",
-  "schedule_repair": "Run 69 advanced the clock 36 hours plus 1135 seconds from the live check so a resumed routine does not burst a second article."
+  "schedule_repair": "Run 69 advanced the clock 36 hours plus 1135 seconds from the live check so a resumed routine does not burst a second article.",
+  "pending_live_check": {
+    "run_no": 71,
+    "slug": "college-marketing-for-saas-brands",
+    "primary_keyword": "college marketing for saas brands",
+    "url": "https://collegiateagency.com/insights/college-marketing-for-saas-brands",
+    "word_count": 1640,
+    "note": "Run 71 is prepared. last_success stays on the last independently verified live check until Run 71 is confirmed live."
+  }
 }
