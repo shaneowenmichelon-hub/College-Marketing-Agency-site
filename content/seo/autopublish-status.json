@@ -1,6 +1,6 @@
 {
   "keyword": "college marketing for pet brands",
-  "next_run_at": "2026-12-25T14:59:57-06:00",
+  "next_run_at": "2026-12-27T03:10:15-06:00",
   "photo_supply": {
     "chosen": 3,
     "detail": "3 owned photos are free under a 4-article rotation (low-photo-supply warning). Publishing continues. Hero /images/blog/nutrl-toast-tent-activation.jpg.",
@@ -12,9 +12,9 @@
   "reason": "low-photo-supply",
   "retry_at": null,
   "run_no": 72,
-  "schedule_repair": "Run 72 is prepared. The publish clock stays on the last verified live check until this article is confirmed live.",
+  "schedule_repair": "Run 72 advanced the clock 36 hours plus 1672 seconds from the live check so a resumed routine does not burst a second article.",
   "skipped_keywords": [],
   "slug": "college-marketing-for-pet-brands",
-  "status": "ok",
-  "updated_at": "2026-12-25T20:32:00-06:00"
+  "status": "published",
+  "updated_at": "2026-12-25T14:42:23-06:00"
 }
