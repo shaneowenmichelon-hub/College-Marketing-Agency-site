@@ -153,6 +153,33 @@ export default function AboutPage() {
             can use that guide before they pick a channel.
           </p>
           <p>
+            Brand teams can also read{" "}
+            <Link href="/insights/college-brand-ambassador-program" className={linkClass}>
+              ambassador programs for college students
+            </Link>
+            , the{" "}
+            <Link href="/insights/switching-campus-marketing-agencies" className={linkClass}>
+              agency transition process
+            </Link>
+            , and{" "}
+            <Link href="/insights/college-sports-marketing-agency" className={linkClass}>
+              college sports event marketing
+            </Link>
+            . Guides for{" "}
+            <Link href="/insights/campus-recruiting-marketing" className={linkClass}>
+              college recruitment advertising
+            </Link>{" "}
+            and{" "}
+            <Link href="/insights/student-influencer-marketing" className={linkClass}>
+              student influencer marketing
+            </Link>{" "}
+            sit on those owner pages. A published tour sponsorship is the{" "}
+            <Link href="/work/night-school-tour-fall-2026-nutrl-beatbox" className={linkClass}>
+              Fall 2026 Night School Tour case study
+            </Link>
+            .
+          </p>
+          <p>
             The homepage publishes the figures below. This page repeats those figures and does not add new ones.
           </p>
         </div>
