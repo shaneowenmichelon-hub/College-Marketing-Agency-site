@@ -1,5 +1,23 @@
 # SEO changelog
 
+## 2026-12-25 — Ranking-drop scoping-guide routing from /pricing (9 AM ET run)
+
+Google Search Console, sc-domain:collegiateagency.com, finalized Dec 17-23 vs Dec 10-16, pulled Dec 25, 2026 9:16 AM ET. Starting-list recovery: "on-campus activation" 38.4 to 8.8, "college marketing company" 38.0 to 15.2, "college ad agency" 32.6 to 8.3, "college marketing agency" 37.1 to 30.2 (`/insights/college-marketing-agency` 47 impressions at 14.7), "campus marketing agency" 41.1 to 35.8.
+
+Dropped queries this pass routes from `/pricing`: "ambassador programs for college students" 20.3 to 59.5 (6 to 11 impressions) and "campus brand ambassador programs" 18.0 to 42.0 (4 to 3 impressions), owner `/insights/college-brand-ambassador-program`. "agency transition process" 59.0 to 84.6 (9 to 7 impressions), owner `/insights/switching-campus-marketing-agencies`. "student influencer marketing" 30.8 to 51.2 (4 to 6 impressions), owner `/insights/student-influencer-marketing`. "college advertising campaign management" 16.5 to 36.3 (4 to 6 impressions) and "college marketing campaigns" 13.2 to 17.5 (17 to 13 impressions), owner `/insights/college-marketing-campaigns`. "college football marketing" 13.3 to 24.4 (4 to 7 impressions), owner `/insights/college-sports-marketing-agency`. `/insights/college-campus-advertising` is the competing URL on "college advertising campaign management" (83.0) and the owner of "college campus advertising".
+
+Dylan Ander MCP audit_url on Dec 25, 2026 scored `/pricing` 17 pass, 0 warn, 0 fail. Live audit_interlinks the same morning crawled 25 pages and flagged all six owner guides WARN for fewer than 5 inbound links: college-brand-ambassador-program 4, and switching-campus-marketing-agencies, student-influencer-marketing, college-marketing-campaigns, college-sports-marketing-agency, and college-campus-advertising 2 each. `/pricing` itself had 24 inbound links.
+
+### Which donor page was edited
+
+`/pricing` last SEO edit was Nov 20, 2026. Dec 18 #137 and #138 were sitewide non-SEO rate-card scrubs. The page was not in open PRs #152-#167. Owner articles stayed unedited.
+
+`/pricing` keeps the title, meta description, canonical, H1, JSON-LD, scoping table, Scope steps, FAQ, form-only `/contact` CTA, and the existing "choosing a college marketing agency" link. A new light section, "Scoping guides by program.", sits between Scope and FAQ. The FAQ band moves to muted so the page still alternates. The section intro is two sentences and 27 words, with no digits or prices. Exact anchors: "ambassador programs for college students", "agency transition process", "student influencer marketing", "college advertising campaign management", "college campus advertising", and "college football marketing". Outbound anchors do not use "pricing" or "cost". The proof line links the Night School Tour Fall 2026 case study and the BeatBox Austin takeover case study, with no figures.
+
+### What stayed the same
+
+No new article. No title, H1, meta description, FAQ, table, canonical, or JSON-LD change on `/pricing`. `src/lib/pricing-page.ts` was not edited. Canonical pricing stays: events run $1,000 to $150,000, and everything else is a custom quote. Inquiry stays the form. Sitemap `lastmod` for `/pricing` is `2026-12-25` because `src/app/pricing/page.tsx` changed. `content/seo/publish-log.md`, `content/seo/autopublish-state.json`, `content/seo/keyword-map.md`, and `scripts/collegiate_seo_autopublish.py` were not edited.
+
 ## 2026-12-21 — Ranking-drop internal links for student marketing agency, student influencer marketing, college ad agency, college marketing company, and campus influencers (9 AM ET run)
 
 Google Search Console, sc-domain:collegiateagency.com, finalized Dec 13-19 vs Dec 6-12, pulled Dec 21, 2026 ~9:10 AM ET. "student marketing agency" moved from position 17.7 on 3 impressions to 56.2 on 13 impressions, split across 6 competing URLs.
