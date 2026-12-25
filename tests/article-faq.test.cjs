@@ -299,6 +299,11 @@ test("commercial articles render one FAQPage whose text matches the visible FAQ"
       "college-marketing-for-beverage-brands",
       "college-event-marketing-agency",
     ]);
+    const rankingDefenseDec22 = new Set([
+      "college-app-marketing-agency",
+      "college-experiential-marketing-agency",
+      "college-event-marketing-agency",
+    ]);
     const rankingDefenseDec21 = new Set([
       "campus-product-sampling-agency",
       "college-marketing-for-cpg-brands",
@@ -338,7 +343,9 @@ test("commercial articles render one FAQPage whose text matches the visible FAQ"
       "student-brand-reps",
       "college-marketing-for-streaming-brands",
     ]);
-    const revisedOn = rankingDefenseDec21.has(slug)
+    const revisedOn = rankingDefenseDec22.has(slug)
+      ? "2026-12-22"
+      : rankingDefenseDec21.has(slug)
       ? "2026-12-21"
       : rankingDefenseDec20.has(slug)
       ? "2026-12-20"
@@ -518,7 +525,7 @@ test("striking-distance articles render one FAQPage whose Q&A matches the visibl
   };
   const hubs = {
     "student-influencers": "2026-12-18",
-    "campus-events-and-activations": "2026-12-20",
+    "campus-events-and-activations": "2026-12-22",
   };
 
   const byLoc = new Map(sitemap().map((entry) => [entry.url, entry]));
@@ -643,7 +650,7 @@ test("next striking-distance articles render one FAQPage from the rewritten FAQ"
     "college-tour-marketing": "2026-08-14",
   };
   const hubs = {
-    "campus-events-and-activations": "2026-12-20",
+    "campus-events-and-activations": "2026-12-22",
     "student-influencers": "2026-12-18",
   };
 
@@ -668,7 +675,7 @@ test("next striking-distance articles render one FAQPage from the rewritten FAQ"
       "college-tour-marketing",
     ]);
     const revised = slug === "college-experiential-marketing-agency"
-      ? "2026-12-13"
+      ? "2026-12-22"
       : slug === "campus-field-marketing-agency"
       ? "2026-12-17"
       : slug === "campus-brand-activation-agency"
@@ -787,7 +794,7 @@ test("third striking-distance batch renders one FAQPage from the rewritten FAQ",
     "college-brand-ambassador-program": "2026-08-24",
   };
   const hubs = {
-    "campus-events-and-activations": "2026-12-20",
+    "campus-events-and-activations": "2026-12-22",
     "student-influencers": "2026-12-18",
   };
 
