@@ -1,6 +1,6 @@
 # SEO Keyword Map
 
-Last updated: 2026-12-24
+Last updated: 2026-12-25
 
 Method: refreshed for brand-buyer inbound after reviewing the live `/insights/` sitemap, local MDX articles, the autopublisher state, and public search results for campus marketing, experiential, activation, sampling, and college agency queries on 2026-10-08. Search volume and numeric difficulty tools were not available in this environment, so volume is omitted and difficulty is qualitative marked ESTIMATE. Competing URLs are observed public search results where parseable. Competing URLs are not endorsed sources.
 
@@ -108,6 +108,37 @@ Method: refreshed for brand-buyer inbound after reviewing the live `/insights/` 
 - 2026-12-21 - `college marketing for travel brands` - `/insights/college-marketing-for-travel-brands`
 - 2026-12-22 - `college marketing for insurance brands` - `/insights/college-marketing-for-insurance-brands`
 - 2026-12-24 - `college marketing for saas brands` - `/insights/college-marketing-for-saas-brands`
+- 2026-12-25 - `college marketing for pet brands` - `/insights/college-marketing-for-pet-brands`
+
+## Run 72 research note (2026-12-25)
+
+Primary chosen: `college marketing for pet brands`.
+
+The term is outside the 60-day lockout, not on the reserved pillar list, and not already an article. It was not in `content/blog`, `publish-log.md`, or `keyword-queue.json` before this run. Earlier notes in `keyword-map.md` listed it as a runner-up, including the Run 71 note, and did not lock it. It is not in the 60-day lockout, the reserved pillar list, or any cluster under consolidation in `content/seo/backlog.md`. The slug matches the keyword and does not contain `agency`. The title is `College Marketing for Pet Brands: Mascots, Vet Campuses, and Codes`. The closest existing title, `College Marketing for Telehealth Brands: Visits, Claims, and Codes`, scores 0.803 on a sequence match, under the 0.88 duplicate-title threshold. The remaining unmatched items in `keyword-queue.json` overlap existing clusters: `welcome week brand activation` overlaps back-to-school, `campus ambassador program management` overlaps the ambassador cluster, `student organization sponsorship for brands` overlaps sponsorship and Greek life, and `campus ugc program` overlaps the creator cluster. A local check on 2026-12-25 found 0 mentions of pet or vet in the CPG, retail, restaurant, beverage, and fitness MDX files. The insurance guide already covers pet insurance as a line of business, so this page links that guide and stays on pet food, treats, toys, litter, grooming, pet-care subscriptions, and pet retail. It does not cannibalize `/insights/college-marketing-for-insurance-brands` or `/insights/college-marketing-for-cpg-brands`. This page is the Spring 2027 pet-brand hire: live mascot or athletics alignment, veterinary school and pre-vet club partnerships, therapy-animal campus wellness events, pet-friendly housing pop-ups, tracked promo codes for trial or subscription signups, and campus live-animal or vendor approvals. No hard conflict, so the runner-ups were not substituted. Difficulty is ESTIMATE. No volume tool was available.
+
+The money-page link uses the anchor `college marketing agency`. Run 71 used `college digital marketing agency`. Run 70 used `college advertising agency`. Run 69 used `student marketing agency`. Run 68 used `college marketing agency`. The phrase `campus marketing agency` is not used as a link anchor. The ambassador-hiring link uses `college brand ambassador agency` and points at `/services/brand-ambassadors`.
+
+The article follows the Dec 18 pricing gates. Event sponsorship is written as `$1,000 to $150,000`. Ambassador programs and product placement are custom quotes. Scoping links go to `/pricing`. The retired ambassador, chapter, campus, UGC, and activation fees are not written. The article does not name Jus College, and it does not name an artist.
+
+The article does not copy competitor performance figures. The Polymarket Night School promo-code case study was opened on 2026-12-25 and linked. Polymarket is a prediction-market partner, not a pet brand. The only figures in the article from that page are: through Oct 8, 2026, the five codes delivered 449 new Polymarket accounts; 336 of them (75%) placed at least one trade, for 4,911 trades in total. Funnel: 449 signed up (100%), 379 completed identity verification (84%), 345 made a deposit (77%), 336 placed at least one trade (75%).
+
+Dated pages opened 2026-12-25 and cited:
+
+- Pet Food Processing, "The Farmer's Dogs partners with 5 university canine mascots," November 2, 2026 (https://www.petfoodprocessing.net/articles/21041-the-farmers-dogs-partners-with-5-university-canine-mascots).
+- Federal Trade Commission, "Guides Concerning the Use of Endorsements and Testimonials in Advertising," Federal Register, July 26, 2023, effective that day (https://www.govinfo.gov/content/pkg/FR-2023-07-26/html/2023-14795.htm).
+- The University of North Carolina at Greensboro, "Animals on Campus Grounds and in Campus Facilities," revised December 12, 2022 (https://policy.uncg.edu/university_policies/animals-on-campus/).
+- University of Florida, "4.006 Commercial Activity; Selling of Merchandise, Activities Involving Off-Campus Vendors," amended December 4, 2020 (https://policy.ufl.edu/regulation/4-006/).
+- Collegiate Agency, "Polymarket at Night School shows: 449 new accounts from five promo codes," dated December 13, 2026 (https://collegiateagency.com/work/polymarket-night-school-promo-codes).
+
+Runner-ups, not locked:
+
+- `college marketing for coffee brands`. Overlaps `/insights/college-marketing-for-beverage-brands` and `/insights/college-marketing-for-restaurant-brands`. Not chosen.
+- `college marketing for grocery brands`. Overlaps `/insights/college-marketing-for-cpg-brands`, `/insights/college-marketing-for-retail-brands`, and `/insights/college-marketing-for-restaurant-brands`. Not chosen.
+- `college marketing for furniture brands`. Overlaps `/insights/college-marketing-for-retail-brands`, which already mentions dorm goods, and `/insights/back-to-school-campus-activation`. Not chosen.
+- `college marketing for nonprofit brands`. Weaker commercial agency search signal, closer to `/insights/college-marketing-for-public-health-campaigns`. Not chosen.
+- `college marketing for alcohol brands`. Overlaps `/insights/college-marketing-for-beverage-brands` and `/insights/college-nightlife-marketing`. Not chosen.
+
+Photo supply: 3 owned photos were free under the 4-article window (`nutrl-toast-tent-activation.jpg`, `dazed-merch-table-activation.jpg`, `beatbox-performer-on-stage.jpg`). That is a low-photo-supply warning. The run still publishes. Hero is two guests toasting NUTRL cans under a tent (crowd/product). Inline frames are two people at an outdoor Dazed merchandise table (setup) and a performer on stage holding a BEATBOX carton (crowd/product). The previous article's hero, `beatbox-stage-crowd-festival.jpg`, was not reused. The slug does not contain `agency`.
 
 ## Run 71 research note (2026-12-24)
 

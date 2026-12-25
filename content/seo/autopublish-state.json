@@ -15,5 +15,13 @@
   "schedule_anchor": "2026-12-24T02:50:38-06:00",
   "schedule_jitter_seconds": 559,
   "schedule_policy": "36 elapsed hours + uniform integer 0..1800 seconds; first watchdog tick at/after eligibility",
-  "schedule_repair": "Run 71 advanced the clock 36 hours plus 559 seconds from the live check so a resumed routine does not burst a second article."
+  "schedule_repair": "Run 71 advanced the clock 36 hours plus 559 seconds from the live check so a resumed routine does not burst a second article.",
+  "pending_live_check": {
+    "run_no": 72,
+    "slug": "college-marketing-for-pet-brands",
+    "primary_keyword": "college marketing for pet brands",
+    "url": "https://collegiateagency.com/insights/college-marketing-for-pet-brands",
+    "word_count": 1684,
+    "note": "Run 72 is prepared. last_success stays on the last independently verified live check until Run 72 is confirmed live."
+  }
 }
