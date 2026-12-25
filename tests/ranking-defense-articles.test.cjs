@@ -168,9 +168,12 @@ test("college brand ambassador program owns the query family", () => {
       .filter((match) => match[1] === "/insights/college-brand-ambassador-program")
       .map((match) => match[2]);
   }
-  assert.deepEqual(anchors("college-brand-ambassadors"), ["college ambassador programs"]);
+  assert.deepEqual(anchors("college-brand-ambassadors"), [
+    "college ambassador programs",
+    "ambassador programs for college students",
+  ]);
   assert.deepEqual(anchors("student-ambassador-marketing"), ["college brand ambassador program"]);
-  assert.equal(getPost("college-brand-ambassadors").dateModified, "2026-11-22");
+  assert.equal(getPost("college-brand-ambassadors").dateModified, "2026-12-21");
   assert.equal(getPost("student-ambassador-marketing").dateModified, "2026-12-20");
 });
 
@@ -1139,4 +1142,155 @@ test("December 20 evening ranking-drop articles defend activation, influencer, a
   assert.equal(insightTopicSitemapLastModified("campus-events-and-activations"), "2026-12-20");
   assert.equal(insightTopicSitemapLastModified("student-influencers"), "2026-12-18");
   assert.equal(byLoc.get("https://collegiateagency.com/insights").lastModified.toISOString(), "2026-12-24T00:00:00.000Z");
+});
+
+test("December 21 5 PM ranking-drop articles add exact anchors and fix paragraph structure", () => {
+  const { getPost } = load(resolveSrc(path.join(__dirname, "../src/lib/content")));
+  const { default: sitemap } = load(resolveSrc(path.join(__dirname, "../src/lib/sitemap")));
+  const byLoc = new Map(sitemap().map((entry) => [entry.url, entry]));
+
+  function links(html) {
+    return [...html.matchAll(/<a href="([^"]+)">([^<]+)<\/a>/g)].map((match) => ({
+      href: match[1],
+      anchor: match[2],
+    }));
+  }
+
+  function readableSentences(text) {
+    let normalized = text.replace(/\[([^\]]*)\]\(([^)]*)\)/g, "$1");
+    normalized = normalized.replace(/https?:\/\/\S+/gi, "");
+    normalized = normalized.replace(
+      /\b(?:Mr|Mrs|Ms|Dr|Prof|Sr|Jr|vs|etc|e\.g|i\.e|U\.S|U\.K|Inc|Ltd|Co|a\.m|p\.m)\./gi,
+      (match) => match.replaceAll(".", ""),
+    );
+    normalized = normalized.replace(/(\d)\.(?=\d)/g, "$1");
+    return normalized.split(/[.!?]+/).filter((part) => /[A-Za-z0-9]/.test(part)).length;
+  }
+
+  function bodyLinks(post) {
+    return post.body
+      .filter((block) => block.type === "p" || block.type === "ul" || block.type === "ol" || block.type === "table")
+      .flatMap((block) => {
+        const html =
+          block.html ||
+          (block.items || []).join("\n") ||
+          [...(block.columns || []), ...(block.rows || []).flat()].join(" ");
+        return links(html);
+      });
+  }
+
+  const specs = {
+    "college-marketing-for-restaurant-brands": {
+      title: "College Marketing for Restaurant Brands: Permits, Codes, and Dining",
+      metaTitle: "College Marketing for Restaurant Brands",
+      metaDescription:
+        "Plan college marketing for restaurant brands with a dining yes, a tracked coupon, and the local food permit before any campus sample. Send a brief.",
+      date: "2026-11-21",
+      links: [
+        ["/insights/college-marketing-agency", "college branding agency"],
+        ["/insights/college-sports-marketing-agency", "college sports event marketing"],
+        ["/insights/campus-product-launch", "campus brand rollout"],
+        ["/work/nutrl-night-school-tour-product-placement", "NÜTRL Night School Tour product placement"],
+      ],
+      facts: [
+        /350 venue case buys/,
+        /75 additional cases through local organization partners/,
+        /roughly 5M social insights/,
+        /estimated \$175,000 in paid media value/,
+      ],
+      absent: ["$50,000"],
+    },
+    "college-brand-ambassadors": {
+      title: "College Brand Ambassadors: A Launch Checklist for Brands",
+      metaTitle: "College Brand Ambassadors Launch Checklist",
+      metaDescription:
+        "Plan a college brand ambassadors program with clear roles, campus selection, weekly tasks, proof of work, and a launch checklist. Send a brief.",
+      date: "2026-08-12",
+      links: [
+        ["/insights/college-marketing-agency", "college engagement marketing agency"],
+        ["/insights/college-brand-ambassador-program", "ambassador programs for college students"],
+        ["/insights/college-brand-ambassador-program", "college ambassador programs"],
+        ["/insights/spring-break-marketing-agency", "spring break marketing"],
+        ["/work/polymarket-night-school-promo-codes", "Polymarket Night School promo codes"],
+      ],
+      facts: [
+        /449 new Polymarket accounts/,
+        /336 of them \(75%\) placed at least one trade, for 4,911 trades in total/,
+      ],
+      absent: ["$402K", "$21.6K"],
+    },
+    "college-welcome-bag-inserts": {
+      title: "College Welcome Bag Inserts: A Buyer Guide",
+      metaTitle: "College Welcome Bag Inserts: A Buyer Guide",
+      metaDescription:
+        "Plan college welcome bag inserts with clear placement terms, product specifications, packing checks, distribution proof, and student follow-up.",
+      date: "2026-09-10",
+      links: [
+        ["/insights/college-marketing-agency", "college branding agency"],
+        ["/insights/campus-product-launch", "campus brand rollout"],
+        ["/insights/college-brand-ambassador-program", "college brand ambassador programs"],
+        ["/work/beatbox-austin-takeover-camp-on-west", "BeatBox Austin takeover at CAMP on West"],
+      ],
+      facts: [/246 BeatBox items sold that night/, /233 all-flavors units and 13 BeatBox cocktails/],
+      absent: ["$50,000"],
+    },
+  };
+
+  for (const [slug, spec] of Object.entries(specs)) {
+    const post = getPost(slug);
+    assert.equal(post.title, spec.title, slug);
+    assert.equal(post.metaTitle, spec.metaTitle, slug);
+    assert.equal(post.metaDescription, spec.metaDescription, slug);
+    assert.ok(
+      post.metaDescription.length >= 140 && post.metaDescription.length <= 160,
+      `${slug} description ${post.metaDescription.length}`,
+    );
+    assert.equal(post.date, spec.date, slug);
+    assert.equal(post.dateModified, "2026-12-21", slug);
+    assert.equal(post.body.some((block) => block.type === "h1"), false, slug);
+    assert.ok(readableSentences(post.excerpt) <= 3, `${slug} excerpt`);
+
+    let run = 1;
+    for (const block of post.body) {
+      if (block.type === "h2" || block.type === "h3") {
+        run = 0;
+        continue;
+      }
+      if (block.type === "figure" && block.caption) {
+        run += 1;
+        assert.ok(run <= 4, `${slug} caption run of ${run}`);
+        continue;
+      }
+      if (block.type !== "p") continue;
+      run += 1;
+      const text = plain(block.html);
+      const count = readableSentences(text);
+      assert.ok(count <= 3, `${slug} has ${count} sentences: ${text.slice(0, 120)}`);
+      assert.ok(run <= 4, `${slug} run of ${run}: ${text.slice(0, 80)}`);
+    }
+
+    const found = bodyLinks(post);
+    for (const [href, anchor] of spec.links) {
+      const hits = found.filter((link) => link.href === href && link.anchor === anchor);
+      assert.equal(hits.length, 1, `${slug} ${anchor}`);
+    }
+    const body = post.body
+      .filter((block) => block.type === "p")
+      .map((block) => plain(block.html))
+      .join("\n");
+    for (const fact of spec.facts) assert.match(body, fact, slug);
+    for (const needle of spec.absent) assert.equal(body.includes(needle), false, `${slug} ${needle}`);
+    assert.equal(
+      byLoc.get(`https://collegiateagency.com/insights/${slug}`).lastModified.toISOString(),
+      "2026-12-21T00:00:00.000Z",
+      slug,
+    );
+  }
+
+  assert.equal(getPost("college-marketing-agency").dateModified, "2026-12-16");
+  assert.equal(getPost("college-sports-marketing-agency").dateModified, "2026-12-16");
+  assert.equal(getPost("campus-product-launch").dateModified, "2026-12-18");
+  assert.equal(getPost("spring-break-marketing-agency").dateModified, "2026-12-19");
+  assert.equal(getPost("college-brand-ambassador-program").dateModified, "2026-12-17");
+  assert.equal(byLoc.get("https://collegiateagency.com/insights").lastModified.toISOString(), "2026-12-21T00:00:00.000Z");
 });

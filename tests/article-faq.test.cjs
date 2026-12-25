@@ -302,6 +302,9 @@ test("commercial articles render one FAQPage whose text matches the visible FAQ"
       "campus-product-sampling-agency",
       "college-marketing-for-cpg-brands",
       "college-marketing-for-telecom-brands",
+      "college-marketing-for-restaurant-brands",
+      "college-brand-ambassadors",
+      "college-welcome-bag-inserts",
     ]);
     const rankingDefenseDec20 = new Set([
       "college-marketing-for-fitness-brands",
@@ -813,7 +816,9 @@ test("third striking-distance batch renders one FAQPage from the rewritten FAQ",
     assert.ok(post?.faq, slug);
     assert.equal(post.faq.length, slug === "college-brand-ambassador-program" ? 7 : 5, slug);
     const revised =
-      slug === "college-brand-ambassador-program"
+      slug === "college-brand-ambassadors"
+        ? "2026-12-21"
+        : slug === "college-brand-ambassador-program"
         ? "2026-12-17"
         : slug === "campus-product-sampling-ideas"
           ? "2026-12-20"

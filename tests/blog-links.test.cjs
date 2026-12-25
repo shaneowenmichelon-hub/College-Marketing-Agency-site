@@ -26,12 +26,16 @@ test('all live-source MDX and hardcoded longform bodies preserve the September a
  const revisedHref=new Map([
   ['/insights/gen-z-experiential-marketing|/services|campus influencer','/insights/campus-influencers'],
  ]);
+ const extraSameHref=new Map([
+  ['/insights/college-brand-ambassadors|/insights/college-brand-ambassador-program',1],
+ ]);
  for(const e of plan.entries){if(movedToWork.has(e.path))continue;const record=(e.scope==='insights'?posts:caseStudies).find(p=>p.slug===e.slug);const blocks=e.scope==='insights'?record.body:record.article;const html=blocks.map(b=>b.html??b.items?.join(' ')??(b.type==='table'?[...b.columns,...b.rows.flat()].join(' '):'')).join('\n');const links=[...html.matchAll(/<a href="([^"]+)">([\s\S]*?)<\/a>/g)].map(m=>({href:m[1],anchor:m[2].replace(/<[^>]+>/g,'')}));
   assert.ok(links.length>=e.baseline_body_links.length+2,e.path+' keeps the September links');
   for(const a of [...e.baseline_body_links,...e.added_links]){const key=e.path+'|'+a.href+'|'+a.anchor;const anchor=revisedAnchor.get(key)??a.anchor;const href=revisedHref.get(key)??a.href;assert.ok(links.some(l=>l.href===href&&l.anchor===anchor),e.path+' '+anchor);}
   for(const a of e.added_links){
    const declared=[...e.baseline_body_links,...e.added_links].filter(x=>x.href===a.href).length;
-   assert.equal(links.filter(l=>l.href===a.href).length,declared,e.path+' new target unique');
+   const extra=extraSameHref.get(e.path+'|'+a.href)??0;
+   assert.equal(links.filter(l=>l.href===a.href).length,declared+extra,e.path+' new target unique');
   }
  }
 });
