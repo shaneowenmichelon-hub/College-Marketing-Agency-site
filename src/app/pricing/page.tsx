@@ -55,6 +55,39 @@ const steps = [
   },
 ];
 
+const scopingGuides = [
+  {
+    href: "/insights/college-brand-ambassador-program",
+    anchor: "ambassador programs for college students",
+    note: "The guide covers campus brand ambassador programs, recruiting, training, and reps.",
+  },
+  {
+    href: "/insights/switching-campus-marketing-agencies",
+    anchor: "agency transition process",
+    note: "The guide covers timelines, handoffs, and campus continuity when moving agencies.",
+  },
+  {
+    href: "/insights/student-influencer-marketing",
+    anchor: "student influencer marketing",
+    note: "The guide covers pairing campus creators with seeding and deliverables.",
+  },
+  {
+    href: "/insights/college-marketing-campaigns",
+    anchor: "college advertising campaign management",
+    note: "The guide covers channel mix, pacing, and reporting across multi-school launches.",
+  },
+  {
+    href: "/insights/college-campus-advertising",
+    anchor: "college campus advertising",
+    note: "The guide covers physical, digital, and venue-based placements on campus.",
+  },
+  {
+    href: "/insights/college-sports-marketing-agency",
+    anchor: "college football marketing",
+    note: "The guide covers tailgate, game-day, and venue-adjacent activation options.",
+  },
+];
+
 export default function PricingPage() {
   const faqs = pricingFaqs();
   const rows = pricingRows();
@@ -124,7 +157,40 @@ export default function PricingPage() {
         </div>
       </Section>
 
-      <Section id="faq" tone="light" className="scroll-mt-24">
+      <Section tone="light">
+        <SectionHeading
+          eyebrow="Guides"
+          title="Scoping guides by program."
+          intro="These program guides cover execution details before you request a custom quote. Use them to define scope for each channel and review completed campus activations for reference."
+        />
+        <ul className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+          {scopingGuides.map((guide) => (
+            <li key={guide.href}>
+              <article className="flex h-full flex-col rounded-[4px] border-2 border-ink bg-white p-6 shadow-[4px_4px_0_var(--ink)]">
+                <p className="text-sm font-semibold">
+                  <Link href={guide.href} className="font-semibold text-accent">
+                    {guide.anchor}
+                  </Link>
+                </p>
+                <p className="mt-3 text-base leading-relaxed text-[color:var(--muted-on-light)]">{guide.note}</p>
+              </article>
+            </li>
+          ))}
+        </ul>
+        <p className="mt-8 max-w-3xl text-base leading-relaxed text-[color:var(--muted-on-light)]">
+          Completed campus activations are written up in the{" "}
+          <Link href="/work/night-school-tour-fall-2026-nutrl-beatbox" className="font-semibold text-accent">
+            Night School Tour Fall 2026 case study
+          </Link>{" "}
+          and the{" "}
+          <Link href="/work/beatbox-austin-takeover-camp-on-west" className="font-semibold text-accent">
+            BeatBox Austin takeover case study
+          </Link>
+          .
+        </p>
+      </Section>
+
+      <Section id="faq" tone="muted" className="scroll-mt-24">
         <SectionHeading
           eyebrow="FAQ"
           title="Questions brands ask about pricing."
