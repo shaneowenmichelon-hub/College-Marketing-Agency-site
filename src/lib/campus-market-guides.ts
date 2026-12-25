@@ -70,7 +70,7 @@ const SPORTS_LINK: CityBuyerGuideLink = {
 const GREEK_LINK: CityBuyerGuideLink = {
   href: "/insights/greek-life-marketing-agency",
   anchor: "sorority PR and Greek life programs",
-  note: "Brand partnerships across fraternity and sorority communities.",
+  note: "Brand partnerships across sorority communities.",
 };
 
 const EVENT_LINK: CityBuyerGuideLink = {

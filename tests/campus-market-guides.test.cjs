@@ -151,6 +151,7 @@ test("city pages render buyer-scope copy and owner-guide links", async () => {
     assert.equal(helperCopy.includes("$"), false, `${slug} helper price`);
     assert.equal(BANNED.test(helperCopy), false, `${slug} helper banned`);
     assert.equal(/beatbox/i.test(helperCopy), false, slug);
+    assert.equal(/fraternit/i.test(helperCopy), false, `${slug} helper fraternity copy`);
 
     for (const link of guides.links) {
       assert.equal(routeExists(link.href), true, link.href);
@@ -193,8 +194,13 @@ test("city pages render buyer-scope copy and owner-guide links", async () => {
     assert.equal(/\d/.test(newCopy), false, slug);
     assert.equal(newCopy.includes("$"), false, slug);
     assert.equal(BANNED.test(newCopy), false, `${slug} new copy banned`);
+    assert.equal(/fraternit/i.test(newCopy), false, `${slug} rendered guide copy`);
     assert.equal(visible.includes(guides.heading), true, slug);
     assert.equal(visible.includes(guides.linksHeading), true, slug);
+    if (guides.links.some((link) => link.href === "/insights/greek-life-marketing-agency")) {
+      assert.equal(/fraternit/i.test(visible), false, `${slug} rendered greek copy`);
+      assert.ok(visible.includes("Brand partnerships across sorority communities."), slug);
+    }
     if (slug === "austin" || slug === "dallas") {
       assert.equal(/Night School/i.test(visible), false, slug);
     }
