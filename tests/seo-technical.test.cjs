@@ -477,13 +477,13 @@ test("page-one CTR snippets name the brand buyer and move lastmod", () => {
 
   const nutrl = getCaseStudy("nutrl-night-school-tour-product-placement");
   assert.equal(nutrl.date, "2026-08-02");
-  assert.equal(nutrl.dateModified, "2026-11-10");
+  assert.equal(nutrl.dateModified, "2026-12-24");
   assert.equal(nutrl.metaTitle, "NÜTRL Product Placement for Brands");
   assert.equal(
     nutrl.metaDescription,
     "Brands hire Collegiate Agency for product placement. NÜTRL was presenting sponsor of the Night School Tour: 425 cases and roughly 5M social insights.",
   );
-  assert.equal(nutrl.headline, "How NÜTRL turned Night School Tour sponsorship into 425 cases and 5M social insights");
+  assert.equal(nutrl.headline, "NÜTRL Night School Tour: 425 cases, 5M social insights");
   const nutrlTitle = resolveDocumentTitle(nutrl.metaTitle).text;
   assert.equal(nutrlTitle, "NÜTRL Product Placement for Brands | Collegiate Agency");
   assert.ok(nutrlTitle.length <= TITLE_LIMIT, `${nutrlTitle} (${nutrlTitle.length})`);
@@ -510,7 +510,7 @@ test("page-one CTR snippets name the brand buyer and move lastmod", () => {
   assert.match(workPage, /caseStudyDescription\(c\)/);
   const sos = getCaseStudy("sos-consultants-nola-campus-leasing-ambassadors");
   assert.equal(sos.date, "2026-08-03");
-  assert.equal(sos.dateModified, "2026-11-18");
+  assert.equal(sos.dateModified, "2026-12-24");
   assert.equal(sos.metaTitle, undefined);
 
   const { default: sitemap } = loadTs("lib/sitemap.ts");
@@ -530,11 +530,11 @@ test("page-one CTR snippets name the brand buyer and move lastmod", () => {
   assert.equal(byLoc.get("https://collegiateagency.com/about").lastModified.toISOString(), `${STATIC_ROUTE_UPDATED["/about"]}T00:00:00.000Z`);
   assert.equal(
     byLoc.get("https://collegiateagency.com/work/nutrl-night-school-tour-product-placement").lastModified.toISOString(),
-    "2026-11-10T00:00:00.000Z",
+    "2026-12-24T00:00:00.000Z",
   );
   assert.equal(
     byLoc.get("https://collegiateagency.com/work/sos-consultants-nola-campus-leasing-ambassadors").lastModified.toISOString(),
-    "2026-11-18T00:00:00.000Z",
+    "2026-12-24T00:00:00.000Z",
   );
   const { STATIC_ROUTE_UPDATED: routeUpdated } = loadTs("lib/route-updated.ts");
   assert.equal(byLoc.get("https://collegiateagency.com/insights").lastModified.toISOString(), "2026-12-25T00:00:00.000Z");
@@ -645,11 +645,11 @@ test("sitemap uses real dates and omits samples and duplicate insight URLs", () 
   assert.equal(byLoc.get("https://collegiateagency.com").lastModified.toISOString(), `${homeUpdated["/"]}T00:00:00.000Z`);
   assert.equal(
     byLoc.get("https://collegiateagency.com/work/sos-consultants-nola-campus-leasing-ambassadors").lastModified.toISOString(),
-    "2026-11-18T00:00:00.000Z",
+    "2026-12-24T00:00:00.000Z",
   );
   assert.equal(
     byLoc.get("https://collegiateagency.com/work/nutrl-night-school-tour-product-placement").lastModified.toISOString(),
-    "2026-11-10T00:00:00.000Z",
+    "2026-12-24T00:00:00.000Z",
   );
 
   const stamps = new Set(urls.map((entry) => entry.lastModified.toISOString()));
