@@ -1,9 +1,9 @@
 {
-  "keyword": "college marketing for pet brands",
-  "next_run_at": "2026-12-27T03:10:15-06:00",
+  "keyword": "college marketing for moving and storage brands",
+  "next_run_at": "2026-12-28T22:50:42-06:00",
   "photo_supply": {
     "chosen": 3,
-    "detail": "3 owned photos are free under a 4-article rotation (low-photo-supply warning). Publishing continues. Hero /images/blog/nutrl-toast-tent-activation.jpg.",
+    "detail": "3 owned photos are free under a 4-article rotation (low-photo-supply warning). Publishing continues. Hero /images/blog/beatbox-attendees-venue-pair.jpg.",
     "eligible": 3,
     "owned": 15,
     "warning": true,
@@ -11,10 +11,10 @@
   },
   "reason": "low-photo-supply",
   "retry_at": null,
-  "run_no": 72,
-  "schedule_repair": "Run 72 advanced the clock 36 hours plus 1672 seconds from the live check so a resumed routine does not burst a second article.",
+  "run_no": 73,
+  "schedule_repair": "Run 73 advanced the clock 36 hours plus 902 seconds from the live check so a resumed routine does not burst a second article.",
   "skipped_keywords": [],
-  "slug": "college-marketing-for-pet-brands",
+  "slug": "college-marketing-for-moving-and-storage-brands",
   "status": "published",
-  "updated_at": "2026-12-25T14:42:23-06:00"
+  "updated_at": "2026-12-27T10:35:40-06:00"
 }

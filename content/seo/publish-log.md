@@ -76,4 +76,4 @@
 | 70 | 2026-12-22 | pending live check | college-marketing-for-insurance-brands | college marketing for insurance brands | 1680 | prepared; live receipt in publisher state |
 | 71 | 2026-12-24 | 02:50 CST | college-marketing-for-saas-brands | college marketing for saas brands | 1640 | published; live receipt in publisher state |
 | 72 | 2026-12-25 | 14:42 CST | college-marketing-for-pet-brands | college marketing for pet brands | 1684 | published; live receipt in publisher state |
-| 73 | 2026-12-27 | pending live check | college-marketing-for-moving-and-storage-brands | college marketing for moving and storage brands | 1627 | prepared; live receipt in publisher state |
+| 73 | 2026-12-27 | 10:35 CST | college-marketing-for-moving-and-storage-brands | college marketing for moving and storage brands | 1627 | published; live receipt in publisher state |

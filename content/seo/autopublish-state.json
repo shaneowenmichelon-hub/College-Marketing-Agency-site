@@ -1,19 +1,19 @@
 {
   "last_success": {
-    "primary_keyword": "college marketing for pet brands",
-    "run_no": 72,
-    "slug": "college-marketing-for-pet-brands",
-    "url": "https://collegiateagency.com/insights/college-marketing-for-pet-brands",
-    "word_count": 1684,
-    "verified_at": "2026-12-25T14:42:23-06:00",
-    "note": "Run 72 college marketing for pet brands guide. verified_at is the live check. The clock advanced 36 hours plus 1672 seconds from that check so a resumed routine does not burst a second article."
+    "primary_keyword": "college marketing for moving and storage brands",
+    "run_no": 73,
+    "slug": "college-marketing-for-moving-and-storage-brands",
+    "url": "https://collegiateagency.com/insights/college-marketing-for-moving-and-storage-brands",
+    "word_count": 1627,
+    "verified_at": "2026-12-27T10:35:40-06:00",
+    "note": "Run 73 college marketing for moving and storage brands guide. verified_at is the live check. The clock advanced 36 hours plus 902 seconds from that check so a resumed routine does not burst a second article."
   },
-  "next_run_at": "2026-12-27T03:10:15-06:00",
+  "next_run_at": "2026-12-28T22:50:42-06:00",
   "retry_at": null,
   "retry_count": 0,
   "retry_run_no": null,
-  "schedule_anchor": "2026-12-25T14:42:23-06:00",
-  "schedule_jitter_seconds": 1672,
+  "schedule_anchor": "2026-12-27T10:35:40-06:00",
+  "schedule_jitter_seconds": 902,
   "schedule_policy": "36 elapsed hours + uniform integer 0..1800 seconds; first watchdog tick at/after eligibility",
-  "schedule_repair": "Run 72 advanced the clock 36 hours plus 1672 seconds from the live check so a resumed routine does not burst a second article."
+  "schedule_repair": "Run 73 advanced the clock 36 hours plus 902 seconds from the live check so a resumed routine does not burst a second article."
 }
