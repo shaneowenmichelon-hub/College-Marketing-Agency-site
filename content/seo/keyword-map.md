@@ -1,6 +1,6 @@
 # SEO Keyword Map
 
-Last updated: 2026-12-25
+Last updated: 2026-12-27
 
 Method: refreshed for brand-buyer inbound after reviewing the live `/insights/` sitemap, local MDX articles, the autopublisher state, and public search results for campus marketing, experiential, activation, sampling, and college agency queries on 2026-10-08. Search volume and numeric difficulty tools were not available in this environment, so volume is omitted and difficulty is qualitative marked ESTIMATE. Competing URLs are observed public search results where parseable. Competing URLs are not endorsed sources.
 
@@ -109,6 +109,37 @@ Method: refreshed for brand-buyer inbound after reviewing the live `/insights/` 
 - 2026-12-22 - `college marketing for insurance brands` - `/insights/college-marketing-for-insurance-brands`
 - 2026-12-24 - `college marketing for saas brands` - `/insights/college-marketing-for-saas-brands`
 - 2026-12-25 - `college marketing for pet brands` - `/insights/college-marketing-for-pet-brands`
+- 2026-12-27 - `college marketing for moving and storage brands` - `/insights/college-marketing-for-moving-and-storage-brands`
+
+## Run 73 research note (2026-12-27)
+
+Primary chosen: `college marketing for moving and storage brands`.
+
+The term is outside the 60-day lockout, not on the reserved pillar list, and not already an article. It was not in `content/blog`, `publish-log.md`, or `keyword-queue.json` before this run. The remaining unmatched items in `keyword-queue.json` overlap existing clusters: `welcome week brand activation` overlaps back-to-school, `campus ambassador program management` overlaps the ambassador cluster, `student organization sponsorship for brands` overlaps sponsorship and Greek life, and `campus ugc program` overlaps the creator cluster. A local check on 2026-12-27 found 0 hits for `self-storage` in `content/blog/`, and 0 hits for `moving` or `move-out` in the retail and housing MDX files. The slug matches the keyword and does not contain `agency`, which keeps `beatbox-premiere-step-and-repeat.jpg` legal. The title is `College Marketing for Moving and Storage Brands: Move-Out, Permits, and Codes`. The closest existing title, `College Marketing for Automotive Brands: Lots, Displays, and Codes`, scores 0.727 on a sequence match, under the 0.88 duplicate-title threshold. This page stays on moving, move-out, summer and year-round storage, shipping-to-school, and portable container brands. It links `/insights/student-housing-marketing-agency` for lease-up and `/insights/college-marketing-for-retail-brands` for dorm-SKU sales instead of restating those pages. No hard conflict, so the runner-ups were not substituted. Difficulty is ESTIMATE. No numeric keyword volume tool was available.
+
+The money-page link uses the anchor `student marketing agency`. Run 72 used `college marketing agency`. Run 71 used `college digital marketing agency`. Run 70 used `college advertising agency`. Run 69 used `student marketing agency`. The phrase `campus marketing agency` is not used as a link anchor. The ambassador-hiring link uses `college brand ambassador agency` and points at `/services/brand-ambassadors`.
+
+The article follows the Dec 18 pricing gates. Event sponsorship is written as `$1,000 to $150,000`. Ambassador programs and product placement are custom quotes. Scoping links go to `/pricing`. The retired ambassador, chapter, campus, UGC, and activation fees are not written. The article does not name the retired trip brand, and it does not name an artist.
+
+The article does not copy competitor performance figures. The Polymarket Night School promo-code case study was opened on 2026-12-27 and linked. Polymarket is a prediction-market partner, not a moving or storage brand. The only figures in the article from that page are: through Oct 8, 2026, the five codes delivered 449 new Polymarket accounts; 336 of them (75%) placed at least one trade, for 4,911 trades in total. Funnel: 449 signed up (100%), 379 completed identity verification (84%), 345 made a deposit (77%), 336 placed at least one trade (75%).
+
+Dated pages opened 2026-12-27 and cited:
+
+- Stanford R&DE, "Preparing to Move Out," live page last modified December 21, 2026 (https://rde.stanford.edu/studenthousing/preparing-to-move-out). The assignment packet named a December 19, 2026 update; the live Last-Modified header on 2026-12-27 was December 21, 2026, so the article cites the live date.
+- University of Pittsburgh Logistics, "Store@Pitt," published March 20, 2026 (https://www.logistics.pitt.edu/storepitt/).
+- University of Florida, "4.006 Commercial Activity; Selling of Merchandise, Activities Involving Off-Campus Vendors," amended December 4, 2020 (https://policy.ufl.edu/regulation/4-006/).
+- Federal Trade Commission, "Guides Concerning the Use of Endorsements and Testimonials in Advertising," Federal Register Vol. 88, No. 142, July 26, 2023 (https://www.govinfo.gov/content/pkg/FR-2023-07-26/html/2023-14795.htm).
+- Collegiate Agency, "Polymarket at Night School shows: 449 new accounts from five promo codes," dated December 13, 2026 (https://collegiateagency.com/work/polymarket-night-school-promo-codes).
+
+Runner-ups, not locked:
+
+- `college marketing for eyewear brands`. Zero overlap on site (optical/Rx/custom sunglasses), narrower peak timing than Spring 2027 move-out storage. Not chosen.
+- `college marketing for credit unions`. Zero exact phrase hits, strong campus branch/orientation demand, but overlaps `/insights/college-marketing-for-fintech-brands`, which already covers banking and Regulation Z 1026.57. Not chosen.
+- `college marketing for mattress brands`. Zero hits in `content/blog/`, but overlaps dorm move-in positioning in `/insights/college-marketing-for-retail-brands` and `/insights/back-to-school-campus-activation`. Not chosen.
+- `college marketing for supplement brands`. Active campus sampling spend, but overlaps `/insights/college-marketing-for-fitness-brands` and `/insights/college-marketing-for-cpg-brands`. Not chosen.
+- `college marketing for ticketing brands`. Strong promo-code fit, but overlaps `/insights/college-nightlife-marketing` and `/insights/college-festival-sponsorship`. Not chosen.
+
+Photo supply: 3 owned photos were free under the 4-article window (`beatbox-attendees-venue-pair.jpg`, `nutrl-koozies-sunglasses-giveaway.jpg`, `beatbox-premiere-step-and-repeat.jpg`). That is a low-photo-supply warning. The run still publishes. Hero is two guests holding BEATBOX cartons at a venue (crowd/product). Inline frames are NUTRL koozies and sunglasses on a cart (setup, no people) and two guests at a film premiere step-and-repeat (crowd/product). The previous article's hero, `nutrl-toast-tent-activation.jpg`, was not reused. The slug does not contain `agency`, so the premiere frame is allowed.
 
 ## Run 72 research note (2026-12-25)
 
