@@ -22,7 +22,7 @@ Existing case-study links stay: `/work/polymarket-night-school-promo-codes`, `/w
 
 ### What stayed the same
 
-No new article. No new statistic, client, result, review, or price. Inquiry stays the form. Sitemap lastmod for `/work` stays `2026-12-18` because open pull requests already change `src/lib/route-updated.ts`. `content/seo/publish-log.md`, `content/seo/autopublish-state.json`, `content/seo/keyword-map.md`, and `scripts/collegiate_seo_autopublish.py` were not edited.
+No new article. No new statistic, client, result, review, or price. Inquiry stays the form. Sitemap lastmod for `/work` is `2026-12-28`, matching the commit date of `src/app/work/page.tsx`. Open pull requests also edit `src/lib/route-updated.ts`, including one that sets `/work` to `2026-12-24`, so that date line may need a merge resolution. `content/seo/publish-log.md`, `content/seo/autopublish-state.json`, `content/seo/keyword-map.md`, and `scripts/collegiate_seo_autopublish.py` were not edited.
 
 ## 2026-12-21 — Ranking-drop internal links for student marketing agency, student influencer marketing, college ad agency, college marketing company, and campus influencers (9 AM ET run)
 
