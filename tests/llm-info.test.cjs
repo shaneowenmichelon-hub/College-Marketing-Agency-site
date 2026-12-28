@@ -138,7 +138,7 @@ test("llm-info pricing matches site.config and the route renders without a phone
   assert.equal(byLoc.get(loc).lastModified.toISOString(), `${STATIC_ROUTE_UPDATED[LLM_INFO_PATH]}T00:00:00.000Z`);
 
   const money = fs.readFileSync(path.join(__dirname, "../content/blog/college-marketing-agency.mdx"), "utf8");
-  assert.match(money, /^dateModified: 2026-12-16$/m);
+  assert.match(money, /^dateModified: 2026-12-21$/m);
   assert.equal(money.includes(LLM_INFO_FOR), true);
   assert.equal(money.includes(LLM_INFO_NOT_FOR), true);
   assert.equal(money.includes('title: College Marketing Agency: How to Choose One'), true);
