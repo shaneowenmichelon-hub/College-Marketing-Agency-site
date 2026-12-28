@@ -1,6 +1,6 @@
 # SEO Keyword Map
 
-Last updated: 2026-12-27
+Last updated: 2026-12-28
 
 Method: refreshed for brand-buyer inbound after reviewing the live `/insights/` sitemap, local MDX articles, the autopublisher state, and public search results for campus marketing, experiential, activation, sampling, and college agency queries on 2026-10-08. Search volume and numeric difficulty tools were not available in this environment, so volume is omitted and difficulty is qualitative marked ESTIMATE. Competing URLs are observed public search results where parseable. Competing URLs are not endorsed sources.
 
@@ -110,6 +110,41 @@ Method: refreshed for brand-buyer inbound after reviewing the live `/insights/` 
 - 2026-12-24 - `college marketing for saas brands` - `/insights/college-marketing-for-saas-brands`
 - 2026-12-25 - `college marketing for pet brands` - `/insights/college-marketing-for-pet-brands`
 - 2026-12-27 - `college marketing for moving and storage brands` - `/insights/college-marketing-for-moving-and-storage-brands`
+- 2026-12-28 - `college marketing for rideshare brands` - `/insights/college-marketing-for-rideshare-brands`
+
+## Run 74 research note (2026-12-28)
+
+Primary chosen: `college marketing for rideshare brands`.
+
+The term is outside the 60-day lockout, not on the reserved pillar list, and not already an article. It was not in `content/blog`, `publish-log.md`, or `keyword-queue.json` before this run. The remaining unmatched items in `keyword-queue.json` overlap existing clusters: `welcome week brand activation` overlaps back-to-school, `campus ambassador program management` overlaps the ambassador cluster, `student organization sponsorship for brands` overlaps sponsorship and Greek life, and `campus ugc program` overlaps the creator cluster. A local check on 2026-12-28 found 0 hits for rideshare, ride-hailing, Uber, Lyft, RideAlong, or Rydify in the micromobility, app, travel, and nightlife MDX files. The slug matches the keyword and does not contain `agency`. The title is `College Marketing for Rideshare Brands: Pickup Zones, Codes, and Campus Rides`. The closest existing title, `College Marketing for Fintech Brands: Claims, Codes, and Counsel`, scores 0.752 on a sequence match, under the 0.88 duplicate-title threshold. This page stays on ride-hailing apps, university ride programs, and student carpool or ride apps. It links `/insights/college-marketing-for-micromobility-brands` for scooters and e-bikes, `/insights/college-app-marketing-agency` for an install with no ride on the ground, `/insights/college-marketing-for-travel-brands` for a flight or hotel stay, and `/insights/college-nightlife-marketing` for a 21+ bar night. No hard conflict, so the runner-ups were not substituted. Difficulty is ESTIMATE. No numeric keyword volume tool was available.
+
+The money-page link uses the anchor `college advertising agency`. Run 73 used `student marketing agency`. Run 72 used `college marketing agency`. Run 71 used `college digital marketing agency`. Run 70 used `college advertising agency`. The phrase `campus marketing agency` links to `/services`. The ambassador-hiring link uses `college brand ambassador agency` and points at `/services/brand-ambassadors`.
+
+The article follows the Dec 18 pricing gates. Event sponsorship is written as `$1,000 to $150,000`. Ambassador programs and product placement are custom quotes. Scoping links go to `/pricing`. The retired ambassador, chapter, campus, UGC, and activation fees are not written. The article does not name the retired trip brand, and it does not name an artist.
+
+The article does not copy competitor performance figures. The Polymarket Night School promo-code case study was opened on 2026-12-28 and linked. Polymarket is a prediction-market partner, not a rideshare brand. The only figures in the article from that page are: through Oct 8, 2026, the five codes delivered 449 new Polymarket accounts; 336 of them (75%) placed at least one trade, for 4,911 trades in total. Funnel: 449 signed up (100%), 379 completed identity verification (84%), 345 made a deposit (77%), 336 placed at least one trade (75%).
+
+Dated pages opened 2026-12-28 and cited:
+
+- Uber, "Introducing HoosierShare, Indiana University's program with Uber," April 14, 2026 (https://www.uber.com/us/en/blog/introducing-hoosier-share/). The live title includes a banned adjective, so the article uses the shorter name.
+- Indiana University, "IU Bloomington and Uber partner on first campuswide shared ride program," IU Today, April 14, 2026 (https://today.iu.edu/iub/live/news/49878-iu-bloomington-and-uber-partner-on-first).
+- University of Michigan Logistics, Transportation and Parking, "Lyft Late Night Program for Students," July 1, 2025 (https://ltp.umich.edu/2025/07/01/lyft-late-night-program-for-students/). The dollar discount was not copied.
+- RideAlong, "Terms of Service," last updated October 14, 2025 (https://ridealongapp.com/terms).
+- Shashank Jagannatham, "Why Campus Ride-Sharing Remains Broken," Medium, September 9, 2025 (https://medium.com/@jagannathamshashank/why-campus-ride-sharing-remains-broken-5f056ee084a6).
+- University of Florida, "4.006 Commercial Activity; Selling of Merchandise, Activities Involving Off-Campus Vendors," amended December 4, 2020 (https://policy.ufl.edu/regulation/4-006/).
+- Federal Trade Commission, "Guides Concerning the Use of Endorsements and Testimonials in Advertising," Federal Register, July 26, 2023 (https://www.govinfo.gov/content/pkg/FR-2023-07-26/html/2023-14795.htm).
+- Collegiate Agency, "Polymarket at Night School shows: 449 new accounts from five promo codes," dated December 13, 2026 (https://collegiateagency.com/work/polymarket-night-school-promo-codes).
+
+Opened the same day and not cited: Refuel Agency's Lyft college case study (no publication date; performance figures not copied), Uber One for Students (no publication date; membership price not copied), Lyft Business higher-education page (no publication date), Ohio State Lyft Ride Smart (no publication date), RideAlong homepage (no publication date), and IU Ride HoosierShare (no publication date). AI-answer proxies opened the same day: REVERB, "Top Higher Education Marketing Agencies In 2027," last updated November 22, 2026; flytedesk, "The top college marketing agencies and platforms of 2026," November 12, 2026; Fizz, "Best Campus Marketing Agencies and Platforms (2026): How to Choose," November 19, 2026, updated December 11, 2026. Those listicles are not rideshare buyer guides.
+
+Runner-ups, not locked:
+
+- `college marketing for eyewear brands`. Thin demand, and it overlaps the fashion guide. Not chosen.
+- `college marketing for AI brands`. Overlaps the app and edtech guides. Not chosen.
+- `college marketing for music brands`. Overlaps festival sponsorship. Not chosen.
+- `college marketing for food delivery brands`. Overlaps the restaurant guide. Not chosen.
+
+Photo supply: 3 owned photos were free under the 4-article window (`dazed-branded-hats-activation.jpg`, `nutrl-attendees-sponsored-show.jpg`, `nutrl-crowd-campus-event.jpg`). That is a low-photo-supply warning. The run still publishes. Hero is two guests holding NUTRL cans at a sponsored campus show (crowd/product). Inline frames are guests wearing Dazed hats (crowd) and two guests with a NUTRL can in a campus-event crowd (crowd/product). No setup frame remained outside the window. The previous article's hero, `beatbox-attendees-venue-pair.jpg`, was not reused. The slug does not contain `agency`.
 
 ## Run 73 research note (2026-12-27)
 
