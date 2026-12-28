@@ -36,7 +36,7 @@ function BrandsPanel({
         {brands.intro}
       </p>
       <p className="mt-4 text-sm font-semibold">
-        <Link href="/pricing" className="text-accent">
+        <Link href="/pricing" className="inline-flex min-h-11 items-center text-accent">
           Events run $1,000 to $150,000. Everything else is a custom quote.
         </Link>
       </p>
@@ -147,13 +147,13 @@ export default function ServicesPage() {
         <div className="mt-10">
           <Link
             href="/build-a-campaign"
-            className="group mx-auto flex w-full max-w-md items-center justify-between gap-4 rounded-[4px] border-2 border-ink bg-[color:var(--accent-2)] px-5 py-4 shadow-[5px_5px_0_var(--ink)] transition-all hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-[7px_7px_0_var(--ink)]"
+            className="group mx-auto flex min-h-12 w-full max-w-md items-center justify-between gap-4 rounded-[4px] bg-accent px-5 py-4 text-white"
           >
             <span className="flex items-center gap-2">
-              <Sparkles className="h-5 w-5 text-ink" />
-              <span className="font-display text-base font-bold text-ink sm:text-lg">Build a Campaign</span>
+              <Sparkles className="h-5 w-5 text-white" />
+              <span className="font-display text-base font-bold sm:text-lg">Build a Campaign</span>
             </span>
-            <span className="mono-label text-[11px] font-bold text-ink/70 transition-transform group-hover:translate-x-1">
+            <span className="text-sm font-semibold">
               Build it →
             </span>
           </Link>

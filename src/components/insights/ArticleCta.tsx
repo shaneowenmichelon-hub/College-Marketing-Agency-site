@@ -47,14 +47,14 @@ export function ArticleCtaCard({
         <Link
           href={href}
           onClick={() => trackCta(slug, position, cta.primary.href)}
-          className="brutal-press inline-flex shrink-0 items-center justify-center gap-1.5 rounded-[3px] border-2 border-ink bg-[color:var(--accent-2)] px-5 py-2.5 text-sm font-bold text-ink shadow-[4px_4px_0_var(--ink)]"
+          className="inline-flex min-h-11 shrink-0 items-center justify-center gap-1.5 rounded-[4px] bg-[color:var(--accent-2)] px-5 text-sm font-semibold text-ink"
         >
           {cta.primary.label} <ArrowRight className="h-4 w-4" />
         </Link>
         <Link
           href={cta.secondary.href}
           onClick={() => trackCta(slug, position, cta.secondary.href)}
-          className="inline-flex shrink-0 items-center gap-1.5 text-sm font-bold text-white underline decoration-2 underline-offset-4"
+          className="inline-flex min-h-11 shrink-0 items-center gap-1.5 text-sm font-semibold text-white underline decoration-2 underline-offset-4"
         >
           {cta.secondary.label}
         </Link>

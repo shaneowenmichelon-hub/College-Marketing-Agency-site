@@ -35,18 +35,18 @@ export function ArticleTable({ block, className }: { block: ArticleTableBlock; c
       <TableScroller label={caption ?? "Data table"}>
         <table className="w-full border-collapse bg-white text-left text-sm">
           {caption && (
-            <caption className="mono-label border-b-2 border-ink bg-[color:var(--accent-2)] px-4 py-2.5 text-left text-[11px] font-bold text-ink">
+            <caption className="border-b border-[color:var(--border-on-light)] bg-surface-muted px-4 py-2.5 text-left text-sm font-semibold text-ink">
               {caption}
             </caption>
           )}
           <thead>
-            <tr className="border-b-2 border-ink bg-ink">
+            <tr className="border-b border-[color:var(--border-on-light)] bg-ink">
               {columns.map((col, i) => (
                 <th
                   key={i}
                   scope="col"
                   className={cn(
-                    "mono-label whitespace-nowrap px-4 py-3 text-[11px] font-bold text-[color:var(--accent-2)]",
+                    "whitespace-nowrap px-4 py-3 text-sm font-semibold text-white",
                     alignClass(i),
                   )}
                   dangerouslySetInnerHTML={{ __html: col }}

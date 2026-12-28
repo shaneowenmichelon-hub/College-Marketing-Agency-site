@@ -3,41 +3,36 @@
 @tailwind utilities;
 
 :root {
-  /* ── Color tokens — Elevated Brutalism × Dopamine. Single palette source. ──
-     Token NAMES are unchanged so existing components re-theme automatically;
-     only the values evolve. Dopamine accents live on fills/large blocks, never
-     on small body text (which stays ink/white for AA contrast). */
+  /* Ink + off-white neutrals, one blue for actions, lime used sparingly. */
   --ink: #0b0b0f;
   --surface: #ffffff;
-  --surface-muted: #f4f4f6;
+  --surface-muted: #f6f5f2;
 
-  --accent: #2f5bff; /* electric blue — primary action */
-  --accent-2: #c6ff3d; /* acid lime — highlights/badges */
-  --magenta: #ff3d9a; /* hot magenta */
-  --orange: #ff6a2b; /* punchy orange */
+  --accent: #2f5bff;
+  --accent-2: #c6ff3d;
+  --magenta: #ff3d9a;
+  --orange: #ff6a2b;
 
   --text-on-light: #0b0b0f;
   --text-on-dark: #ffffff;
   --muted-on-light: #4a4a52;
-  --muted-on-dark: #a6a6b3;
+  --muted-on-dark: #c4c4ce;
 
-  /* Brutalist hard borders + stamped offset shadows. */
-  --border-on-light: #0b0b0f;
-  --border-on-dark: rgba(255, 255, 255, 0.85);
-  --radius: 3px;
-  --shadow-stamp: 6px 6px 0 var(--ink);
-  --shadow-stamp-sm: 4px 4px 0 var(--ink);
-  --shadow-stamp-accent: 6px 6px 0 var(--accent);
+  --border-on-light: #e4e2dc;
+  --border-on-dark: rgba(255, 255, 255, 0.16);
+  --radius: 4px;
+  --shadow-stamp: none;
+  --shadow-stamp-sm: none;
+  --shadow-stamp-accent: none;
+  --header-h: 4rem;
 }
 
 @layer base {
   html {
     max-width: 100%;
     overflow-x: clip;
-    /* NOTE: no `scroll-behavior: smooth` here — it makes the App Router's
-       scroll reset animate from the previous page's position, which strands you
-       at the bottom of a shorter page (e.g. opening an article from far down the
-       home page). Smooth in-page anchor scrolling is handled per-click instead. */
+    scroll-padding-top: calc(var(--header-h) + env(safe-area-inset-top, 0px) + 0.75rem);
+    scroll-padding-bottom: calc(5.5rem + env(safe-area-inset-bottom, 0px));
   }
 
   @media (prefers-reduced-motion: reduce) {
@@ -59,6 +54,8 @@
     font-family: var(--font-body), system-ui, sans-serif;
     -webkit-font-smoothing: antialiased;
     text-rendering: optimizeLegibility;
+    padding-left: env(safe-area-inset-left, 0px);
+    padding-right: env(safe-area-inset-right, 0px);
   }
 
   h1,
@@ -67,17 +64,22 @@
   h4 {
     font-family: var(--font-display), system-ui, sans-serif;
     letter-spacing: -0.03em;
-    line-height: 0.98;
+    line-height: 1.05;
   }
 
-  /* Tailwind preflight paints placeholders gray-400, which fails AA on white. */
+  /* 16px minimum stops iOS Safari from zooming the page on focus. */
+  input,
+  select,
+  textarea {
+    font-size: 16px;
+  }
+
   input::placeholder,
   textarea::placeholder {
     color: var(--muted-on-light);
     opacity: 1;
   }
 
-  /* Visible focus for keyboard users. */
   :focus-visible {
     outline: 3px solid var(--accent);
     outline-offset: 2px;
@@ -86,156 +88,70 @@
 }
 
 @layer components {
-  /* Subtle grain/noise overlay for dark bands. */
   .grain::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    pointer-events: none;
-    opacity: 0.35;
-    mix-blend-mode: soft-light;
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140' viewBox='0 0 140 140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='0.5'/%3E%3C/svg%3E");
+    content: none;
   }
 
-  /* Flat dopamine glow for dark hero/CTA bands (no purple→magenta gradient). */
   .mesh {
-    background-image:
-      radial-gradient(48% 50% at 12% 8%, rgba(47, 91, 255, 0.5) 0%, transparent 62%),
-      radial-gradient(40% 44% at 88% 12%, rgba(198, 255, 61, 0.14) 0%, transparent 58%),
-      radial-gradient(46% 52% at 82% 86%, rgba(255, 61, 154, 0.28) 0%, transparent 62%);
+    background-image: none;
   }
 
   .text-balance {
     text-wrap: balance;
   }
 
-  /* Monospace eyebrow/label — brutalist "code" feel. */
   .mono-label {
     font-family: var(--font-mono), ui-monospace, monospace;
-    letter-spacing: 0.12em;
+    letter-spacing: 0.08em;
     text-transform: uppercase;
   }
 
-  /* Stamped brutalist surface: hard border + offset shadow. */
-  .brutal {
-    border: 2px solid var(--ink);
-    border-radius: var(--radius);
-    box-shadow: var(--shadow-stamp);
-  }
+  .brutal,
   .brutal-sm {
-    border: 2px solid var(--ink);
+    border: 1px solid var(--border-on-light);
     border-radius: var(--radius);
-    box-shadow: var(--shadow-stamp-sm);
+    box-shadow: none;
   }
-  .brutal-hover {
-    transition:
-      transform 0.15s ease,
-      box-shadow 0.15s ease;
-  }
-  .brutal-hover:hover {
-    transform: translate(-2px, -2px);
-    box-shadow: 9px 9px 0 var(--ink);
-  }
-  .brutal-press:active {
-    transform: translate(3px, 3px);
-    box-shadow: 2px 2px 0 var(--ink);
-  }
-
-  /*
-   * Cards are links, and on a phone :hover never fires - so the stamped-shadow
-   * lift that makes them feel physical on desktop does nothing on touch and a
-   * tap reads as if it missed. This gives them the same press the buttons get.
-   */
-  .card-press {
-    transition: transform 140ms ease, box-shadow 140ms ease;
-  }
+  .brutal-hover,
+  .brutal-press:active,
+  .card-press,
   .card-press:active {
-    transform: translate(2px, 2px);
-    box-shadow: 3px 3px 0 var(--ink);
+    transition: none;
+    transform: none;
+    box-shadow: none;
   }
 
-  /* Sticker/graffiti badge. */
   .sticker {
     display: inline-flex;
     align-items: center;
     gap: 0.4rem;
-    border: 2px solid var(--ink);
+    border: 1px solid var(--border-on-light);
     border-radius: 999px;
-    box-shadow: var(--shadow-stamp-sm);
-    transform: rotate(-2deg);
+    box-shadow: none;
+    transform: none;
   }
 }
 
-/* Kinetic RGB-split glitch — applied on hover of the hero headline. */
-.glitch {
-  position: relative;
-}
 .glitch:hover::before,
 .glitch:hover::after {
-  content: attr(data-text);
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
-}
-.glitch:hover::before {
-  color: var(--magenta);
-  animation: glitch-x 0.28s steps(2) infinite;
-  clip-path: inset(0 0 55% 0);
-}
-.glitch:hover::after {
-  color: var(--accent);
-  animation: glitch-x 0.24s steps(2) infinite reverse;
-  clip-path: inset(55% 0 0 0);
-}
-@keyframes glitch-x {
-  0% { transform: translate(0, 0); }
-  50% { transform: translate(-3px, 1px); }
-  100% { transform: translate(3px, -1px); }
+  content: none;
 }
 
-/* Hero copy entrance. Transform only — opacity stays 1 so the headline can
-   paint from server HTML. The H1 itself is not animated; it is the LCP element.
-   Reduced motion clears the animation below (and via the global duration reset). */
 @media (prefers-reduced-motion: no-preference) {
   .hero-rise {
-    animation: hero-rise 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;
+    animation: hero-rise 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
   }
 }
 @keyframes hero-rise {
-  from { transform: translateY(24px); }
+  from { transform: translateY(12px); }
   to { transform: none; }
 }
 
-/* Hero coin: gentle idle DRIFT on touch devices (no cursor to drive it) — a slow
-   oscillation, never a continuous auto-spin. A tap triggers coin-flip (below). */
-@media (hover: none) and (pointer: coarse) {
-  .coin-idle {
-    animation: coin-drift 9s ease-in-out infinite;
-    transform-style: preserve-3d;
-  }
-}
-@keyframes coin-drift {
-  0%, 100% { transform: rotateX(-10deg) rotateY(-10deg); }
-  50% { transform: rotateX(-6deg) rotateY(14deg); }
-}
-/* One fast 3D spin on tap (all devices), user-initiated only. */
-.coin-flip {
-  animation: coin-flip 0.8s cubic-bezier(0.22, 1, 0.36, 1);
-  transform-style: preserve-3d;
-}
-@keyframes coin-flip {
-  from { transform: rotateX(-8deg) rotateY(0deg); }
-  to { transform: rotateX(-8deg) rotateY(360deg); }
-}
-
-/* Belt-and-suspenders: never allow horizontal scroll on any device.
-   `clip` (not `hidden`) so it doesn't break position: sticky descendants. */
 html,
 body {
   overflow-x: clip;
 }
 
-/* Tab-panel fade/slide when a panel becomes visible (services audience tabs). */
 @keyframes ch-fade-in {
   from {
     opacity: 0;
@@ -250,7 +166,6 @@ body {
   animation: ch-fade-in 0.25s ease-out;
 }
 
-/* Hero ticker: slow right-to-left scroll (two copies → seamless loop). */
 @keyframes ticker-rtl {
   from { transform: translateX(0); }
   to { transform: translateX(-50%); }
@@ -259,10 +174,6 @@ body {
   animation: ticker-rtl 26s linear infinite;
 }
 
-/* ── Animated article cover art (CSS-only, per-element SVG motion) ──
-   Every animated shape spins/floats around its own box, so we set
-   transform-box + origin on the shared helper and let each class supply the
-   keyframes. Kept subtle so covers feel alive without being distracting. */
 .art-anim { transform-box: fill-box; transform-origin: center; will-change: transform; }
 @keyframes art-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
 @keyframes art-float-lg { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-12px); } }
@@ -279,18 +190,10 @@ body {
 .art-bob     { animation: art-bob 2.8s ease-in-out infinite; }
 .art-grow    { transform-origin: bottom; animation: art-grow 3s ease-in-out infinite; }
 
-/* Marquee + all decorative motion: fully disabled under reduced motion. */
 @media (prefers-reduced-motion: reduce) {
   .marquee-track {
     animation: none !important;
   }
-  .glitch:hover::before,
-  .glitch:hover::after {
-    animation: none !important;
-    content: none !important;
-  }
-  .coin-idle,
-  .coin-flip,
   .hero-rise {
     animation: none !important;
   }
@@ -298,12 +201,6 @@ body {
   .ticker-track {
     animation: none !important;
   }
-  .card-press,
-  .card-press:active {
-    transition: none;
-    transform: none;
-  }
-
   .art-float,
   .art-float-lg,
   .art-pulse,
@@ -315,25 +212,12 @@ body {
   }
 }
 
-/* ── Event description reveal (campaign builder) ─────────────────────────────
-   Hover is not available on touch, and a description that only exists on
-   hover is simply missing for those users. So the description is inline by
-   default and only becomes a hover/focus tooltip on devices with a real
-   pointer. Same markup, same single element, two presentations.
-   Opacity rather than visibility/display, so the text stays in the
-   accessibility tree for the aria-describedby on the card. */
 .event-tip {
   display: block;
   margin-top: 0.5rem;
 }
 
 @media (hover: hover) and (pointer: fine) {
-  /* Anchored INSIDE the card, over its lower half, rather than floating
-     below it. Floating below covered the title of the card in the next grid
-     row, which read as a rendering glitch rather than a tooltip. This way the
-     reveal never touches a neighbour, the hovered card's own title stays
-     visible above it, and there is no layout shift. Inset by the 2px border
-     so it sits within the card's outline. */
   .event-tip {
     position: absolute;
     left: 2px;
@@ -352,7 +236,6 @@ body {
   }
 }
 
-/* The "hover for details" prompt is meaningless without a pointer. */
 @media (hover: none) {
   .hover-hint {
     display: none;
@@ -362,5 +245,11 @@ body {
 @media (prefers-reduced-motion: reduce) {
   .event-tip {
     transition: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-rise {
+    animation: none;
   }
 }

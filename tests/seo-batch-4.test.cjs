@@ -65,9 +65,10 @@ test("homepage contrast and name fixes are in the components Lighthouse flagged"
   assert.match(button, /magenta:[\s\S]*text-ink/);
   assert.equal(/magenta:[\s\S]*text-white/.test(button), false);
   const hero = fs.readFileSync(path.join(__dirname, "../src/components/home/Hero.tsx"), "utf8");
-  assert.match(hero, /aria-label="CA, spin the campus coin"/);
-  const stars = fs.readFileSync(path.join(__dirname, "../src/components/TestimonialMarquee.tsx"), "utf8");
-  assert.match(stars, /role="img" aria-label="5 out of 5 stars"/);
+  assert.match(hero, /Where brands meet campus culture/);
+  const quotes = fs.readFileSync(path.join(__dirname, "../src/components/TestimonialMarquee.tsx"), "utf8");
+  assert.match(quotes, /aria-label="Client testimonials"/);
+  assert.equal(quotes.includes("[...live, ...live]"), false);
   const service = fs.readFileSync(path.join(__dirname, "../src/components/ServiceCard.tsx"), "utf8");
   assert.equal(service.includes("opacity-90"), false);
   assert.equal(service.includes("text-white/15"), false);

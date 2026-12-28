@@ -53,7 +53,7 @@ export default function InsightsPage() {
               <li key={topic.slug}>
                 <Link
                   href={insightTopicPath(topic.slug)}
-                  className="inline-flex rounded-full border-2 border-ink bg-white px-3 py-1.5 text-sm font-semibold text-ink transition-colors hover:bg-[color:var(--accent-2)]"
+                  className="inline-flex min-h-11 items-center rounded-[4px] border border-[color:var(--border-on-light)] bg-white px-3 text-sm font-semibold text-ink"
                 >
                   {topic.navLabel}
                 </Link>

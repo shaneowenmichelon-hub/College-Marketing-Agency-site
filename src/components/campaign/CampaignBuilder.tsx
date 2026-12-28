@@ -775,7 +775,7 @@ export function CampaignBuilder() {
           type="button"
           onClick={back}
           disabled={stepIndex === 0}
-          className="inline-flex items-center gap-1.5 rounded-[3px] border-2 border-ink bg-white px-4 py-2 text-sm font-bold text-ink transition-all hover:-translate-y-0.5 disabled:opacity-40 disabled:hover:translate-y-0"
+          className="inline-flex min-h-11 items-center gap-1.5 rounded-[4px] border border-[color:var(--border-on-light)] bg-white px-4 text-sm font-semibold text-ink disabled:opacity-40"
         >
           <ArrowLeft className="h-4 w-4" /> Back
         </button>

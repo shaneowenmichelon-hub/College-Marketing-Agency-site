@@ -12,7 +12,7 @@ const legal = [
 export function Footer() {
   const year = 2026; // static to avoid hydration drift; bump as needed.
   return (
-    <footer className="grain relative overflow-hidden bg-ink text-[color:var(--text-on-dark)]">
+    <footer className="relative bg-ink text-[color:var(--text-on-dark)]" style={{ paddingBottom: "env(safe-area-inset-bottom, 0px)" }}>
       <Container className="relative py-16">
         <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-4">
           {/* Brand + credibility */}
@@ -35,7 +35,7 @@ export function Footer() {
               <li>
                 <Link
                   href="/services#for-brands"
-                  className="text-[color:var(--muted-on-dark)] transition-colors hover:text-white"
+                  className="inline-flex min-h-11 items-center text-[color:var(--muted-on-dark)] transition-colors hover:text-white"
                 >
                   For Brands
                 </Link>
@@ -43,7 +43,7 @@ export function Footer() {
               <li>
                 <Link
                   href="/services#for-students"
-                  className="text-[color:var(--muted-on-dark)] transition-colors hover:text-white"
+                  className="inline-flex min-h-11 items-center text-[color:var(--muted-on-dark)] transition-colors hover:text-white"
                 >
                   For Students
                 </Link>
@@ -52,7 +52,7 @@ export function Footer() {
                 <li key={s.slug}>
                   <Link
                     href={s.href}
-                    className="text-[color:var(--muted-on-dark)] transition-colors hover:text-white"
+                    className="inline-flex min-h-11 items-center text-[color:var(--muted-on-dark)] transition-colors hover:text-white"
                   >
                     {s.label}
                   </Link>
@@ -66,44 +66,44 @@ export function Footer() {
             <h3 className="text-sm font-semibold text-white">Company</h3>
             <ul className="mt-4 space-y-2.5 text-sm">
               <li>
-                <Link href="/work" className="text-[color:var(--muted-on-dark)] hover:text-white">
+                <Link href="/work" className="inline-flex min-h-11 items-center text-[color:var(--muted-on-dark)] hover:text-white">
                   Work
                 </Link>
               </li>
               <li>
-                <Link href="/campus-marketing" className="text-[color:var(--muted-on-dark)] hover:text-white">
+                <Link href="/campus-marketing" className="inline-flex min-h-11 items-center text-[color:var(--muted-on-dark)] hover:text-white">
                   Campus marketing
                 </Link>
               </li>
               <li>
-                <Link href="/about" className="text-[color:var(--muted-on-dark)] hover:text-white">
+                <Link href="/about" className="inline-flex min-h-11 items-center text-[color:var(--muted-on-dark)] hover:text-white">
                   About
                 </Link>
               </li>
               <li>
-                <Link href="/pricing" className="text-[color:var(--muted-on-dark)] hover:text-white">
+                <Link href="/pricing" className="inline-flex min-h-11 items-center text-[color:var(--muted-on-dark)] hover:text-white">
                   Pricing
                 </Link>
               </li>
               <li>
-                <Link href="/insights" className="text-[color:var(--muted-on-dark)] hover:text-white">
+                <Link href="/insights" className="inline-flex min-h-11 items-center text-[color:var(--muted-on-dark)] hover:text-white">
                   Insights
                 </Link>
               </li>
               <li>
-                <Link href="/llm-info" className="text-[color:var(--muted-on-dark)] hover:text-white">
+                <Link href="/llm-info" className="inline-flex min-h-11 items-center text-[color:var(--muted-on-dark)] hover:text-white">
                   Company facts
                 </Link>
               </li>
               <li>
-                <Link href="/contact" className="text-[color:var(--muted-on-dark)] hover:text-white">
+                <Link href="/contact" className="inline-flex min-h-11 items-center text-[color:var(--muted-on-dark)] hover:text-white">
                   Book a Call
                 </Link>
               </li>
               <li>
                 <Link
                   href="/build-a-campaign"
-                  className="text-[color:var(--muted-on-dark)] hover:text-white"
+                  className="inline-flex min-h-11 items-center text-[color:var(--muted-on-dark)] hover:text-white"
                 >
                   Build a Campaign
                 </Link>
@@ -111,7 +111,7 @@ export function Footer() {
               <li>
                 <Link
                   href="/become-an-ambassador"
-                  className="text-[color:var(--muted-on-dark)] hover:text-white"
+                  className="inline-flex min-h-11 items-center text-[color:var(--muted-on-dark)] hover:text-white"
                 >
                   Become an Ambassador
                 </Link>
@@ -142,7 +142,7 @@ export function Footer() {
                       href={s.href}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="text-[color:var(--muted-on-dark)] underline-offset-4 hover:text-white hover:underline"
+                      className="inline-flex min-h-11 items-center text-[color:var(--muted-on-dark)] underline-offset-4 hover:text-white hover:underline"
                     >
                       {s.label}
                     </a>
@@ -167,7 +167,7 @@ export function Footer() {
           <ul className="flex gap-5">
             {legal.map((l) => (
               <li key={l.href}>
-                <Link href={l.href} className="hover:text-white">
+                <Link href={l.href} className="inline-flex min-h-11 items-center hover:text-white">
                   {l.label}
                 </Link>
               </li>

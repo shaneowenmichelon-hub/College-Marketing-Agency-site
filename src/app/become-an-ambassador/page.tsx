@@ -5,7 +5,6 @@ import {
   Gift,
   Rocket,
   Send,
-  Sparkles,
   Star,
   Users,
 } from "lucide-react";
@@ -43,25 +42,23 @@ export default function BecomeAnAmbassadorPage() {
   return (
     <>
       {/* Hero */}
-      <section className="grain relative overflow-hidden bg-ink text-white">
-        <div aria-hidden className="mesh pointer-events-none absolute inset-0" />
-        <Container className="relative">
-          <div className="max-w-3xl py-24 sm:py-28">
+      <section className="border-b border-[color:var(--border-on-light)] bg-surface">
+        <Container>
+          <div className="max-w-3xl py-14 sm:py-16">
             <Reveal>
-              <Badge variant="lime" className="mb-6">
-                <Sparkles className="h-3.5 w-3.5" />
+              <Badge variant="outline" className="mb-6">
                 For students
               </Badge>
-              <h1 className="text-balance font-display text-4xl font-bold leading-[1.02] sm:text-5xl lg:text-6xl">
+              <h1 className="text-balance font-display text-4xl font-bold leading-[1.02] text-ink sm:text-5xl lg:text-6xl">
                 Get paid to rep the brands you love.
               </h1>
-              <p className="mt-5 max-w-2xl text-lg text-[color:var(--muted-on-dark)]">
+              <p className="mt-5 max-w-2xl text-lg text-[color:var(--muted-on-light)]">
                 Join the ambassador network. Post, show up at campus activations, and
                 earn - cash, free product, and experience that actually looks good on a
                 resume.
               </p>
               <div className="mt-8">
-                <Button href="#apply" variant="lime" size="lg">
+                <Button href="#apply" variant="primary" size="lg">
                   Apply now
                 </Button>
               </div>

@@ -26,7 +26,7 @@ export function CapabilityBlock({
       {/* Image (first in DOM → image-first on mobile) */}
       <div className={cn(imageRight ? "lg:order-2" : "lg:order-1")}>
         {block.image ? (
-          <div className="relative aspect-[4/3] overflow-hidden rounded-[4px] border-2 border-ink shadow-[6px_6px_0_var(--ink)]">
+          <div className="relative aspect-[4/3] overflow-hidden rounded-[4px] border border-[color:var(--border-on-light)]">
             <Image
               src={block.image}
               alt={block.imageAlt ?? block.heading}

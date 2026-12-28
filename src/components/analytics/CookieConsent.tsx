@@ -31,7 +31,8 @@ export function CookieConsent() {
       role="dialog"
       aria-live="polite"
       aria-label="Cookie consent"
-      className="fixed inset-x-0 bottom-0 z-[60] p-4 sm:p-5"
+      className="fixed inset-x-0 top-16 z-[60] p-3 sm:p-4"
+      style={{ paddingTop: "max(0.75rem, env(safe-area-inset-top, 0px))" }}
     >
       <div className="mx-auto flex max-w-3xl flex-col gap-4 rounded-2xl border border-[color:var(--border-on-dark)] bg-ink p-5 text-white shadow-soft-lg sm:flex-row sm:items-center sm:gap-6">
         <div className="flex items-start gap-3">
@@ -49,14 +50,14 @@ export function CookieConsent() {
           <button
             type="button"
             onClick={() => decide("denied")}
-            className="rounded-full border border-[color:var(--border-on-dark)] px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-white/10"
+            className="inline-flex min-h-11 items-center rounded-[4px] border border-[color:var(--border-on-dark)] px-4 text-sm font-medium text-white"
           >
             Decline
           </button>
           <button
             type="button"
             onClick={() => decide("granted")}
-            className="rounded-full bg-[color:var(--accent-2)] px-5 py-2 text-sm font-semibold text-ink transition-transform hover:-translate-y-0.5"
+            className="inline-flex min-h-11 items-center rounded-[4px] bg-[color:var(--accent-2)] px-5 text-sm font-semibold text-ink"
           >
             Accept
           </button>
