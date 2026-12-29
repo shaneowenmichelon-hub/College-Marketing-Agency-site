@@ -24,7 +24,7 @@ The three source articles were last modified 2026-12-16. Dylan audit_article on 
 
 Paragraphs over 3 sentences were split. New H3s keep every run at 4 paragraphs or fewer. Titles, meta titles, H1s, excerpts, FAQs, and slugs are unchanged. Fintech and ROI meta descriptions stay 142 and 149 characters.
 
-`date` stays 2026-11-18, 2026-11-19, and 2026-12-07. `dateModified` is 2026-12-22 on all three, so those sitemap `lastmod` values and Article JSON-LD `dateModified` values are 2026-12-22. None of the three articles is on a remaining topic hub. `/insights` follows the newest revision to 2026-12-22.
+`date` stays 2026-11-18, 2026-11-19, and 2026-12-07. `dateModified` is 2026-12-22 on all three, so those sitemap `lastmod` values and Article JSON-LD `dateModified` values are 2026-12-22. None of the three articles is on a remaining topic hub. `/insights` follows the newest article revision.
 
 No new statistic, client, result, review, or price. Event sponsorship stays $1,000 to $150,000. Ambassador programs and product placement stay a custom quote based on campuses and scope. Inquiry stays the form. `content/seo/publish-log.md`, `content/seo/autopublish-state.json`, `content/seo/keyword-map.md`, and `scripts/collegiate_seo_autopublish.py` were not edited.
 
