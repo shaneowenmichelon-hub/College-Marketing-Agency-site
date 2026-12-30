@@ -341,7 +341,9 @@ test("commercial articles render one FAQPage whose text matches the visible FAQ"
       "student-brand-reps",
       "college-marketing-for-streaming-brands",
     ]);
-    const revisedOn = rankingDefenseDec21.has(slug)
+    const revisedOn = slug === "college-street-team-marketing"
+      ? "2026-12-23"
+      : rankingDefenseDec21.has(slug)
       ? "2026-12-21"
       : rankingDefenseDec20.has(slug)
       ? "2026-12-20"
