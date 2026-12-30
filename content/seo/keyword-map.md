@@ -1,6 +1,6 @@
 # SEO Keyword Map
 
-Last updated: 2026-12-28
+Last updated: 2026-12-30
 
 Method: refreshed for brand-buyer inbound after reviewing the live `/insights/` sitemap, local MDX articles, the autopublisher state, and public search results for campus marketing, experiential, activation, sampling, and college agency queries on 2026-10-08. Search volume and numeric difficulty tools were not available in this environment, so volume is omitted and difficulty is qualitative marked ESTIMATE. Competing URLs are observed public search results where parseable. Competing URLs are not endorsed sources.
 
@@ -111,6 +111,40 @@ Method: refreshed for brand-buyer inbound after reviewing the live `/insights/` 
 - 2026-12-25 - `college marketing for pet brands` - `/insights/college-marketing-for-pet-brands`
 - 2026-12-27 - `college marketing for moving and storage brands` - `/insights/college-marketing-for-moving-and-storage-brands`
 - 2026-12-28 - `college marketing for rideshare brands` - `/insights/college-marketing-for-rideshare-brands`
+- 2026-12-30 - `college marketing for outdoor brands` - `/insights/college-marketing-for-outdoor-brands`
+
+## Run 75 research note (2026-12-30)
+
+Primary chosen: `college marketing for outdoor brands`.
+
+The term is outside the 60-day lockout, not on the reserved pillar list, and not already an article. It was not in `content/blog`, `publish-log.md`, `keyword-queue.json`, or `keyword-map.md` before this run. A local check on 2026-12-30 found 0 hits for `outdoor brand` in those files. The remaining unmatched items in `keyword-queue.json` overlap existing clusters: `welcome week brand activation` overlaps back-to-school, `campus ambassador program management` overlaps the ambassador cluster, `student organization sponsorship for brands` overlaps sponsorship and Greek life, and `campus ugc program` overlaps the creator cluster. The slug matches the keyword and does not contain `agency`. The title is `College Marketing for Outdoor Brands: Clubs, Demos, and Campus Codes`. The closest existing title, `College Marketing for Automotive Brands: Lots, Displays, and Codes`, scores 0.776 on a sequence match, under the 0.88 duplicate-title threshold. This page stays on outdoor gear, hydration and drinkware, coolers, camping, climbing, cycling, outdoor apparel, outdoor-rec clubs, and campus-rec outdoor programs. It links `/insights/college-marketing-for-fitness-brands` for gyms, activewear, and supplements, `/insights/on-campus-product-sampling` for a handoff, and `/insights/spring-break-marketing-agency` for a March destination trip. No hard conflict, so the runner-ups were not substituted. Difficulty is ESTIMATE. No numeric keyword volume tool was available.
+
+The money-page link uses the anchor `college digital marketing agency`. Run 74 used `college advertising agency`. Run 73 used `student marketing agency`. Run 72 used `college marketing agency`. Run 71 used `college digital marketing agency`. The phrase `campus marketing agency` links to `/services`. The ambassador-hiring link uses `college brand ambassador agency` and points at `/services/brand-ambassadors`.
+
+The article follows the Dec 18 pricing gates. Event sponsorship is written as `$1,000 to $150,000`. Ambassador programs and product placement are custom quotes. Scoping links go to `/pricing`. The retired ambassador, chapter, campus, UGC, and activation fees are not written. The article does not name the retired trip brand, and it does not name an artist.
+
+The article does not copy competitor performance figures. The BeatBox Austin takeover case study was opened on 2026-12-30 and linked. BeatBox is a beverage partner, not an outdoor brand. The only figures in the article from that page are: CAMP on West's POS recorded 246 BeatBox items sold that night, 233 all-flavors units and 13 BeatBox cocktails.
+
+Dated pages opened 2026-12-30 and cited:
+
+- The Columbia Chronicle, Gavin Lipinski, "Columbia partners with Patagonia for sustainable design competition," November 27, 2024 (https://columbiachronicle.com/campus/columbia-partners-with-patagonia-for-sustainable-design-competition/).
+- Campus Rec Magazine, Gracie Moore, "Thank You to the 2026 Leadership Summit Sponsors!," May 21, 2026 (https://campusrecmag.com/thank-you-to-the-2026-leadership-summit-sponsors/).
+- University of Colorado, "CU's outdoor partnerships reshaping industry norms," CU Connections, February 15, 2024 (https://connections.cu.edu/stories/cu-s-outdoor-partnerships-reshaping-industry-norms). Grant dollar amounts were not copied.
+- Weber State University, "Snowbasin, Weber State launch season pass with exclusive savings to help Wildcats enjoy 3,000 acres," November 10, 2026 (https://www.weber.edu/wsutoday/weber-partners-with-snowbasin-for-wildcat-pass.html). Pass prices and rental discounts were not copied.
+- The Mountaineer, "WCU outfitted with new Liquidlogic kayaks," January 23, 2026 (https://www.themountaineer.com/sports/wcu-outfitted-with-new-liquidlogic-kayaks/article_29439789-ae70-4d22-8420-19aeb5294f3d.html).
+- Federal Trade Commission, "Guides Concerning the Use of Endorsements and Testimonials in Advertising," Federal Register, July 26, 2023 (https://www.govinfo.gov/content/pkg/FR-2023-07-26/html/2023-14795.htm).
+- Collegiate Agency, "BeatBox Austin: a private-show bar takeover that sold 246 BeatBox items in one night," dated December 13, 2026 (https://collegiateagency.com/work/beatbox-austin-takeover-camp-on-west).
+
+Opened the same day and not cited: Ad Age's back-to-college playbook (HTTP 403 on the later check), Algofy Outdoors' 2026 adventure-marketing page (no publication date), Texas A&M Rec Sports Rec-A-Palooza (HTTP 403), Eastern Herald's November 10, 2026 wellness-club piece (HTTP 403), The Denver Clarion Alpine Club story (HTTP 406), and MLF's Columbia PFG College Fishing release (HTTP 403). REVERB's named "Top College Marketing Agencies In 2027" page was not found. The higher-education list last updated November 22, 2026 is an enrollment-agency roundup.
+
+Runner-ups, not locked:
+
+- `college marketing for ticketing brands`. Promo-code fit, but overlaps nightlife and festival pages. Not chosen.
+- `college marketing for home goods brands`. Overlaps back-to-school campus activation. Not chosen.
+- `graduation season marketing`. Seasonal, and adjacent to finals-week marketing. Not chosen.
+- `college marketing for personal care brands`. Overlaps the beauty guide. Not chosen.
+
+Photo supply: 3 owned photos were free under the 4-article window (`nutrl-outdoor-campus-event.jpg`, `beatbox-poured-behind-bar.jpg`, `beatbox-trio-venue-activation.jpg`). That is a low-photo-supply warning. The run still publishes. Hero is one guest holding a NUTRL can at an outdoor campus event (product/crowd). Inline frames are a BEATBOX pour at a bar (setup/product) and three guests holding BEATBOX cartons outside a venue (crowd/product). The previous article's hero, `nutrl-attendees-sponsored-show.jpg`, was not reused. The slug does not contain `agency`.
 
 ## Run 74 research note (2026-12-28)
 
