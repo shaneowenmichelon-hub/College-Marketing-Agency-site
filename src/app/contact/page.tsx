@@ -79,7 +79,7 @@ export default function ContactPage() {
         <Reveal className="lg:col-start-1 lg:row-start-2">
           {/* Real activation photo: beside the form on desktop, after the quote on a phone */}
           <figure className="max-w-md">
-            <div className="relative aspect-[4/3] w-full overflow-hidden rounded-[3px] border-2 border-ink shadow-[8px_8px_0_var(--ink)]">
+            <div className="relative aspect-[4/3] w-full overflow-hidden rounded-[4px] border border-[color:var(--border-on-light)]">
               <Image
                 src={leadPhoto.src}
                 alt={leadPhoto.alt}

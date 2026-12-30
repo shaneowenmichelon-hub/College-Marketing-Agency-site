@@ -17,7 +17,7 @@ import { Reveal } from "./motion/Reveal";
  * cards beside it.
  */
 const CARD_CLASS =
-  "group relative flex h-full flex-col justify-between overflow-hidden rounded-[4px] border-2 border-ink bg-white p-4 shadow-[3px_3px_0_var(--ink)] transition-all hover:-translate-y-0.5 hover:shadow-[6px_6px_0_var(--school)]";
+  "group relative flex h-full min-h-11 flex-col justify-between overflow-hidden rounded-[4px] border border-[color:var(--border-on-light)] bg-white p-4";
 
 const ACTIVATION_CUE = "See activations →";
 

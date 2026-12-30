@@ -64,6 +64,7 @@ export function AppShell({ children }: { children: ReactNode }) {
   // the revenue pages and matter more.
   const showNewsletterModal =
     !pathname?.startsWith("/portal") &&
+    pathname !== "/" &&
     !pathname?.startsWith("/become-an-ambassador") &&
     !pathname?.startsWith("/contact") &&
     !pathname?.startsWith("/build-a-campaign") &&

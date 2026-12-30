@@ -15,10 +15,10 @@ import { cn } from "@/lib/utils";
 // 16px (text-base) keeps controls legible on desktop and stops iOS Safari from
 // auto-zooming when a field is focused.
 const controlBase =
-  "w-full rounded-[3px] border-2 bg-white px-4 py-3 text-base text-ink placeholder:text-[color:var(--muted-on-light)]/70 transition-shadow focus:outline-none focus:shadow-[3px_3px_0_var(--accent)]";
+  "min-h-11 w-full rounded-[4px] border bg-white px-4 py-3 text-base text-ink placeholder:text-[color:var(--muted-on-light)]/70 focus:outline-none focus:ring-2 focus:ring-accent/30";
 
 function borderClass(error?: string) {
-  return error ? "border-red-500 focus:border-red-500" : "border-ink";
+  return error ? "border-red-500 focus:border-red-500" : "border-[color:var(--border-on-light)]";
 }
 
 /** Label + error wrapper shared by all fields. */
@@ -193,7 +193,7 @@ export function FileDrop({
         <button
           type="button"
           onClick={() => inputRef.current?.click()}
-          className="mt-1 rounded-full border border-[color:var(--border-on-light)] px-4 py-1.5 text-sm font-medium text-ink transition-colors hover:bg-white"
+          className="mt-1 inline-flex min-h-11 items-center rounded-[4px] border border-[color:var(--border-on-light)] px-4 text-sm font-medium text-ink"
         >
           Choose file
         </button>

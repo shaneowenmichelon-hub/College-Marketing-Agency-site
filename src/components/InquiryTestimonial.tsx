@@ -17,7 +17,7 @@ export function InquiryTestimonial({ className }: { className?: string }) {
   if (!quote) return null;
 
   return (
-    <figure className={cn("rounded-[4px] border-2 border-ink bg-surface p-5", className)}>
+    <figure className={cn("rounded-[4px] border border-[color:var(--border-on-light)] bg-surface p-5", className)}>
       <blockquote className="text-sm font-medium leading-relaxed text-ink">{quote.quote}</blockquote>
       <figcaption className="mt-3 border-t-2 border-ink/10 pt-3">
         <div className="font-display text-sm font-bold text-ink">{quote.name}</div>

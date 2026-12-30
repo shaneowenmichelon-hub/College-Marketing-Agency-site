@@ -18,7 +18,7 @@ export function Logo({
       href="/"
       aria-label={siteConfig.companyName}
       className={cn(
-        "group inline-flex items-center gap-2 font-display text-lg font-bold tracking-tight",
+        "group inline-flex min-h-11 items-center gap-2 font-display text-lg font-bold tracking-tight",
         onDark ? "text-white" : "text-ink",
         className,
       )}

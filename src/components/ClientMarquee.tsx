@@ -1,7 +1,6 @@
 "use client";
 
 import { useState } from "react";
-import { cn } from "@/lib/utils";
 import type { Client } from "@/site.config";
 
 /**
@@ -64,31 +63,15 @@ function ClientLogo({ client }: { client: Client }) {
 /** Revolving marquee of real client logos. Pauses on hover; static under reduced motion. */
 export function ClientMarquee({
   clients,
-  onDark = false,
 }: {
   clients: Client[];
   onDark?: boolean;
 }) {
-  const doubled = [...clients, ...clients];
   return (
-    <div className="group relative overflow-hidden" role="region" aria-label="Client logos">
-      <div
-        aria-hidden
-        className={cn(
-          "pointer-events-none absolute inset-y-0 left-0 z-10 w-16 bg-gradient-to-r",
-          onDark ? "from-ink to-transparent" : "from-surface to-transparent",
-        )}
-      />
-      <div
-        aria-hidden
-        className={cn(
-          "pointer-events-none absolute inset-y-0 right-0 z-10 w-16 bg-gradient-to-l",
-          onDark ? "from-ink to-transparent" : "from-surface to-transparent",
-        )}
-      />
-      <ul className="marquee-track flex w-max animate-marquee items-center gap-4 group-hover:[animation-play-state:paused]">
-        {doubled.map((client, i) => (
-          <li key={`${client.file}-${i}`} aria-hidden={i >= clients.length}>
+    <div className="overflow-x-auto" role="region" aria-label="Client logos" tabIndex={0}>
+      <ul className="flex w-max items-center gap-3 py-1">
+        {clients.map((client) => (
+          <li key={client.file}>
             <ClientLogo client={client} />
           </li>
         ))}

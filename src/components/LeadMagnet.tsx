@@ -103,7 +103,7 @@ export function LeadMagnet({
                 onChange={(e) => setEmail(e.target.value)}
                 placeholder="you@company.com"
                 aria-invalid={!!error}
-                className="w-full rounded-xl border border-[color:var(--border-on-light)] bg-white px-4 py-3 text-sm text-ink focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/20"
+                className="min-h-11 w-full rounded-[4px] border border-[color:var(--border-on-light)] bg-white px-4 py-3 text-base text-ink focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/20"
               />
               {error && (
                 <p className="text-xs font-medium text-red-500" role="alert">

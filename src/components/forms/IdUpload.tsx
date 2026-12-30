@@ -86,7 +86,7 @@ export function IdUpload({
               if (inputRef.current) inputRef.current.value = "";
             }}
             aria-label={`Remove ${label}`}
-            className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-[2px] border-2 border-ink bg-white text-ink hover:bg-surface-muted"
+            className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-[4px] border border-[color:var(--border-on-light)] bg-white text-ink"
           >
             <X className="h-4 w-4" />
           </button>

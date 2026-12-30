@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, type ReactNode } from "react";
+import { useEffect, useRef, useState, type ReactNode } from "react";
 import { ReactLenis, type LenisRef } from "lenis/react";
 import { useReducedMotion } from "framer-motion";
 import { gsap, ScrollTrigger } from "@/lib/gsap";
@@ -13,9 +13,18 @@ import { gsap, ScrollTrigger } from "@/lib/gsap";
 export function SmoothScroll({ children }: { children?: ReactNode }) {
   const reduce = useReducedMotion();
   const lenisRef = useRef<LenisRef>(null);
+  const [touch, setTouch] = useState(false);
 
   useEffect(() => {
-    if (reduce) return;
+    const mq = window.matchMedia("(pointer: coarse)");
+    const update = () => setTouch(mq.matches);
+    update();
+    mq.addEventListener("change", update);
+    return () => mq.removeEventListener("change", update);
+  }, []);
+
+  useEffect(() => {
+    if (reduce || touch) return;
     const lenis = lenisRef.current?.lenis;
     function update(time: number) {
       lenisRef.current?.lenis?.raf(time * 1000);
@@ -28,10 +37,10 @@ export function SmoothScroll({ children }: { children?: ReactNode }) {
       gsap.ticker.remove(update);
       lenis?.off("scroll", onScroll);
     };
-  }, [reduce]);
+  }, [reduce, touch]);
 
   // Reduced motion: render children directly, native scroll (no Lenis).
-  if (reduce) return <>{children}</>;
+  if (reduce || touch) return <>{children}</>;
 
   return (
     <ReactLenis

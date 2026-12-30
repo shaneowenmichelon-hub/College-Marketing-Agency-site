@@ -10,10 +10,6 @@ const toneClasses: Record<Tone, string> = {
   dark: "bg-ink text-[color:var(--text-on-dark)]",
 };
 
-/**
- * A full-bleed band with an inner Container. Alternate tones for rhythm.
- * `mesh` + `grain` decorate dark bands (see globals.css).
- */
 export function Section({
   children,
   tone = "light",
@@ -35,13 +31,13 @@ export function Section({
     <section
       id={id}
       className={cn(
-        "relative overflow-hidden py-16 sm:py-20 lg:py-28",
+        "relative py-14 sm:py-16 lg:py-20",
         toneClasses[tone],
         grain && "grain",
         className,
       )}
     >
-      {mesh && <div aria-hidden className="mesh pointer-events-none absolute inset-0" />}
+      {mesh ? <div aria-hidden className="mesh pointer-events-none absolute inset-0" /> : null}
       <Container className={cn("relative", containerClassName)}>{children}</Container>
     </section>
   );
