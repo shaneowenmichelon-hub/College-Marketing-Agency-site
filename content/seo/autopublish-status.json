@@ -1,9 +1,9 @@
 {
-  "keyword": "college marketing for rideshare brands",
-  "next_run_at": "2026-12-30T03:05:52-06:00",
+  "keyword": "college marketing for outdoor brands",
+  "next_run_at": "2026-12-31T15:12:34-06:00",
   "photo_supply": {
     "chosen": 3,
-    "detail": "3 owned photos are free under a 4-article rotation (low-photo-supply warning). Publishing continues. Hero /images/blog/nutrl-attendees-sponsored-show.jpg.",
+    "detail": "3 owned photos are free under a 4-article rotation (low-photo-supply warning). Publishing continues. Hero /images/blog/nutrl-outdoor-campus-event.jpg.",
     "eligible": 3,
     "owned": 15,
     "warning": true,
@@ -11,10 +11,10 @@
   },
   "reason": "low-photo-supply",
   "retry_at": null,
-  "run_no": 74,
-  "schedule_repair": "Run 74 advanced the clock 36 hours plus 270 seconds from the live check so a resumed routine does not burst a second article.",
+  "run_no": 75,
+  "schedule_repair": "Run 75 advanced the clock 36 hours plus 836 seconds from the live check so a resumed routine does not burst a second article.",
   "skipped_keywords": [],
-  "slug": "college-marketing-for-rideshare-brands",
+  "slug": "college-marketing-for-outdoor-brands",
   "status": "published",
-  "updated_at": "2026-12-28T15:01:22-06:00"
+  "updated_at": "2026-12-30T02:58:38-06:00"
 }
