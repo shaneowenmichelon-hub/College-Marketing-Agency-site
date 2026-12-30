@@ -1,5 +1,33 @@
 # SEO changelog
 
+## 2026-12-21 — Ranking-drop internal links for college recruitment advertising, college advertising campaign management, agency college marketing, college marketing agencies, and college marketing strategies (1 PM ET run)
+
+Google Search Console, sc-domain:collegiateagency.com, finalized Dec 13-19 vs Dec 6-12, pulled Dec 21, 2026 ~1:15 PM ET. "college recruitment advertising" moved from position 31.0 on 6 impressions to 60.3 on 21 impressions. Owner URL `/insights/campus-recruiting-marketing` holds 7 impressions at 30.1, split against `/insights/college-campus-advertising` (7 impressions at 63.4) and `/` (5 impressions at 89.8).
+
+"college advertising campaign management" moved from 17.5 on 4 impressions to 42.4 on 5 impressions. Owner URL `/insights/college-marketing-campaigns` holds 3 impressions at 15.3, split against `/insights/college-campus-advertising` (2 impressions at 83.0). "agency college marketing" moved from 11.3 on 12 impressions to 34.7 on 12 impressions. Owner URL `/insights/college-marketing-agency` holds 6 impressions at 24.5, split against `/` and `/insights/college-creator-marketing-agency`.
+
+"college marketing agencies" moved from 43.3 on 16 impressions to 56.9 on 22 impressions. Owner URL `/insights/college-marketing-agency`; currently split across `/`, `/campus-marketing`, and `/campus-marketing/dallas`. "college marketing strategies" moved from 43.8 on 13 impressions to 56.0 on 11 impressions. Owner URL `/insights/college-marketing-strategy` holds 11 impressions at 56.0.
+
+Owner URLs `/insights/campus-recruiting-marketing` (modified Dec 9), `/insights/college-marketing-campaigns` (modified Dec 13), `/insights/college-marketing-strategy` (modified Dec 17), and `/insights/college-marketing-agency` (modified Dec 17) stay unedited inside their 14-day windows.
+
+### Which donor pages were edited
+
+The three source articles were last modified Nov 28, Dec 3, and Dec 4, 2026, outside the 14-day review window. Dylan audit_article on Dec 21, 2026 scored college marketing for gaming brands 87 (10 of 22 paragraphs over 3 sentences, and 5 paragraphs after the H1), college marketing for consumer electronics brands 83 (14 of 27 over 3 sentences, 5 paragraphs after the H1, and 5 after "How should a demo, a loaner, or a pop-up be scoped?"), and college marketing for automotive brands 83 (12 of 27 over 3 sentences, 5 paragraphs after the H1, 6 after "How should a display, a test drive, or a ride-along be scoped?", and a 137-character meta description).
+
+`/insights/college-marketing-for-gaming-brands` changes the `/services` anchor from "campus marketing agency" to "campus marketing services" so `/services` does not compete for the head term. It adds exact anchors "college recruitment advertising" to `/insights/campus-recruiting-marketing`, "college advertising campaign management" to `/insights/college-marketing-campaigns`, and "agency college marketing" to `/insights/college-marketing-agency`. It links `/work/polymarket-night-school-promo-codes`. The only figures are the ones on that page: through Oct 8, 2026, the five codes delivered 449 new Polymarket accounts, and 336 of them (75%) placed at least one trade, for 4,911 trades in total.
+
+`/insights/college-marketing-for-consumer-electronics-brands` changes the `/services` anchor from "campus marketing agency" to "campus marketing services". It adds exact anchors "college recruitment advertising" to `/insights/campus-recruiting-marketing`, "college advertising campaign management" to `/insights/college-marketing-campaigns`, "college marketing agencies" to `/insights/college-marketing-agency`, and "college marketing strategies" to `/insights/college-marketing-strategy`. It links `/work/nutrl-night-school-tour-product-placement`. The only figures are the ones on that page: 350 venue case buys, 75 additional cases through local organization partners, roughly 5M social insights, and an estimated $175,000 in paid media value.
+
+`/insights/college-marketing-for-automotive-brands` changes the `/services` anchor from "campus marketing agency" to "campus marketing services". It adds exact anchors "college recruitment advertising" to `/insights/campus-recruiting-marketing`, "college marketing agencies" to `/insights/college-marketing-agency`, and "college marketing strategies" to `/insights/college-marketing-strategy`. It links `/work/beatbox-austin-takeover-camp-on-west`. The only sales figures are the ones on that page: CAMP on West's POS recorded 246 BeatBox items sold that night, 233 all-flavors units and 13 BeatBox cocktails. The meta description is now 146 characters.
+
+### What stayed the same
+
+Paragraphs over 3 sentences were split. New H3s keep every run at 4 paragraphs or fewer, including captions. Titles, meta titles, H1s, and slugs are unchanged. Gaming and electronics meta descriptions stay 142 and 140 characters.
+
+`date` stays 2026-11-28, 2026-12-03, and 2026-12-04. `dateModified` is 2026-12-21 on all three, so those sitemap `lastmod` values and Article JSON-LD `dateModified` values are 2026-12-21. None of the three articles is on a remaining topic hub. `/insights` was already 2026-12-21.
+
+No new statistic, client, result, review, or price. Event sponsorship stays $1,000 to $150,000. Ambassador programs and product placement stay a custom quote based on campuses and scope. Inquiry stays the form. `content/seo/publish-log.md`, `content/seo/autopublish-state.json`, `content/seo/keyword-map.md`, and `scripts/collegiate_seo_autopublish.py` were not edited.
+
 ## 2026-12-21 — Ranking-drop internal links for student marketing agency, student influencer marketing, college ad agency, college marketing company, and campus influencers (9 AM ET run)
 
 Google Search Console, sc-domain:collegiateagency.com, finalized Dec 13-19 vs Dec 6-12, pulled Dec 21, 2026 ~9:10 AM ET. "student marketing agency" moved from position 17.7 on 3 impressions to 56.2 on 13 impressions, split across 6 competing URLs.
