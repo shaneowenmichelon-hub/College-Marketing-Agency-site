@@ -302,6 +302,11 @@ test("commercial articles render one FAQPage whose text matches the visible FAQ"
       "college-marketing-for-beverage-brands",
       "college-event-marketing-agency",
     ]);
+    const rankingDefenseDec22 = new Set([
+      "college-marketing-for-beverage-brands",
+      "college-marketing-for-fintech-brands",
+      "college-marketing-roi",
+    ]);
     const rankingDefenseDec21 = new Set([
       "campus-product-sampling-agency",
       "college-marketing-for-cpg-brands",
@@ -341,7 +346,9 @@ test("commercial articles render one FAQPage whose text matches the visible FAQ"
       "student-brand-reps",
       "college-marketing-for-streaming-brands",
     ]);
-    const revisedOn = rankingDefenseDec21.has(slug)
+    const revisedOn = rankingDefenseDec22.has(slug)
+      ? "2026-12-22"
+      : rankingDefenseDec21.has(slug)
       ? "2026-12-21"
       : rankingDefenseDec20.has(slug)
       ? "2026-12-20"
