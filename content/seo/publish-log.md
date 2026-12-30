@@ -78,4 +78,4 @@
 | 72 | 2026-12-25 | 14:42 CST | college-marketing-for-pet-brands | college marketing for pet brands | 1684 | published; live receipt in publisher state |
 | 73 | 2026-12-27 | 10:35 CST | college-marketing-for-moving-and-storage-brands | college marketing for moving and storage brands | 1627 | published; live receipt in publisher state |
 | 74 | 2026-12-28 | 15:01 CST | college-marketing-for-rideshare-brands | college marketing for rideshare brands | 1677 | published; live receipt in publisher state |
-| 75 | 2026-12-30 | pending live check | college-marketing-for-outdoor-brands | college marketing for outdoor brands | 1659 | prepared; live receipt in publisher state |
+| 75 | 2026-12-30 | 02:58 CST | college-marketing-for-outdoor-brands | college marketing for outdoor brands | 1659 | published; live receipt in publisher state |
