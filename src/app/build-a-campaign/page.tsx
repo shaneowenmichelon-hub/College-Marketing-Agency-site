@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { Section } from "@/components/ui/Section";
 import { Container } from "@/components/ui/Container";
 import { ArticleTable } from "@/components/article/ArticleTable";
@@ -49,6 +50,58 @@ export default function BuildACampaignPage() {
         <CopyBlocks blocks={buildStepsIntro()} />
         <ArticleTable block={buildTable()} />
         <CopyBlocks blocks={buildGets()} />
+        <p className="mt-6 max-w-3xl text-base leading-relaxed text-[color:var(--muted-on-light)] sm:text-lg">
+          Before a brand sends a campaign, the{" "}
+          <Link
+            href="/insights/college-marketing-agency"
+            className="font-semibold text-accent underline decoration-accent/30 underline-offset-2 hover:decoration-accent"
+          >
+            college marketing agency
+          </Link>{" "}
+          guide covers how to choose a partner, and{" "}
+          <Link
+            href="/insights/college-marketing-campaigns"
+            className="font-semibold text-accent underline decoration-accent/30 underline-offset-2 hover:decoration-accent"
+          >
+            college advertising campaign management
+          </Link>{" "}
+          covers how the work is run.{" "}
+          <Link
+            href="/insights/campus-recruiting-marketing"
+            className="font-semibold text-accent underline decoration-accent/30 underline-offset-2 hover:decoration-accent"
+          >
+            College recruitment advertising
+          </Link>
+          ,{" "}
+          <Link
+            href="/insights/college-street-team-marketing"
+            className="font-semibold text-accent underline decoration-accent/30 underline-offset-2 hover:decoration-accent"
+          >
+            college street teams
+          </Link>
+          ,{" "}
+          <Link
+            href="/insights/college-sports-marketing-agency"
+            className="font-semibold text-accent underline decoration-accent/30 underline-offset-2 hover:decoration-accent"
+          >
+            college sports event marketing
+          </Link>
+          , and the{" "}
+          <Link
+            href="/insights/switching-campus-marketing-agencies"
+            className="font-semibold text-accent underline decoration-accent/30 underline-offset-2 hover:decoration-accent"
+          >
+            agency transition process
+          </Link>{" "}
+          sit in their own guides, and a product-placement example is the{" "}
+          <Link
+            href="/work/nutrl-night-school-tour-product-placement"
+            className="font-semibold text-accent underline decoration-accent/30 underline-offset-2 hover:decoration-accent"
+          >
+            NÜTRL Night School Tour
+          </Link>
+          : the sponsorship drove 350 venue case buys, 75 additional cases through local organization partners, roughly 5M social insights, and an estimated $175,000 in paid media value.
+        </p>
       </Section>
       <Section id="faq" tone="light" className="scroll-mt-24">
         <SectionHeading as="h2" eyebrow="FAQ" title={BUILD_FAQ_TITLE} />
