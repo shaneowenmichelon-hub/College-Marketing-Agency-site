@@ -185,8 +185,9 @@ test("rendered /work lists the three new cards and keeps one money-page link", (
   const money = [...html.matchAll(/<a\b[^>]*href="([^"]+)"[^>]*>([^<]*)<\/a>/g)].filter(
     (match) => match[1] === "/insights/college-marketing-agency",
   );
-  assert.equal(money.length, 1);
-  assert.equal(money[0][2], "college marketing agency");
+  assert.equal(money.filter((match) => match[2] === "college marketing agency").length, 1);
+  assert.equal(money.filter((match) => match[2] === "campus marketing agency").length, 1);
+  assert.equal(money.length, 2);
   assert.equal(pages.WORK_TITLE, "Campus Marketing Case Studies for Brands");
   assert.equal(pages.WORK_H1, "Campus campaigns brands hire Collegiate Agency to run.");
 });

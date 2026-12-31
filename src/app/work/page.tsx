@@ -43,7 +43,23 @@ export default function WorkPage() {
       <FaqPageJsonLd items={faqs} path="/work" />
       <WorkItemListJsonLd studies={caseStudies} />
       <Section tone="light">
-        <SectionHeading as="h1" eyebrow="Work" title={WORK_H1} />
+        <SectionHeading
+          as="h1"
+          eyebrow="Work"
+          title={WORK_H1}
+          intro={
+            <>
+              These write-ups show what hiring a{" "}
+              <Link
+                href="/insights/college-marketing-agency"
+                className="font-semibold text-accent underline decoration-accent/30 underline-offset-2 hover:decoration-accent"
+              >
+                campus marketing agency
+              </Link>{" "}
+              looks like in practice.
+            </>
+          }
+        />
       </Section>
 
       <Section tone="muted" className="pt-0">
@@ -101,6 +117,16 @@ export default function WorkPage() {
           ))}
         </div>
         <CopyBlocks blocks={workIntro()} className="mt-12 max-w-3xl" />
+        <p className="mt-4 max-w-3xl text-base leading-relaxed text-[color:var(--muted-on-light)] sm:text-lg">
+          Events, sampling, and street teams are{" "}
+          <Link
+            href="/insights/campus-field-marketing-agency"
+            className="font-semibold text-accent underline decoration-accent/30 underline-offset-2 hover:decoration-accent"
+          >
+            campus field marketing
+          </Link>
+          , with staff on the ground for the date.
+        </p>
         <CurrentCampaigns />
       </Section>
 

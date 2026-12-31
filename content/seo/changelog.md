@@ -1,5 +1,29 @@
 # SEO changelog
 
+## 2026-12-28 — Consolidate "campus marketing agency" onto the money page from /work (9 AM ET run)
+
+Google Search Console, query x page, Dec 20-26 2026, pulled Dec 28, 2026 ~9:30 AM ET. "campus marketing agency" is split. `/insights/campus-field-marketing-agency` has 36 impressions at average position 41.6. The money page `/insights/college-marketing-agency` has 30 impressions at position 25.4.
+
+In Nov 1-28 the money page had 78 impressions at position 13.2 and the field-marketing article had 14 impressions at position 37.9. The secondary article is cannibalizing, and the money page slipped.
+
+"college marketing agency" for Dec 20-26: the money page has 93 impressions at position 13.9, the homepage has 63 impressions at position 18.7, and `/insights/college-creator-marketing-agency` has 51 impressions at position 38.2.
+
+Dylan audit_url on `/work` on Dec 28, 2026 passed 17 of 17 checks. No technical fixes were needed.
+
+### What changed on /work
+
+`/work` was last edited Dec 13, 2026, outside the 14-day review window. No open pull request was editing `src/app/work/page.tsx`. The money page and `/insights/campus-field-marketing-agency` stay unedited.
+
+The opening paragraph under the H1 now says these write-ups show what hiring a campus marketing agency looks like in practice, with exact anchor "campus marketing agency" linking to `/insights/college-marketing-agency`. The H1 "Campus campaigns brands hire Collegiate Agency to run." and the title stay. The existing single "college marketing agency" link to the money page stays.
+
+Where the page describes on-the-ground campus work, one sentence says events, sampling, and street teams are campus field marketing, with staff on the ground for the date. The anchor "campus field marketing" links to `/insights/campus-field-marketing-agency`. That link does not use "campus marketing agency" or "college marketing agency".
+
+Existing case-study links stay: `/work/polymarket-night-school-promo-codes`, `/work/beatbox-austin-takeover-camp-on-west`, and `/work/night-school-tour-fall-2026-nutrl-beatbox`. `/work` still does not link `/work/nutrl-night-school-tour-product-placement`, which was already off this index.
+
+### What stayed the same
+
+No new article. No new statistic, client, result, review, or price. Inquiry stays the form. Sitemap lastmod for `/work` is `2026-12-28`, matching the commit date of `src/app/work/page.tsx`. Open pull requests also edit `src/lib/route-updated.ts`, including one that sets `/work` to `2026-12-24`, so that date line may need a merge resolution. `content/seo/publish-log.md`, `content/seo/autopublish-state.json`, `content/seo/keyword-map.md`, and `scripts/collegiate_seo_autopublish.py` were not edited.
+
 ## 2026-12-21 — Ranking-drop internal links for student marketing agency, student influencer marketing, college ad agency, college marketing company, and campus influencers (9 AM ET run)
 
 Google Search Console, sc-domain:collegiateagency.com, finalized Dec 13-19 vs Dec 6-12, pulled Dec 21, 2026 ~9:10 AM ET. "student marketing agency" moved from position 17.7 on 3 impressions to 56.2 on 13 impressions, split across 6 competing URLs.
