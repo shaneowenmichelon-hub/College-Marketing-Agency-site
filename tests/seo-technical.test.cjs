@@ -635,7 +635,7 @@ test("sitemap uses real dates and omits samples and duplicate insight URLs", () 
   );
   assert.equal(
     byLoc.get("https://collegiateagency.com/insights/college-experiential-marketing-agency").lastModified.toISOString(),
-    "2026-12-13T00:00:00.000Z",
+    "2026-12-22T00:00:00.000Z",
   );
   assert.equal(
     byLoc.get("https://collegiateagency.com/insights/campus-brand-activation-agency").lastModified.toISOString(),
