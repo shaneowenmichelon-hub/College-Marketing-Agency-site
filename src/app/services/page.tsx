@@ -74,6 +74,48 @@ function BrandsPanel({
           .
         </p>
       </div>
+      <div className="mt-16">
+        <SectionHeading eyebrow="Guides" title="Campaign guides for brand teams." />
+        <div className="mt-6 max-w-3xl space-y-4 text-base leading-relaxed text-[color:var(--muted-on-light)] sm:text-lg">
+          <p>
+            Brand teams changing partners can follow the{" "}
+            <Link href="/insights/switching-campus-marketing-agencies" className="font-semibold text-accent">
+              agency transition process
+            </Link>
+            . Guides for{" "}
+            <Link href="/insights/campus-recruiting-marketing" className="font-semibold text-accent">
+              college recruitment advertising
+            </Link>{" "}
+            and{" "}
+            <Link href="/insights/student-influencer-marketing" className="font-semibold text-accent">
+              student influencer marketing
+            </Link>{" "}
+            sit on those owner pages.
+          </p>
+          <p>
+            Planning notes for{" "}
+            <Link href="/insights/college-marketing-strategy" className="font-semibold text-accent">
+              college marketing strategies
+            </Link>{" "}
+            and{" "}
+            <Link href="/insights/college-marketing-campaigns" className="font-semibold text-accent">
+              college advertising campaign management
+            </Link>{" "}
+            live on the matching guides. Brands comparing{" "}
+            <Link href="/insights/college-event-sponsorship" className="font-semibold text-accent">
+              ncaa event sponsorship opportunities
+            </Link>{" "}
+            can use the sponsorship guide.
+          </p>
+          <p>
+            A published promo-code program at campus shows is the{" "}
+            <Link href="/work/polymarket-night-school-promo-codes" className="font-semibold text-accent">
+              Polymarket Night School promo codes case study
+            </Link>
+            .
+          </p>
+        </div>
+      </div>
       <div id="faq" className="mt-16 scroll-mt-24">
         <SectionHeading
           eyebrow="FAQ"

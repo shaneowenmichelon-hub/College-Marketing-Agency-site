@@ -1,5 +1,31 @@
 # SEO changelog
 
+## 2026-12-24 — Ranking-drop owner-guide routing from /services, /services/events, and /about (9 AM ET run)
+
+Google Search Console, sc-domain:collegiateagency.com, finalized Dec 16-22 vs Dec 9-15, pulled Dec 24, 2026 9:08 AM ET. "ambassador programs for college students" moved from position 21.7 on 7 impressions to 59.5 on 11 impressions. Owner URL `/insights/college-brand-ambassador-program`.
+
+"agency transition process" moved from 56.3 on 8 impressions to 83.0 on 7 impressions. Owner URL `/insights/switching-campus-marketing-agencies`. "college recruitment advertising" moved from 40.1 on 8 impressions to 61.0 on 27 impressions. Owner URL `/insights/campus-recruiting-marketing`. "student influencer marketing" moved from 30.8 on 4 impressions to 51.4 on 5 impressions. Owner URL `/insights/student-influencer-marketing`.
+
+"agency college marketing" moved from 10.8 on 12 impressions to 31.0 on 14 impressions. Owner URL `/insights/college-marketing-agency` keeps the exact head-term defense. "college marketing agencies" moved from 45.3 on 21 impressions to 64.1 on 17 impressions. "college advertising campaign management" moved from 17.0 on 3 impressions to 33.3 on 7 impressions. Owner URL `/insights/college-marketing-campaigns`.
+
+"college marketing strategies" moved from 43.8 on 11 impressions to 57.8 on 12 impressions. Owner URL `/insights/college-marketing-strategy` also owns "college marketing group" (40.8 to 50.5). "campus brand rollout" moved from 3.3 on 4 impressions to 12.3 on 6 impressions. Owner URL `/insights/campus-product-launch`. "college sports event marketing" moved from 37.9 on 16 impressions to 44.1 on 17 impressions. Owner URL `/insights/college-sports-marketing-agency`. `/services/events` had been splitting that query. "ncaa event sponsorship opportunities" moved from 32.0 on 3 impressions to 38.0 on 17 impressions. Owner URL `/insights/college-event-sponsorship`.
+
+Dylan Ander MCP audit on Dec 24, 2026 ~9:10-9:12 AM ET found `/services`, `/services/events`, and `/about` technically clean. Titles, H1s, meta descriptions, canonicals, and JSON-LD on those three URLs were not edited. The audit asked supporting pages to send inbound links to the warn-flagged owner URLs with differentiated anchors.
+
+### Which donor pages were edited
+
+`/services` last SEO edit was Nov 18, 2026. `/services/events` last SEO edit was Dec 10, 2026. `/about` last SEO edit was Nov 22, 2026. Dec 18 commits were sitewide non-SEO rate-card cleanup. Owner articles stayed unedited.
+
+`/services` keeps the existing guides block for `/insights/college-marketing-agency`, `/insights/campus-marketing-agency-rfp`, `/insights/campus-brand-activation-agency`, and `/insights/college-brand-ambassador-program`. A new Guides block after the city links adds exact anchors "agency transition process", "college recruitment advertising", "student influencer marketing", "college marketing strategies", "college advertising campaign management", and "ncaa event sponsorship opportunities". It links `/work/polymarket-night-school-promo-codes` with a descriptive case-study anchor and no figures.
+
+`/services/events` keeps the existing festival-sponsorship and NÜTRL Night School Tour links, the short answer, the included table, and `EventSponsorships`. `EventSponsorships` did not already link `/insights/college-event-sponsorship`. The events reading block already linked that guide under the article title, so the new paragraph adds the exact anchor "ncaa event sponsorship opportunities". It also adds exact anchors "college sports event marketing", "college marketing agency", "on-campus activation", and "campus brand rollout", plus `/work/beatbox-austin-takeover-camp-on-west` with a descriptive case-study anchor and no figures.
+
+`/about` keeps the title "About Founder Shane Michelon", the H1 "A college marketing agency for brands.", and the existing "college marketing agencies" link to `/insights/college-marketing-agency`. After that paragraph it adds exact anchors "ambassador programs for college students", "agency transition process", "college sports event marketing", "college recruitment advertising", and "student influencer marketing". It links `/work/night-school-tour-fall-2026-nutrl-beatbox` with a descriptive case-study anchor and no figures.
+
+### What stayed the same
+
+No new article. No title, H1, meta description, FAQ, table, canonical, or JSON-LD change on the three donor pages. Canonical pricing stays: events run $1,000 to $150,000, and everything else is a custom quote. Inquiry stays the form. Sitemap `lastmod` for `/services`, `/services/events`, and `/about` is `2026-12-24` because those source files changed. `src/lib/seo.ts`, `src/lib/services-hub-faq.ts`, `src/app/campus-marketing/page.tsx`, `content/blog/`, `content/seo/publish-log.md`, `content/seo/autopublish-state.json`, `content/seo/keyword-map.md`, and `scripts/collegiate_seo_autopublish.py` were not edited.
+
 ## 2026-12-21 — Ranking-drop internal links for student marketing agency, student influencer marketing, college ad agency, college marketing company, and campus influencers (9 AM ET run)
 
 Google Search Console, sc-domain:collegiateagency.com, finalized Dec 13-19 vs Dec 6-12, pulled Dec 21, 2026 ~9:10 AM ET. "student marketing agency" moved from position 17.7 on 3 impressions to 56.2 on 13 impressions, split across 6 competing URLs.

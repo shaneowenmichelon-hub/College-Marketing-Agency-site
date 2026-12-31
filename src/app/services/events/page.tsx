@@ -152,6 +152,36 @@ export default function EventsPage() {
             </Link>
             .
           </p>
+          <p className="mt-4 max-w-3xl text-base leading-relaxed text-[color:var(--muted-on-light)]">
+            Event buyers comparing{" "}
+            <Link href="/insights/college-sports-marketing-agency" className="font-semibold text-accent">
+              college sports event marketing
+            </Link>
+            , a{" "}
+            <Link href="/insights/college-marketing-agency" className="font-semibold text-accent">
+              college marketing agency
+            </Link>
+            ,{" "}
+            <Link href="/insights/campus-brand-activation-agency" className="font-semibold text-accent">
+              on-campus activation
+            </Link>
+            , or a{" "}
+            <Link href="/insights/campus-product-launch" className="font-semibold text-accent">
+              campus brand rollout
+            </Link>{" "}
+            should use those owner guides. Brands comparing{" "}
+            <Link href="/insights/college-event-sponsorship" className="font-semibold text-accent">
+              ncaa event sponsorship opportunities
+            </Link>{" "}
+            can use the sponsorship guide. A published campus-night takeover is the{" "}
+            <Link
+              href="/work/beatbox-austin-takeover-camp-on-west"
+              className="font-semibold text-accent"
+            >
+              BeatBox Austin takeover at CAMP on West case study
+            </Link>
+            .
+          </p>
         </>
       }
       afterTactics={<EventSponsorships />}
