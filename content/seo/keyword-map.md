@@ -1,6 +1,6 @@
 # SEO Keyword Map
 
-Last updated: 2026-12-30
+Last updated: 2026-12-31
 
 Method: refreshed for brand-buyer inbound after reviewing the live `/insights/` sitemap, local MDX articles, the autopublisher state, and public search results for campus marketing, experiential, activation, sampling, and college agency queries on 2026-10-08. Search volume and numeric difficulty tools were not available in this environment, so volume is omitted and difficulty is qualitative marked ESTIMATE. Competing URLs are observed public search results where parseable. Competing URLs are not endorsed sources.
 
@@ -112,6 +112,42 @@ Method: refreshed for brand-buyer inbound after reviewing the live `/insights/` 
 - 2026-12-27 - `college marketing for moving and storage brands` - `/insights/college-marketing-for-moving-and-storage-brands`
 - 2026-12-28 - `college marketing for rideshare brands` - `/insights/college-marketing-for-rideshare-brands`
 - 2026-12-30 - `college marketing for outdoor brands` - `/insights/college-marketing-for-outdoor-brands`
+- 2026-12-31 - `campus takeover marketing` - `/insights/campus-takeover-marketing`
+
+## Run 76 research note (2026-12-31)
+
+Primary chosen: `campus takeover marketing`.
+
+The term is outside the 60-day lockout, not on the reserved pillar list, and not already an article. It was not in `content/blog`, `publish-log.md`, `keyword-queue.json`, or `keyword-map.md` before this run. A local check on 2026-12-31 found 0 hits for `campus takeover` in those files. The remaining unmatched items in `keyword-queue.json` overlap existing clusters: `welcome week brand activation` overlaps back-to-school, `campus ambassador program management` overlaps the ambassador cluster, `student organization sponsorship for brands` overlaps sponsorship and Greek life, and `campus ugc program` overlaps the creator cluster. The slug matches the keyword and does not contain `agency`. The title is `Campus Takeover Marketing: How Brands Own a College Town for a Day or Weekend`. The closest existing title, `College Street Team Marketing: How Brands Hire One`, scores 0.520 on a sequence match, under the 0.88 duplicate-title threshold. This page stays on saturating one campus and its off-campus strip for a day or a weekend. It links `/insights/campus-pop-up-activation` for a single short build, `/insights/college-tour-marketing` and `/insights/multi-campus-brand-activation` for multi-stop work, `/insights/college-nightlife-marketing` for the 21+ bar channel, and `/insights/college-campus-advertising` for posters and other paid campus media. No hard conflict, so the runner-ups were not substituted. Difficulty is ESTIMATE. No numeric keyword volume tool was available.
+
+The money-page link uses the anchor `college marketing agency`. Run 75 used `college digital marketing agency`. Run 74 used `college advertising agency`. Run 73 used `student marketing agency`. Run 72 used `college marketing agency`. The phrase `campus marketing agency` links to `/services`. The ambassador-hiring link uses `college brand ambassador agency` and points at `/services/brand-ambassadors`.
+
+The article follows the Dec 18 pricing gates. Event sponsorship is written as `$1,000 to $150,000`. Ambassador programs and product placement are custom quotes. Scoping links go to `/pricing`. The retired ambassador, chapter, campus, UGC, and activation fees are not written. The article does not name the retired trip brand, and it does not name an artist.
+
+The article does not copy competitor performance figures. The BeatBox Austin takeover case study was opened on 2026-12-31 and linked. The only figures in the article from that page are: CAMP on West's POS recorded 246 BeatBox items sold that night, 233 all-flavors units and 13 BeatBox cocktails. The Fall 2026 Night School Tour page was opened the same day and linked only for 13 shows from Aug 17 to Oct 10, 2026, across 12 campus markets in 10 states.
+
+Dated pages opened 2026-12-31 and cited:
+
+- MSS Media, "Traditional Campus Media: Campus Takeovers," datePublished December 10, 2024 (https://info.mssmedia.com/blog/campus-takeovers). The page defines a campus takeover as out-of-home advertising domination. The research brief had listed a September 2026 date; the live page date is December 10, 2024.
+- Fizz, "Campus Swarm Playbook: How to Run an On-Campus Activation," October 19, 2026, updated December 11, 2026 (https://fizz.social/blog/campus-swarm-playbook). Survey figures were not copied.
+- dio USA, "University Media," datePublished February 16, 2018 (https://diousa.com/university-media/). The page sells a 3 consecutive days per market activation.
+- American Guerrilla Marketing, Millie Phillips, "Campus Brand Activation: Guerrilla Marketing at Universities," September 12, 2026 (https://americanguerrillamarketing.com/articles/campus-brand-activation/).
+- University of Florida, Regulation 4.006, amended December 4, 2020 (https://policy.ufl.edu/regulation/4-006/).
+- Federal Trade Commission, "Guides Concerning the Use of Endorsements and Testimonials in Advertising," Federal Register, July 26, 2023 (https://www.govinfo.gov/content/pkg/FR-2023-07-26/html/2023-14795.htm).
+- Collegiate Agency, "BeatBox Austin: a private-show bar takeover that sold 246 BeatBox items in one night," dated December 13, 2026 (https://collegiateagency.com/work/beatbox-austin-takeover-camp-on-west).
+- Collegiate Agency, "Night School Tour, Fall 2026: NÜTRL and BeatBox across 13 college-market shows," dated December 13, 2026 (https://collegiateagency.com/work/night-school-tour-fall-2026-nutrl-beatbox).
+
+Opened the same day and not cited: American Guerrilla Marketing's off-campus article redirected to `/college-marketing/` on the later check. Victory Lap West Campus's event page lists takeovers and popups and does not name Lucchese. A November 2026 Instagram recap of a Lucchese takeover at that venue was not re-opened as a readable page.
+
+Runner-ups, not locked:
+
+- `off-campus college marketing`. Real buyer question, but overlaps nightlife and campus advertising. Not chosen.
+- `college bar marketing for brands`. 21+ compliance-heavy, and overlaps college-nightlife-marketing. Not chosen.
+- `college promo code marketing`. Overlaps `/insights/college-marketing-roi`. Not chosen.
+- `college recruitment marketing agency`. Search Console signal, but overlaps `/insights/campus-recruiting-marketing` and no fitting photos. Not chosen.
+- `welcome week brand activation`. Long-tail of the back-to-school article. Not chosen.
+
+Photo supply: 3 owned photos were free under the 4-article window (`nutrl-bar-takeover.jpg`, `bloom-sampling-campus-nightlife.jpg`, `beatbox-stage-crowd-festival.jpg`). That is a low-photo-supply warning. The run still publishes. Hero is a NUTRL bar takeover (setup). Inline frames are one guest holding a Bloom can (product/crowd) and a BEATBOX carton held toward a stage and crowd (crowd/product). The previous article's hero, `nutrl-outdoor-campus-event.jpg`, was not reused. The slug does not contain `agency`.
 
 ## Run 75 research note (2026-12-30)
 
