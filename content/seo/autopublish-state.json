@@ -1,19 +1,19 @@
 {
   "last_success": {
-    "primary_keyword": "college marketing for outdoor brands",
-    "run_no": 75,
-    "slug": "college-marketing-for-outdoor-brands",
-    "url": "https://collegiateagency.com/insights/college-marketing-for-outdoor-brands",
-    "word_count": 1659,
-    "verified_at": "2026-12-30T02:58:38-06:00",
-    "note": "Run 75 college marketing for outdoor brands guide. verified_at is the live check. The clock advanced 36 hours plus 836 seconds from that check so a resumed routine does not burst a second article."
+    "primary_keyword": "campus takeover marketing",
+    "run_no": 76,
+    "slug": "campus-takeover-marketing",
+    "url": "https://collegiateagency.com/insights/campus-takeover-marketing",
+    "word_count": 1488,
+    "verified_at": "2026-12-31T14:58:30-06:00",
+    "note": "Run 76 campus takeover marketing guide. verified_at is the live check. The clock advanced 36 hours plus 182 seconds from that check so a resumed routine does not burst a second article."
   },
-  "next_run_at": "2026-12-31T15:12:34-06:00",
+  "next_run_at": "2027-01-02T03:01:32-06:00",
   "retry_at": null,
   "retry_count": 0,
   "retry_run_no": null,
-  "schedule_anchor": "2026-12-30T02:58:38-06:00",
-  "schedule_jitter_seconds": 836,
+  "schedule_anchor": "2026-12-31T14:58:30-06:00",
+  "schedule_jitter_seconds": 182,
   "schedule_policy": "36 elapsed hours + uniform integer 0..1800 seconds; first watchdog tick at/after eligibility",
-  "schedule_repair": "Run 75 advanced the clock 36 hours plus 836 seconds from the live check so a resumed routine does not burst a second article."
+  "schedule_repair": "Run 76 advanced the clock 36 hours plus 182 seconds from the live check so a resumed routine does not burst a second article."
 }
