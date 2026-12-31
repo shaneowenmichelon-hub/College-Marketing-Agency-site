@@ -22,8 +22,6 @@ Opened 2026-12-31 and cited in the article:
 
 - MSS Media, "Traditional Campus Media: Campus Takeovers," datePublished December 10, 2024 (https://info.mssmedia.com/blog/campus-takeovers). The page defines a campus takeover as out-of-home advertising domination across campus. CPM claims were not copied.
 - Fizz, "Campus Swarm Playbook: How to Run an On-Campus Activation," October 19, 2026, updated December 11, 2026 (https://fizz.social/blog/campus-swarm-playbook). The page sells Campus Swarms with Front Door Takeovers. Survey figures and wrap-report counts were not copied.
-- dio USA, "University Media," datePublished February 16, 2018 (https://diousa.com/university-media/). The page sells a 3 consecutive days per market activation. Package extras were not copied as Collegiate Agency offers.
-- American Guerrilla Marketing, Millie Phillips, "Campus Brand Activation: Guerrilla Marketing at Universities," September 12, 2026 (https://americanguerrillamarketing.com/articles/campus-brand-activation/). The page maps on-campus corridors and off-campus student neighborhoods. Performance claims were not copied.
 - University of Florida, Regulation 4.006, "Commercial Activity; Selling of Merchandise, Activities Involving Off-Campus Vendors," amended December 4, 2020 (https://policy.ufl.edu/regulation/4-006/).
 - Federal Trade Commission, "Guides Concerning the Use of Endorsements and Testimonials in Advertising," Federal Register, July 26, 2023 (https://www.govinfo.gov/content/pkg/FR-2023-07-26/html/2023-14795.htm).
 - Collegiate Agency, "BeatBox Austin: a private-show bar takeover that sold 246 BeatBox items in one night," dated December 13, 2026 (https://collegiateagency.com/work/beatbox-austin-takeover-camp-on-west). Figures in the article are only the ones on that page: CAMP on West's POS recorded 246 BeatBox items sold that night, 233 all-flavors units and 13 BeatBox cocktails.
@@ -31,6 +29,8 @@ Opened 2026-12-31 and cited in the article:
 
 Opened the same day and not cited:
 
+- dio USA, "University Media," datePublished February 16, 2018 (https://diousa.com/university-media/). The live verifier received HTTP 202, so the article does not link it.
+- American Guerrilla Marketing, Millie Phillips, "Campus Brand Activation: Guerrilla Marketing at Universities," September 12, 2026 (https://americanguerrillamarketing.com/articles/campus-brand-activation/). A later HTTP check received 403, so the article does not link it.
 - American Guerrilla Marketing, "Marketing to College Students Off Campus: How It Installs" (https://americanguerrillamarketing.com/articles/marketing-to-college-students-off-campus/). The later check redirected to https://americanguerrillamarketing.com/college-marketing/, so the article does not link it.
 - Victory Lap West Campus, "Host an Event" (https://www.victorylapbar.com/west-campus-events). The page lists takeovers and popups at 504 W. 24th St. It does not name Lucchese. No publication date for a takeover recap was on the page.
 - A November 2026 Victory Lap West Campus Instagram recap of a Lucchese takeover was not re-opened as a readable page, so it is not cited.

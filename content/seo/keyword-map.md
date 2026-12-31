@@ -130,14 +130,12 @@ Dated pages opened 2026-12-31 and cited:
 
 - MSS Media, "Traditional Campus Media: Campus Takeovers," datePublished December 10, 2024 (https://info.mssmedia.com/blog/campus-takeovers). The page defines a campus takeover as out-of-home advertising domination. The research brief had listed a September 2026 date; the live page date is December 10, 2024.
 - Fizz, "Campus Swarm Playbook: How to Run an On-Campus Activation," October 19, 2026, updated December 11, 2026 (https://fizz.social/blog/campus-swarm-playbook). Survey figures were not copied.
-- dio USA, "University Media," datePublished February 16, 2018 (https://diousa.com/university-media/). The page sells a 3 consecutive days per market activation.
-- American Guerrilla Marketing, Millie Phillips, "Campus Brand Activation: Guerrilla Marketing at Universities," September 12, 2026 (https://americanguerrillamarketing.com/articles/campus-brand-activation/).
 - University of Florida, Regulation 4.006, amended December 4, 2020 (https://policy.ufl.edu/regulation/4-006/).
 - Federal Trade Commission, "Guides Concerning the Use of Endorsements and Testimonials in Advertising," Federal Register, July 26, 2023 (https://www.govinfo.gov/content/pkg/FR-2023-07-26/html/2023-14795.htm).
 - Collegiate Agency, "BeatBox Austin: a private-show bar takeover that sold 246 BeatBox items in one night," dated December 13, 2026 (https://collegiateagency.com/work/beatbox-austin-takeover-camp-on-west).
 - Collegiate Agency, "Night School Tour, Fall 2026: NÜTRL and BeatBox across 13 college-market shows," dated December 13, 2026 (https://collegiateagency.com/work/night-school-tour-fall-2026-nutrl-beatbox).
 
-Opened the same day and not cited: American Guerrilla Marketing's off-campus article redirected to `/college-marketing/` on the later check. Victory Lap West Campus's event page lists takeovers and popups and does not name Lucchese. A November 2026 Instagram recap of a Lucchese takeover at that venue was not re-opened as a readable page.
+Opened the same day and not cited: dio USA's University Media page returned HTTP 202 to the live verifier. American Guerrilla Marketing's campus-brand-activation page returned HTTP 403 on the later check. American Guerrilla Marketing's off-campus article redirected to `/college-marketing/` on the later check. Victory Lap West Campus's event page lists takeovers and popups and does not name Lucchese. A November 2026 Instagram recap of a Lucchese takeover at that venue was not re-opened as a readable page.
 
 Runner-ups, not locked:
 
