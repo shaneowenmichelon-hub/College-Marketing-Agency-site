@@ -1,5 +1,27 @@
 # SEO changelog
 
+## 2026-12-24 — Ranking-drop defense and AEO cleanup on two stale case studies and the welcome-week article
+
+Google Search Console, sc-domain:collegiateagency.com, finalized Dec 16-22 vs Dec 9-15, pulled Dec 24, 2026. "ambassador programs for college students" moved from position 21.7 on 7 impressions to 59.5 on 11 impressions. "agency transition process" moved from 56.3 on 8 impressions to 83.0 on 7 impressions. "college recruitment advertising" moved from 40.1 on 8 impressions to 61.0 on 27 impressions. "agency college marketing" moved from 10.8 on 12 impressions to 31.0 on 14 impressions. "college marketing agencies" moved from 45.3 on 21 impressions to 64.1 on 17 impressions. "higher education marketing companies new orleans" moved from 14.0 on 5 impressions to 31.2 on 13 impressions. "college marketing strategies" moved from 43.8 on 11 impressions to 57.8 on 12 impressions. "campus brand rollout" moved from 3.3 on 4 impressions to 12.3 on 6 impressions. "college sports event marketing" moved from 37.9 on 16 impressions to 44.1 on 17 impressions. "sorority pr" moved from 53.0 on 18 impressions to 57.8 on 24 impressions.
+
+`/insights/why-welcome-week-is-the-highest-leverage-moment-on-campus` moved from 0 clicks, 7 impressions, position 13.3 to 0 clicks, 5 impressions, position 5.8.
+
+Dylan audit_url on Dec 24, 2026: `/work/nutrl-night-school-tour-product-placement` scored 16 pass / 1 warn / 0 fail. The warn was an 84-character H1. `/work/sos-consultants-nola-campus-leasing-ambassadors` had an 85-character H1. Both case studies had 0 links to `/insights/*`. Dylan audit_article on the welcome-week article scored 93, with 1 fail: 8 of 20 paragraphs had more than 3 sentences.
+
+### Which pages were edited
+
+The SOS case study was last modified Nov 18, 2026. The NÜTRL case study was last modified Nov 10, 2026. The welcome-week article was dated May 20, 2026. All three sat outside the 14-day review window. Featured Fall 2026 case studies modified Dec 13, 2026, and every `content/blog/*.mdx` file, stayed unedited.
+
+`/work/sos-consultants-nola-campus-leasing-ambassadors` shortens the H1 from 85 characters to `SOS Consultants Nola: campus ambassadors & 11x ROAS` (51 characters). `date` stays 2026-08-03. `dateModified` is 2026-12-24. The body adds `/insights/college-brand-ambassador-program` with anchor "ambassador programs for college students", `/insights/college-marketing-agency` with anchor "college marketing agencies", `/campus-marketing/new-orleans` with anchor "New Orleans campus marketing", and `/services/brand-ambassadors` with anchor "campus brand ambassador services". Published figures stay $2.5K, 2 shows, 1 ambassador post round, and 11x ROAS.
+
+`/work/nutrl-night-school-tour-product-placement` shortens the H1 from 84 characters to `NÜTRL Night School Tour: 425 cases, 5M social insights` (54 characters). `date` stays 2026-08-02. `dateModified` is 2026-12-24. The hash link `/services#product-placement` now points at `/services/product-placement`. The body adds `/insights/college-marketing-agency` with anchor "college marketing agency", `/insights/campus-product-launch` with anchor "campus brand rollout", `/insights/college-sports-marketing-agency` with anchor "college sports event marketing", and `/work/night-school-tour-fall-2026-nutrl-beatbox`. Published figures stay 425 total cases, 350 venue case buys, 75 partner organization cases, roughly 5M social insights, and an estimated $175,000 in paid media value. The redirected `/insights` copy `nutrlInsightBody` was not edited.
+
+`/insights/why-welcome-week-is-the-highest-leverage-moment-on-campus` splits every paragraph over 3 sentences. Two H3s keep runs at 4 paragraphs or fewer. `date` stays 2026-05-20. `dateModified` is 2026-12-24. Existing links stay. New body links: `/insights/college-marketing-agency` ("college marketing agencies"), `/insights/college-brand-ambassador-program` ("ambassador programs for college students"), `/insights/switching-campus-marketing-agencies` ("switching campus marketing agencies and the agency transition process"), `/insights/campus-recruiting-marketing` ("college recruitment advertising"), `/insights/college-marketing-strategy` ("college marketing strategies"), `/insights/campus-product-launch` ("campus brand rollout"), `/insights/greek-life-marketing-agency` ("sorority PR"), `/work/nutrl-night-school-tour-product-placement` (350 venue case buys, 75 partner organization cases, roughly 5M social insights, estimated $175,000 paid media value), and `/work/beatbox-austin-takeover-camp-on-west` (246 BeatBox items sold in one night).
+
+### What stayed the same
+
+No new statistic, client, result, review, or price. Inquiry stays the form. `/insights` was already 2026-12-24. The campus-events hub follows the welcome-week revision to 2026-12-24. Sitemap `lastmod` for `/work` and `/llm-info` is 2026-12-24 because `src/lib/content.ts` is a source file for those routes. `content/seo/publish-log.md`, `content/seo/autopublish-state.json`, `content/seo/keyword-map.md`, and `scripts/collegiate_seo_autopublish.py` were not edited.
+
 ## 2026-12-21 — Ranking-drop internal links for student marketing agency, student influencer marketing, college ad agency, college marketing company, and campus influencers (9 AM ET run)
 
 Google Search Console, sc-domain:collegiateagency.com, finalized Dec 13-19 vs Dec 6-12, pulled Dec 21, 2026 ~9:10 AM ET. "student marketing agency" moved from position 17.7 on 3 impressions to 56.2 on 13 impressions, split across 6 competing URLs.

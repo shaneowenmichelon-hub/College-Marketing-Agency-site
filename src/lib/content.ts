@@ -239,16 +239,29 @@ const nutrlInsightBody: ArticleBlock[] = [
 const welcomeWeekBody: ArticleBlock[] = [
   {
     type: "p",
-    html: "Ask anyone who markets to college students where the leverage is, and the honest answer is a window most brands sleep through. The first two weeks of each semester - welcome week, syllabus week, whatever a given campus calls it - are when the entire social and behavioral map of the year gets drawn. A brand that shows up authentically in that window doesn't just buy attention; it buys a place in habits that hold for months. We build our whole events calendar around this, and it's the single most repeatable edge we hand to brands.",
+    html: "Ask anyone who markets to college students where the leverage is, and the honest answer is a window most brands sleep through. The first two weeks of each semester - welcome week, syllabus week, whatever a given campus calls it - are when the entire social and behavioral map of the year gets drawn.",
+  },
+  {
+    type: "p",
+    html: "A brand that shows up authentically in that window doesn't just buy attention; it buys a place in habits that hold for months. We build our whole events calendar around this, and it's the single most repeatable edge we hand to brands. Teams comparing <a href=\"/insights/college-marketing-agency\">college marketing agencies</a> can use that window as a first filter.",
   },
   { type: "h2", text: "The first two weeks set the whole year" },
   {
     type: "p",
-    html: "At the start of a semester, students are deciding almost everything at once: which friend groups they'll run with, which spots they'll frequent, which routines and loyalties will define the next several months. Move-in, the org fair, the first parties, the first trip to the store to stock a dorm or apartment - it all happens in a compressed, high-stakes stretch where nothing is settled yet. Openness is at its absolute peak. New students especially are actively looking for what to adopt, and returning students are resetting their defaults after a summer away.",
+    html: "At the start of a semester, students are deciding almost everything at once: which friend groups they'll run with, which spots they'll frequent, which routines and loyalties will define the next several months. Move-in, the org fair, the first parties, the first trip to the store to stock a dorm or apartment - it all happens in a compressed, high-stakes stretch where nothing is settled yet.",
   },
   {
     type: "p",
-    html: "A brand that lands authentically in that moment buys mindshare that a mid-semester push simply can't reach, because by October those decisions are already made. The energy drink someone grabs during their first week becomes the one they keep in the fridge. The seltzer handed to them at the first big show becomes the one they ask for at the next party. Habits formed under that much social pressure are sticky in a way that a random Tuesday in the middle of the term will never replicate.",
+    html: "Openness is at its absolute peak. New students especially are actively looking for what to adopt, and returning students are resetting their defaults after a summer away. That is also when <a href=\"/insights/campus-recruiting-marketing\">college recruitment advertising</a> has to land, because the same students are choosing which brands and which opportunities to take seriously.",
+  },
+  { type: "h3", text: "Habits that form before October" },
+  {
+    type: "p",
+    html: "A brand that lands authentically in that moment buys mindshare that a mid-semester push simply can't reach, because by October those decisions are already made. The energy drink someone grabs during their first week becomes the one they keep in the fridge.",
+  },
+  {
+    type: "p",
+    html: "The seltzer handed to them at the first big show becomes the one they ask for at the next party. Habits formed under that much social pressure are sticky in a way that a random Tuesday in the middle of the term will never replicate.",
   },
   {
     type: "p",
@@ -257,25 +270,49 @@ const welcomeWeekBody: ArticleBlock[] = [
   { type: "h2", text: "The cost of showing up late" },
   {
     type: "p",
-    html: "The flip side of all that leverage is what happens when a brand waits. A campaign that launches in week seven is fighting uphill against loyalties that have already hardened - it has to <em>displace</em> a habit instead of forming one, which is far more expensive and far less certain. Mid-semester spend isn't wasted, but it's working against the calendar rather than with it. The brands that win a campus almost always got there first, in the window when students were still deciding who to let in. Timing isn't a detail here; it's most of the strategy.",
+    html: "The flip side of all that leverage is what happens when a brand waits. A campaign that launches in week seven is fighting uphill against loyalties that have already hardened - it has to <em>displace</em> a habit instead of forming one, which is far more expensive and far less certain.",
+  },
+  {
+    type: "p",
+    html: "Mid-semester spend isn't wasted, but it's working against the calendar rather than with it. The brands that win a campus almost always got there first, in the window when students were still deciding who to let in. Timing isn't a detail here; it's most of the strategy.",
+  },
+  {
+    type: "p",
+    html: "Brands that already have a partner and need a cleaner handoff can follow <a href=\"/insights/switching-campus-marketing-agencies\">switching campus marketing agencies and the agency transition process</a> before the next welcome week starts.",
   },
   { type: "h2", text: "Why events beat ads in this window" },
   {
     type: "p",
-    html: "A feed impression during syllabus week competes with a thousand others and is forgotten in seconds. An in-person moment during the same window does something a screen can't: it attaches a brand to a real memory, in a high-energy, high-openness setting, surrounded by the exact peers whose opinions students are calibrating against. That's presence and authenticity over raw reach - and it's why experiential integration outperforms media spend precisely when students are most impressionable. You're not renting eyeballs; you're becoming part of the story of someone's first week.",
+    html: "A feed impression during syllabus week competes with a thousand others and is forgotten in seconds. An in-person moment during the same window does something a screen can't: it attaches a brand to a real memory, in a high-energy, high-openness setting, surrounded by the exact peers whose opinions students are calibrating against.",
   },
   {
     type: "p",
-    html: "Picture the two versions side by side. In one, a student scrolls past a video ad for a drink between classes and forgets it before they've unlocked the next app. In the other, that same student is handed the same drink at a packed welcome-week show, tries it while the headliner is on, sees their friends holding it too, and posts the moment themselves. Only one of those creates an association strong enough to survive to the checkout line. The medium isn't a nice-to-have - it's the entire difference between reach and recall.",
+    html: "That's presence and authenticity over raw reach - and it's why experiential integration outperforms media spend precisely when students are most impressionable. You're not renting eyeballs; you're becoming part of the story of someone's first week.",
+  },
+  {
+    type: "p",
+    html: "Picture the two versions side by side. In one, a student scrolls past a video ad for a drink between classes and forgets it before they've unlocked the next app. In the other, that same student is handed the same drink at a packed welcome-week show, tries it while the headliner is on, sees their friends holding it too, and posts the moment themselves.",
+  },
+  {
+    type: "p",
+    html: "Only one of those creates an association strong enough to survive to the checkout line. The medium isn't a nice-to-have - it's the entire difference between reach and recall. A published campus-night example is the <a href=\"/work/beatbox-austin-takeover-camp-on-west\">BeatBox Austin takeover at CAMP on West</a>, where 246 BeatBox items sold in one night.",
   },
   { type: "h2", text: "Our proof: the Night School Tour" },
   {
     type: "p",
-    html: "This isn't theory for us. The <strong>Night School Tour</strong> is our flagship welcome-week and syllabus-week concert series - an owned, ever-growing network of shows that run one to two times per school year across our campus markets. It's infrastructure brands can plug into on day one, not a program we'd have to build from scratch for each campaign. The stages, the talent, the campus relationships, and the crowd are already there.",
+    html: "This isn't theory for us. The <strong>Night School Tour</strong> is our flagship welcome-week and syllabus-week concert series - an owned, ever-growing network of shows that run one to two times per school year across our campus markets.",
+  },
+  {
+    type: "p",
+    html: "It's infrastructure brands can plug into on day one, not a program we'd have to build from scratch for each campaign. The stages, the talent, the campus relationships, and the crowd are already there.",
   },
   {
     type: "p",
     html: `That network is real and it's sizeable. Across our footprint we work with roughly ${getStat("campuses")} campus markets and a student-facing reach in the range of ${getStat("studentsReached")} - the kind of scale that turns a single welcome-week window into a coordinated, multi-market moment rather than a one-off activation.`,
+  },
+  {
+    type: "p",
+    html: "One presenting-sponsor write-up is the <a href=\"/work/nutrl-night-school-tour-product-placement\">NÜTRL Night School Tour product placement</a> case study: 350 venue case buys, 75 partner organization cases, roughly 5M social insights, and an estimated $175,000 in paid media value.",
   },
   { type: "h2", text: "The structural advantage: who's behind us" },
   {
@@ -284,7 +321,12 @@ const welcomeWeekBody: ArticleBlock[] = [
   },
   {
     type: "p",
-    html: "That's the difference between us and a generic marketing agency. A typical agency approaches a campus activation as a project to assemble from scratch: find a venue, pull permits, book talent, hope a crowd materializes, and absorb the risk if it doesn't. We start from the opposite end. The show already exists, the students already come, and the brand is stepping into a moment with its own gravity rather than manufacturing one. When the events are owned, the brand's dollars go into <em>integration</em> - being part of the night - instead of into praying the night happens at all.",
+    html: "That's the difference between us and a generic marketing agency. A typical agency approaches a campus activation as a project to assemble from scratch: find a venue, pull permits, book talent, hope a crowd materializes, and absorb the risk if it doesn't. We start from the opposite end.",
+  },
+  { type: "h3", text: "Owned shows change where the budget goes" },
+  {
+    type: "p",
+    html: "The show already exists, the students already come, and the brand is stepping into a moment with its own gravity rather than manufacturing one. When the events are owned, the brand's dollars go into <em>integration</em> - being part of the night - instead of into praying the night happens at all.",
   },
   {
     type: "p",
@@ -297,7 +339,7 @@ const welcomeWeekBody: ArticleBlock[] = [
   { type: "h2", text: "How a brand plugs in" },
   {
     type: "p",
-    html: "Once you're inside a welcome-week show, the ways to integrate are concrete and stack on top of each other: If ambassadors or creators post about those integrations, include the <a href=\"https://www.law.cornell.edu/cfr/text/16/255.5\">FTC disclosure guidance for paid or gifted posts</a> in the brief so a familiar campus voice does not obscure the brand relationship.",
+    html: "Once you're inside a welcome-week show, the ways to integrate are concrete and stack on top of each other. If ambassadors or creators post about those integrations, include the <a href=\"https://www.law.cornell.edu/cfr/text/16/255.5\">FTC disclosure guidance for paid or gifted posts</a> in the brief so a familiar campus voice does not obscure the brand relationship. Brands staffing <a href=\"/insights/college-brand-ambassador-program\">ambassador programs for college students</a> can put that disclosure in the same brief as the show plan.",
   },
   {
     type: "ul",
@@ -312,6 +354,10 @@ const welcomeWeekBody: ArticleBlock[] = [
   {
     type: "p",
     html: "Welcome week is the highest-leverage moment on the campus calendar, it comes around only once or twice a year per school, and the inventory for any given market is finite. The brands that win it are the ones that decide early. If reaching students where their year actually takes shape is on your list, the move is to claim a welcome-week window before the markets you care about are spoken for.",
+  },
+  {
+    type: "p",
+    html: "Planning notes for <a href=\"/insights/college-marketing-strategy\">college marketing strategies</a> and a <a href=\"/insights/campus-product-launch\">campus brand rollout</a> sit on those guides. Chapter programs that need <a href=\"/insights/greek-life-marketing-agency\">sorority PR</a> can use that guide before the first welcome-week night.",
   },
   {
     type: "p",
@@ -360,6 +406,7 @@ const legacyPosts: Post[] = [
     excerpt:
       "The first two weeks of each semester decide the whole year. Why in-person beats ads in that window - and how brands plug into our Night School Tour network.",
     date: "2026-05-20",
+    dateModified: "2026-12-24",
     author: AUTHOR,
     ctaService: "events",
     body: welcomeWeekBody,
@@ -485,7 +532,11 @@ const sosConsultantsArticle: ArticleBlock[] = [
   },
   {
     type: "p",
-    html: "For local businesses trying to reach college students, this is the model we want to repeat. You do not need a massive national budget to create real movement on campus. You need the right audience, a student-trusted distribution layer, a reason for the brand to appear in the real world, and paid media targeted tightly enough that every dollar stays close to the students who can act. SOS Consultants Nola proved that a lean, coordinated campus package can produce performance-level returns when ambassadors, events, and ads are treated as one system. The same market is written up as <a href=\"/campus-marketing/new-orleans\">college marketing in New Orleans</a>.",
+    html: "For local businesses trying to reach college students, this is the model we want to repeat. You do not need a massive national budget to create real movement on campus. You need the right audience, a student-trusted distribution layer, a reason for the brand to appear in the real world, and paid media targeted tightly enough that every dollar stays close to the students who can act. SOS Consultants Nola proved that a lean, coordinated campus package can produce performance-level returns when ambassadors, events, and ads are treated as one system. The same market is written up as <a href=\"/campus-marketing/new-orleans\">New Orleans campus marketing</a>.",
+  },
+  {
+    type: "p",
+    html: 'Brands staffing <a href="/insights/college-brand-ambassador-program">ambassador programs for college students</a> can use this leasing campaign as a local example. Teams comparing <a href="/insights/college-marketing-agency">college marketing agencies</a> can check whether the partner can run <a href="/services/brand-ambassadors">campus brand ambassador services</a> with the same creative on campus and in paid social.',
   },
   {
     type: "p",
@@ -510,7 +561,7 @@ const nutrlNightSchoolArticle: ArticleBlock[] = [
   },
   {
     type: "p",
-    html: "This is exactly what <a href=\"/services#product-placement\">product placement should do</a> in college marketing. The product cannot just appear in a recap photo after the fact. It has to be present in the room, attached to the hosts, seen by the crowd, and reinforced by the students who have real distribution power on campus. Night School gave NÜTRL that structure: a live event series with existing attention, local partners with social credibility, and ambassadors capable of pushing the same message before and after each stop.",
+    html: "This is exactly what <a href=\"/services/product-placement\">product placement should do</a> in college marketing. The product cannot just appear in a recap photo after the fact. It has to be present in the room, attached to the hosts, seen by the crowd, and reinforced by the students who have real distribution power on campus. Night School gave NÜTRL that structure: a live event series with existing attention, local partners with social credibility, and ambassadors capable of pushing the same message before and after each stop.",
   },
   { type: "h2", text: "Why presenting sponsor status mattered" },
   {
@@ -532,6 +583,10 @@ const nutrlNightSchoolArticle: ArticleBlock[] = [
   },
   {
     type: "p",
+    html: 'A later presenting-sponsor run is written up as the <a href="/work/night-school-tour-fall-2026-nutrl-beatbox">Fall 2026 Night School Tour</a>. Brands planning a <a href="/insights/campus-product-launch">campus brand rollout</a> or <a href="/insights/college-sports-marketing-agency">college sports event marketing</a> can use those guides, and teams comparing a <a href="/insights/college-marketing-agency">college marketing agency</a> can start with that hiring checklist.',
+  },
+  {
+    type: "p",
     html: 'If your brand wants college product placement that reaches beyond a logo, the model is clear: own the event moment, put product into the partner network, and let campus ambassadors turn that placement into social proof. <a href="/contact">Tell us the markets you want</a>, and we can build the right Night School or campus-event package around your launch.',
   },
 ];
@@ -547,12 +602,12 @@ export const caseStudies: CaseStudy[] = [
   {
     slug: "sos-consultants-nola-campus-leasing-ambassadors",
     date: "2026-08-03",
-    dateModified: "2026-11-18",
+    dateModified: "2026-12-24",
     cover: "apartment",
     imageAlt: "Illustration of an apartment block with units filling up and a LEASED sign",
     brand: "SOS Consultants Nola",
     type: "Brand Ambassadors",
-    headline: "How a New Orleans leasing agency turned campus ambassadors and Meta ads into 11x ROAS",
+    headline: "SOS Consultants Nola: campus ambassadors & 11x ROAS",
     stat: "11x",
     statLabel: "return on ad spend",
     metrics: [
@@ -591,7 +646,7 @@ export const caseStudies: CaseStudy[] = [
   {
     slug: "nutrl-night-school-tour-product-placement",
     date: "2026-08-02",
-    dateModified: "2026-11-10",
+    dateModified: "2026-12-24",
     metaTitle: "NÜTRL Product Placement for Brands",
     metaDescription:
       "Brands hire Collegiate Agency for product placement. NÜTRL was presenting sponsor of the Night School Tour: 425 cases and roughly 5M social insights.",
@@ -599,7 +654,7 @@ export const caseStudies: CaseStudy[] = [
     imageAlt: "Staffer holding a NUTRL can at the branded NUTRL bar cart",
     brand: "NÜTRL",
     type: "Product Placement",
-    headline: "How NÜTRL turned Night School Tour sponsorship into 425 cases and 5M social insights",
+    headline: "NÜTRL Night School Tour: 425 cases, 5M social insights",
     stat: "425",
     statLabel: "total cases moved",
     metrics: [
