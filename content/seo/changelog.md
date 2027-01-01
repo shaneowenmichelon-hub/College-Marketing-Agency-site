@@ -1,5 +1,25 @@
 # SEO changelog
 
+## 2027-01-01 — College campus advertising owner-page recovery
+
+Google Search Console, sc-domain:collegiateagency.com, dataState all, pulled Jan 1, 2027. `/insights/college-campus-advertising` held 145 impressions and 2 clicks Dec 14-20, then 1 impression Dec 21-27. Daily rows from Dec 23 show 1-2 impressions on days with any impressions. URL Inspection the same morning: Submitted and indexed, self-canonical, last crawl Dec 12, 2026.
+
+28-day queries Dec 3-30 on the owner URL: "college campus advertising" 21 impressions, position 18.5; "college university campus advertising" 20, position 15.3; "university campus advertising" 16, position 18.2; "campus advertising" 14, position 12.2; "how much does digital advertising on campus cost?" 12, position 7.8. The sibling `/insights/college-marketing-campaigns` also received "college campus advertising" (11 impressions, position 34.5), "college university campus advertising" (8, position 28.1), and "campus advertising" (3, position 20.0). That sibling stays unedited.
+
+Dylan audit_article on Jan 1, 2027 scored the live owner 83. Fails: 11 of 28 paragraphs over 3 sentences, and runs of 5 paragraphs after the H1 and 6 after "Which college campus advertising formats can a brand buy?". Warn: title `College Campus Advertising | Collegiate Agency` is 46 characters.
+
+### What changed on the owner page
+
+The H1 stays `College Campus Advertising: Formats a Brand Can Buy`. The document title is now `College Campus Advertising for Brands | Collegiate Agency` (57 characters). The opening is 38 words and keeps the exact phrase "college campus advertising". Paragraphs over 3 sentences were split. New H2s and H3s keep every run at 4 paragraphs or fewer. FAQ questions now include "What is university campus advertising?", "What counts as campus advertising a brand can buy?", and "How much does digital advertising on campus cost?". The cost answer names no screen rate and points at `/pricing`. One FAQPage still uses that same list. The page links `/work/beatbox-austin-takeover-camp-on-west`. The only figures are the ones on that page: the screens carried BeatBox creative all night, and CAMP on West's POS recorded 246 BeatBox items sold that night, 233 all-flavors units and 13 BeatBox cocktails.
+
+`date` stays 2026-12-10. `dateModified` is 2027-01-01. The byline stays Shane Michelon, Founder. Article schema stays.
+
+### Which donor pages were edited
+
+Every blog file has a git commit on or after Dec 18, 2026, from the rate-card and related merges, so the 14-day window used here is the same `dateModified` window prior ranking-drop runs used, plus the open-PR exclusion list. `/insights/college-nightlife-marketing` (`dateModified` 2026-12-16) adds exact "college campus advertising". `/insights/college-sports-marketing-agency` (`dateModified` 2026-12-16) adds exact "university campus advertising". `/insights/college-marketing-for-micromobility-brands` (`dateModified` 2026-12-13) adds "campus advertising formats". Exact "campus advertising" stays on `/insights/college-event-marketing-agency`, which is locked, pointing at `/insights/college-marketing-campaigns`. Donor `dateModified` is 2027-01-01. `/insights` follows the newest revision to 2027-01-01.
+
+No new statistic, client, result, review, or price. Event sponsorship stays $1,000 to $150,000. Ambassador programs and product placement stay a custom quote based on campuses and scope. Inquiry stays the form. `content/seo/publish-log.md`, `content/seo/autopublish-state.json`, `content/seo/keyword-map.md`, and `scripts/collegiate_seo_autopublish.py` were not edited.
+
 ## 2026-12-21 — Ranking-drop internal links for student marketing agency, student influencer marketing, college ad agency, college marketing company, and campus influencers (9 AM ET run)
 
 Google Search Console, sc-domain:collegiateagency.com, finalized Dec 13-19 vs Dec 6-12, pulled Dec 21, 2026 ~9:10 AM ET. "student marketing agency" moved from position 17.7 on 3 impressions to 56.2 on 13 impressions, split across 6 competing URLs.
