@@ -5,6 +5,7 @@ import { CTASection } from "@/components/CTASection";
 import { SectionHeading } from "@/components/SectionHeading";
 import { BreadcrumbJsonLd } from "@/components/seo/JsonLd";
 import { Section } from "@/components/ui/Section";
+import { cityBuyerGuides } from "@/lib/campus-market-guides";
 import {
   cityBreadcrumbItems,
   cityServiceStructuredData,
@@ -39,6 +40,7 @@ export default async function CampusMarketPage({ params }: { params: Params }) {
   const market = publishedMarket(slug);
   if (!market) notFound();
   const doc = marketDocument(market);
+  const guides = cityBuyerGuides(market);
 
   return (
     <>
@@ -87,6 +89,28 @@ export default async function CampusMarketPage({ params }: { params: Params }) {
             {doc.moneyAnchor}
           </Link>.
         </p>
+      </Section>
+      <Section tone="light">
+        <SectionHeading title={guides.heading} />
+        <p className="mt-6 max-w-3xl text-base leading-relaxed text-[color:var(--muted-on-light)] sm:text-lg">{guides.answer}</p>
+        <h3 className="mt-10 font-display text-lg font-bold text-ink">{guides.linksHeading}</h3>
+        <ul className="mt-6 grid gap-4 md:grid-cols-2">
+          {guides.links.map((link) => (
+            <li key={link.href}>
+              <article className="rounded-[4px] border-2 border-ink bg-white p-6 shadow-[4px_4px_0_var(--ink)]">
+                <p className="text-sm font-semibold">
+                  <Link
+                    href={link.href}
+                    className="text-accent underline decoration-accent/30 underline-offset-2"
+                  >
+                    {link.anchor}
+                  </Link>
+                </p>
+                <p className="mt-3 text-base leading-relaxed text-[color:var(--muted-on-light)]">{link.note}</p>
+              </article>
+            </li>
+          ))}
+        </ul>
       </Section>
       <CTASection eyebrow={market.city} title={doc.cta.title} primary={{ label: doc.cta.title, href: doc.cta.href }} />
     </>

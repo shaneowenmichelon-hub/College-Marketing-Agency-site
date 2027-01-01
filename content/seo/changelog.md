@@ -1,5 +1,25 @@
 # SEO changelog
 
+## 2026-12-24 — Ranking-drop defense and buyer-scope copy on five campus marketing city pages (5 PM ET run)
+
+Google Search Console, sc-domain:collegiateagency.com, finalized Dec 16-22 vs Dec 9-15, pulled Dec 24, 2026. `/campus-marketing/new-orleans` moved from 128 impressions, 0 clicks, position 18.2 to 321 impressions, 0 clicks, position 24.8. Dropped queries on that URL include "higher education marketing companies near me" (32.3 to 51.3), "higher education marketing companies new orleans" (14.0 to 31.2), and "education marketing company new orleans" (19.8 to 24.3).
+
+`/campus-marketing/dallas` moved from 35 impressions, 1 click, position 69.7 to 59 impressions, 0 clicks, position 77.3, and was splitting "college marketing agencies", "college marketing agency", and "campus marketing agency". `/campus-marketing/austin` moved from 14 impressions, 0 clicks, position 62.6 to 44 impressions, 0 clicks, position 75.5, and was splitting "college marketing agency". `/campus-marketing/syracuse` moved from 49 impressions, 0 clicks, position 71.7 to 64 impressions, 0 clicks, position 67.0.
+
+GSC URL Inspection on Dec 24, 2026 ~5:10 PM ET reported `/services/brand-ambassadors` as "Crawled - currently not indexed" (last crawled 2026-08-28). Dylan Ander MCP auditUrl on Dec 24, 2026 found `/campus-marketing/new-orleans` (1706 visible characters, 2 H2s) and `/campus-marketing/dallas` (1298 visible characters, 2 H2s) thin, with no buyer-scope line separating consumer-brand campus marketing from university admissions or enrollment.
+
+### Which city pages were edited
+
+`src/app/campus-marketing/[slug]/page.tsx` was last modified 2026-11-19 and was not in an open pull request. All 71 `content/blog/*.mdx` files stayed locked in open PRs or inside 14-day review windows. `src/lib/content.ts`, `/services`, `/services/events`, `/about`, `/`, `/insights`, `/build-a-campaign`, and the `/campus-marketing` hub stayed unedited here.
+
+Each of `/campus-marketing/new-orleans`, `/campus-marketing/syracuse`, `/campus-marketing/oxford-ole-miss`, `/campus-marketing/austin`, and `/campus-marketing/dallas` now has an answer-first H2, "How brands run campus marketing in {City}", and a two-sentence answer of 40 words or fewer. The answer names Collegiate Agency, the city, consumer brands reaching college students, and that the work is not university admissions or enrollment. Quotes follow a brief review rather than published flat rates.
+
+A following H3, "Campaign guides for {City} buyers", links `/services/brand-ambassadors` plus owner guides for ambassador programs, college marketing strategies, college advertising campaign management, campus brand activation planning, college recruitment advertising, campus brand rollout, and custom campaign pricing. New Orleans and Oxford add Greek life and college sports event marketing. Syracuse adds college event marketing agency and college sports event marketing. Austin and Dallas add college event marketing agency. The existing single link to `/insights/college-marketing-agency` stays.
+
+### What stayed the same
+
+H1, title, meta description, intro, activation cards, JSON-LD (Service and BreadcrumbList only), and the contact CTA are unchanged. No FAQPage, LocalBusiness, PostalAddress, or CollegeOrUniversity markup was added. `src/lib/campus-markets.ts` was not edited, so `CAMPUS_MARKETING_UPDATED` stays `2026-11-30` and city sitemap `lastmod` stays that date. No new statistic, client, result, review, rate, or phone number. Inquiry stays the form. `content/seo/publish-log.md`, `content/seo/autopublish-state.json`, `content/seo/keyword-map.md`, and `scripts/collegiate_seo_autopublish.py` were not edited.
+
 ## 2026-12-21 — Ranking-drop internal links for student marketing agency, student influencer marketing, college ad agency, college marketing company, and campus influencers (9 AM ET run)
 
 Google Search Console, sc-domain:collegiateagency.com, finalized Dec 13-19 vs Dec 6-12, pulled Dec 21, 2026 ~9:10 AM ET. "student marketing agency" moved from position 17.7 on 3 impressions to 56.2 on 13 impressions, split across 6 competing URLs.
