@@ -1,20 +1,20 @@
 {
-  "keyword": "campus takeover marketing",
-  "next_run_at": "2027-01-02T03:01:32-06:00",
+  "keyword": "college orientation marketing",
+  "next_run_at": "2027-01-03T14:56:58-06:00",
   "photo_supply": {
-    "chosen": 3,
-    "detail": "3 owned photos are free under a 4-article rotation (low-photo-supply warning). Publishing continues. Hero /images/blog/nutrl-bar-takeover.jpg.",
-    "eligible": 3,
     "owned": 15,
+    "eligible": 3,
+    "chosen": 3,
+    "window": 4,
     "warning": true,
-    "window": 4
+    "detail": "3 owned photos are free under a 4-article rotation (low-photo-supply warning). Publishing continues. Hero /images/blog/beatbox-performer-on-stage.jpg."
   },
   "reason": "low-photo-supply",
   "retry_at": null,
-  "run_no": 76,
-  "schedule_repair": "Run 76 advanced the clock 36 hours plus 182 seconds from the live check so a resumed routine does not burst a second article.",
+  "run_no": 77,
+  "schedule_repair": "Run 77 advanced the clock 36 hours plus jitter from the live check so a resumed routine does not burst a second article.",
   "skipped_keywords": [],
-  "slug": "campus-takeover-marketing",
+  "slug": "college-orientation-marketing",
   "status": "published",
-  "updated_at": "2026-12-31T14:58:30-06:00"
+  "updated_at": "2027-01-02T02:52:17-06:00"
 }
