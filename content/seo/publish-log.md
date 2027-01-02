@@ -80,4 +80,4 @@
 | 74 | 2026-12-28 | 15:01 CST | college-marketing-for-rideshare-brands | college marketing for rideshare brands | 1677 | published; live receipt in publisher state |
 | 75 | 2026-12-30 | 02:58 CST | college-marketing-for-outdoor-brands | college marketing for outdoor brands | 1659 | published; live receipt in publisher state |
 | 76 | 2026-12-31 | 14:58 CST | campus-takeover-marketing | campus takeover marketing | 1488 | published; live receipt in publisher state |
-| 77 | 2027-01-02 | pending live check | college-orientation-marketing | college orientation marketing | 1656 | prepared; live receipt in publisher state |
+| 77 | 2027-01-02 | 02:52 CST | college-orientation-marketing | college orientation marketing | 1656 | published; live receipt in publisher state |
