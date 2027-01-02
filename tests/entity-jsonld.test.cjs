@@ -184,8 +184,13 @@ test("real case studies emit Article JSON-LD and the sample study does not", () 
     if (study.image) {
       assert.equal(data.image, `https://collegiateagency.com${study.image}`);
     } else {
-      assert.equal("image" in data, false, study.slug);
+      assert.equal(
+        data.image,
+        `https://collegiateagency.com/work/${study.slug}/opengraph-image/${study.slug}`,
+        study.slug,
+      );
     }
+    JSON.parse(JSON.stringify(data));
   }
 
   const sample = allCaseStudies.find((study) => study.sample);
