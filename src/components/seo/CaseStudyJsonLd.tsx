@@ -39,6 +39,11 @@ export function CaseStudyArticleJsonLd({ study }: { study: CaseStudy }) {
   const url = `${siteConfig.url}/work/${study.slug}`;
   const published = study.date;
   const modified = study.dateModified ?? study.date;
+  // Prefer the case-study photo. When a study has no photo, use the page's
+  // existing Open Graph image so Article markup still has a raster image.
+  const image = study.image
+    ? absoluteUrl(study.image)
+    : `${siteConfig.url}/work/${study.slug}/opengraph-image/${study.slug}`;
   const data = {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -46,7 +51,7 @@ export function CaseStudyArticleJsonLd({ study }: { study: CaseStudy }) {
     description: caseStudyDescription(study),
     ...(published ? { datePublished: published } : {}),
     ...(modified ? { dateModified: modified } : {}),
-    ...(study.image ? { image: absoluteUrl(study.image) } : {}),
+    image,
     url,
     mainEntityOfPage: { "@type": "WebPage", "@id": url },
     author: articleAuthorStructuredData(),
