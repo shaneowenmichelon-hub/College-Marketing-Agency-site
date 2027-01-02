@@ -1,6 +1,6 @@
 # SEO Keyword Map
 
-Last updated: 2026-12-31
+Last updated: 2027-01-02
 
 Method: refreshed for brand-buyer inbound after reviewing the live `/insights/` sitemap, local MDX articles, the autopublisher state, and public search results for campus marketing, experiential, activation, sampling, and college agency queries on 2026-10-08. Search volume and numeric difficulty tools were not available in this environment, so volume is omitted and difficulty is qualitative marked ESTIMATE. Competing URLs are observed public search results where parseable. Competing URLs are not endorsed sources.
 
@@ -113,6 +113,41 @@ Method: refreshed for brand-buyer inbound after reviewing the live `/insights/` 
 - 2026-12-28 - `college marketing for rideshare brands` - `/insights/college-marketing-for-rideshare-brands`
 - 2026-12-30 - `college marketing for outdoor brands` - `/insights/college-marketing-for-outdoor-brands`
 - 2026-12-31 - `campus takeover marketing` - `/insights/campus-takeover-marketing`
+- 2027-01-02 - `college orientation marketing` - `/insights/college-orientation-marketing`
+
+## Run 77 research note (2027-01-02)
+
+Primary chosen: `college orientation marketing`.
+
+The term is outside the 60-day lockout, not on the reserved pillar list, and not already an article. It was logged as a runner-up on an earlier run ("High buyer intent for new-student orientation sponsorships. Planning peaks in Q1 and Q2") and never used. A local check on 2027-01-02 found 0 hits for `orientation` in `content/blog/back-to-school-campus-activation.mdx`. The remaining unmatched items in `keyword-queue.json` overlap existing clusters: `welcome week brand activation` overlaps back-to-school, `campus ambassador program management` overlaps the ambassador cluster, `student organization sponsorship for brands` overlaps sponsorship and Greek life, and `campus ugc program` overlaps the creator cluster. The slug matches the keyword and does not contain `agency`. The title is `College Orientation Marketing: How Brands Sponsor New-Student Sessions`. The closest existing title, `College App Marketing Agency for Student Installs`, scores 0.622 on a sequence match, under the 0.88 duplicate-title threshold. This page stays on brands buying access to incoming students and the parents who attend summer orientation. It links `/insights/back-to-school-campus-activation` for August move-in and welcome week, `/insights/college-welcome-bag-inserts` for a packed kit, `/insights/spring-semester-campus-marketing` for the January class-start week, and `/insights/student-housing-marketing-agency` for lease-up. No hard conflict, so the runner-ups were not substituted. Difficulty is ESTIMATE. No numeric keyword volume tool was available.
+
+The money-page link uses the anchor `student marketing agency`. Run 76 used `college marketing agency`. Run 75 used `college digital marketing agency`. Run 74 used `college advertising agency`. Run 73 used `student marketing agency`. The phrase `campus marketing agency` links to `/services`. The ambassador-hiring link uses `college brand ambassador agency` and points at `/services/brand-ambassadors`.
+
+The article follows the Dec 18 pricing gates. Event sponsorship is written as `$1,000 to $150,000`. Ambassador programs and product placement are custom quotes. Scoping links go to `/pricing`. The retired ambassador, chapter, campus, UGC, and activation fees are not written. Third-party university sponsorship prices and minimums are not written. The article does not name the retired trip brand, and it does not name an artist.
+
+The article does not copy competitor performance figures. The Polymarket Night School promo-codes case study was opened on 2027-01-02 and linked. The only figures in the article from that page are: through Oct 8, 2026, the five codes delivered 449 new Polymarket accounts, and 336 of them (75%) placed at least one trade, for 4,911 trades in total.
+
+Dated pages opened 2027-01-02 and cited:
+
+- University of Minnesota Orientation & Transition Experiences, "Sponsors & Partners" (https://ote.umn.edu/about-ote/sponsors-partners). Corporate sponsorship for external partners, naming new freshmen, transfer students, and parents. Dollar minimums were not copied.
+- Michigan State University New Student Orientation, "Sponsorship Program" (https://orientation.msu.edu/about/sponsorship-program). Incoming students, families, and supporters; Family/Supporter Resource Fair table; welcome slides. Reach figures were not copied.
+- University of South Carolina New Student Orientation, "Local Business Partners" (https://sc.edu/about/offices_and_divisions/orientation/connect/partner_with_us/local_partners). Local-partner track; form due February 1, 2027; assets and payment due March 8, 2027. Partnership-level dollar amounts were not copied.
+- Cal Poly New Student & Transition Programs, "Sponsor Our Programs" (https://orientation.calpoly.edu/sponsors). Open House, SLO Days, and Week of Welcome. The live page said sponsorship opportunities were coming soon.
+- The Campus Agency, Bryan Ellis, "The College Student Buying Cycle: A Month-by-Month Marketing Calendar for Brands," December 11, 2026 (https://thecampusagency.com/the-college-student-buying-cycle-a-month-by-month-marketing-calendar-for-brands/). June-July first-year orientation is listed as a window to reach incoming students and parents. Spending percentages were not copied.
+- FreshMoveIn, "Spring 2027 College Orientation Dates" (https://freshmovein.com/orientation-dates). The live page lists Spring 2027 orientation dates and tells readers to confirm each session with the orientation office. No publication date was on the page.
+- Collegiate Agency, "Polymarket at Night School shows: 449 new accounts from five promo codes," dated December 13, 2026 (https://collegiateagency.com/work/polymarket-night-school-promo-codes).
+
+Opened the same day and not cited: George Washington University's sponsorship page (https://students.gwu.edu/sponsorship) returned HTTP 403. University of Miami's Our Sponsors page was readable in the first fetch and then returned HTTP 403, so the article does not link it. AnyRoad's freshman-orientation activations page was opened; spending totals, loyalty percentages, and budget tiers were not copied.
+
+Runner-ups, not locked:
+
+- `college marketing for wellness brands`. No Collegiate page, but overlaps fitness and telehealth. Not chosen.
+- `graduation season marketing`. Adjacent to finals-week; better timed for spring. Not chosen.
+- `college marketing for AI brands`. Timely 2026 AI campus-ambassador programs, but the keyword map treats it as overlapping the app guide. Not chosen.
+- `college marketing for nonprofit brands`. Distinct lens, low commercial intent. Not chosen.
+- `welcome week brand activation`. Overlaps back-to-school. Not chosen.
+
+Photo supply: 3 owned photos were free under the 4-article window (`beatbox-performer-on-stage.jpg`, `dazed-merch-table-activation.jpg`, `nutrl-toast-tent-activation.jpg`). That is a low-photo-supply warning. The run still publishes. Hero is a performer holding a BEATBOX carton on stage (crowd/product). Inline frames are a Dazed merchandise table (setup) and two guests toasting under a tent (crowd/product). The previous article's hero, `nutrl-bar-takeover.jpg`, was not reused. The slug does not contain `agency`.
 
 ## Run 76 research note (2026-12-31)
 
